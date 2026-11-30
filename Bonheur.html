@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+        <section id="bonheur" class="category-section active">
+            <h2 class="category-title">Bonheur</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se double si on le partage.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de chemin vers le bonheur : le bonheur est le chemin.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est parfois caché dans l'inconnu.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur dépend de nous-mêmes.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret du bonheur est de trouver notre centre de gravité en nous-mêmes.</p><p class="quote-author">Carl Hilty</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas une station où l'on arrive, mais une manière de voyager.</p><p class="quote-author">Margaret Lee Runbeck</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas chose aisée. Il est très difficile de le trouver en nous, et il est impossible de le trouver ailleurs.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un papillon qui poursuivi se dérobe mais qui se pose sur vous si vous savez vous asseoir tranquillement.</p><p class="quote-author">Nathaniel Hawthorne</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix qui nécessite un effort.</p><p class="quote-author">Alexandre Jollien</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est lorsque vos actes sont en accord avec vos paroles.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas de posséder ce que l'on désire, mais d'apprécier ce que l'on possède.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un rêve d'enfant réalisé dans l'âge adulte.</p><p class="quote-author">Sigmund Freud</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la conscience d'une satisfaction complète et permanente.</p><p class="quote-author">Alain</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas dans la recherche sans fin du nouveau, mais dans la redécouverte de l'habituel.</p><p class="quote-author">Marcel Proust</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se multiplie quand on le partage.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est d'avoir une vocation, un but, une mission dans la vie.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de penser heureux pour être heureux.</p><p class="quote-author">Dalaï Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas l'absence de problèmes, mais la capacité d'y faire face.</p><p class="quote-author">Steve Maraboli</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même.</p><p class="quote-author">Daniel Pennac</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est comme un baiser. Il ne faut le demander qu'à quelqu'un qui veut bien vous le donner.</p><p class="quote-author">Jacques Salomé</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une décision personnelle.</p><p class="quote-author">Jorge Bucay</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à courir. C'est même le plus beau des risques.</p><p class="quote-author">Georges Bernanos</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art à pratiquer, comme le violon.</p><p class="quote-author">John Lubbock</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas au bout du chemin, le bonheur est le chemin.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une direction, pas un lieu.</p><p class="quote-author">Sydney J. Harris</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un bien que l'on multiplie en le divisant.</p><p class="quote-author">Alexandre Dumas</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend pas des circonstances extérieures.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est de continuer à désirer ce que l'on possède.</p><p class="quote-author">Saint Augustin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la plus grande des conquêtes, celle que l'on fait contre le destin qui nous est assigné.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix courageux.</p><p class="quote-author">Barbara</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas de faire ce que l'on veut, mais de vouloir ce que l'on fait.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sourire intérieur qui se reflète à l'extérieur.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un jardin où l'amour, la paix et la joie poussent à l'infini.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la sensation que la puissance augmente, que la résistance est surmontée.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas d'avoir tout ce que l'on désire, mais d'apprécier ce que l'on a.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une chance que l'on se crée, un travail que l'on fait, une victoire que l'on remporte sur soi.</p><p class="quote-author">Romain Gary</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère comme la religion, et il ne faut jamais le rationaliser.</p><p class="quote-author">Gilbert Keith Chesterton</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu qu'on allume et qu'on entretient.</p><p class="quote-author">Jules Renard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui nous soit doublement douce quand nous l'avons obtenue par nos propres efforts.</p><p class="quote-author">Euripide</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un ami qui vient de loin.</p><p class="quote-author">Proverbe suédois</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un fromage qu'il faut savoir faire soi-même.</p><p class="quote-author">Proverbe français</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un oiseau qui cherche une cage.</p><p class="quote-author">Jules Renard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une perpétuelle euphorie qui naît de la satisfaction de soi-même.</p><p class="quote-author">Marquis de Sade</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un idéal non du raisonnement mais de l'imagination.</p><p class="quote-author">Emmanuel Kant</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mot qui signifie le désir de répéter une expérience.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui naît du don de soi.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre. Il faut oser être heureux.</p><p class="quote-author">George Sand</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on se fait à soi-même.</p><p class="quote-author">Louise Hay</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un voyage, pas une destination.</p><p class="quote-author">Benoît G. Bardin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la justice en action.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la suprême expression de l'amour.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un devoir.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une chose qui peut être apprise.</p><p class="quote-author">Épicure</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se thésaurise pas.</p><p class="quote-author">André Comte-Sponville</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un souci constant de bien faire.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment simple : c'est celui de la force qui augmente, qui résiste et qui vainc.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un bien qui se multiplie quand on le partage.</p><p class="quote-author">Pablo Neruda</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état de complète harmonie intérieure.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art à cultiver.</p><p class="quote-author">Matthieu Ricard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix qui exige de la discipline.</p><p class="quote-author">Wayne Dyer</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un cadeau que l'on se fait à soi-même.</p><p class="quote-author">Charles Bukowski</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une décision que l'on prend chaque matin.</p><p class="quote-author">Éric-Emmanuel Schmitt</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se découvre qu'au prix d'une longue patience.</p><p class="quote-author">Honoré de Balzac</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un fruit que l'on cueille à l'arbre de la sagesse.</p><p class="quote-author">Blaise Pascal</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que l'on ne peut répandre sur les autres sans en faire tomber quelques gouttes sur soi.</p><p class="quote-author">James Oppenheim</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à courir. Il faut oser le vivre.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une victoire quotidienne.</p><p class="quote-author">Amélie Nothomb</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit qui se cultive par la gratitude.</p><p class="quote-author">Robert Emmons</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on atteint par l'effort.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on allume avec le bois de l'amour.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui ne se livre qu'à ceux qui le cherchent.</p><p class="quote-author">Georges Braque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don du ciel, mais c'est à nous de le mériter.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art qui nécessite de la pratique.</p><p class="quote-author">Hannah Arendt</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui se cache dans le cœur de chacun.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une question d'habitude. Il suffit de s'y habituer.</p><p class="quote-author">Hugh Downs</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend que de nous.</p><p class="quote-author">Marc Aurèle</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment de plénitude qui naît de l'acceptation.</p><p class="quote-author">Carl Rogers</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on poursuit sans cesse.</p><p class="quote-author">Blaise Pascal</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un jardin dont la clé est l'amour.</p><p class="quote-author">Proverbe persan</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre, mais le plus beau de tous.</p><p class="quote-author">Romain Rolland</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre à soi-même.</p><p class="quote-author">Deepak Chopra</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état de grâce qui ne se commande pas.</p><p class="quote-author">François Mauriac</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix que l'on fait dans l'instant présent.</p><p class="quote-author">Eckhart Tolle</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se thésaurise pas, il se partage.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment de plénitude qui naît de l'harmonie intérieure.</p><p class="quote-author">Dalaï Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art de vivre.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on entretient avec le bois de la passion.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui se dévoile à ceux qui osent le vivre.</p><p class="quote-author">André Malraux</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même en le donnant aux autres.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit qui se cultive par la méditation.</p><p class="quote-author">Jon Kabat-Zinn</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on atteint en vivant dans l'instant présent.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment simple : c'est celui d'être en vie.</p><p class="quote-author">Jack London</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à courir, mais le jeu en vaut la chandelle.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre à soi-même en étant reconnaissant.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui se cache dans les petites choses de la vie.</p><p class="quote-author">Robert Louis Stevenson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend pas des circonstances extérieures, mais de notre interprétation de ces circonstances.</p><p class="quote-author">Epictète</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art qui s'apprend.</p><p class="quote-author">Épicure</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on allume avec les étincelles de la joie.</p><p class="quote-author">Rabindranath Tagore</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui ne se livre qu'à ceux qui ont le courage de le chercher.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la signification et le but de la vie, tout l'objet et la fin de l'existence humaine.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est jamais là où on le cherche, et pourtant il est part où on le cherche pas.</p><p class="quote-author">Jules Renard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un cadeau que l'on se fait à soi-même en acceptant ce qui est.</p><p class="quote-author">Byron Katie</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état de complète présence à soi et au monde.</p><p class="quote-author">Eckhart Tolle</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment de plénitude qui naît de l'alignement entre nos actions et nos valeurs.</p><p class="quote-author">Stephen R. Covey</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art de vivre qui consiste à savourer chaque instant.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre, mais il est le seul qui vaille la peine d'être pris.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre en vivant consciemment.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se découvre qu'au prix d'une quête intérieure.</p><p class="quote-author">Carl Gustav Jung</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend que de notre capacité à aimer.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui se dévoile à ceux qui osent être eux-mêmes.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même en cultivant la bienveillance.</p><p class="quote-author">Dalai Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on allume avec la flamme de l'enthousiasme.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on atteint en surmontant les obstacles.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment simple : c'est celui de la gratitude.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à courir, mais c'est le plus beau des voyages.</p><p class="quote-author">Jack Kerouac</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre en choisissant la joie.</p><p class="quote-author">Henri-Frédéric Amiel</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui se cache dans le moment présent.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend pas de ce que nous avons, mais de ce que nous sommes.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art qui nécessite de la patience et de la persévérance.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui ne se livre qu'à ceux qui savent écouter leur cœur.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même en pardonnant.</p><p class="quote-author">Desmond Tutu</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on entretient avec le bois de l'amitié.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on poursuit avec passion.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment de plénitude qui naît de l'accomplissement de soi.</p><p class="quote-author">Abraham Maslow</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre, mais il est la seule chose qui donne un sens à la vie.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre en vivant en accord avec ses convictions.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se thésaurise pas, il se vit.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend que de notre interprétation du monde.</p><p class="quote-author">Épictète</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art de vivre qui consiste à danser sous la pluie.</p><p class="quote-author">Vivian Greene</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui se dévoile à ceux qui ont le courage de suivre leur voie.</p><p class="quote-author">Joseph Campbell</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même en aimant sans condition.</p><p class="quote-author">Deepak Chopra</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on allume avec l'étincelle de la curiosité.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on atteint en surmontant ses peurs.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment simple : c'est celui de la liberté.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre, mais c'est le seul qui rend la vie passionnante.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre en apprenant à lâcher prise.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui se cache dans les détails.</p><p class="quote-author">Gustave Flaubert</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend que de notre capacité à donner un sens à notre vie.</p><p class="quote-author">Viktor Frankl</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art qui s'apprend par l'expérience.</p><p class="quote-author">John Dewey</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère qui ne se livre qu'à ceux qui savent apprécier la beauté du monde.</p><p class="quote-author">Auguste Rodin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même en cultivant l'optimisme.</p><p class="quote-author">Martin Seligman</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu que l'on entretient avec le bois de la créativité.</p><p class="quote-author">Julia Cameron</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un but que l'on poursuit avec détermination.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment de plénitude qui naît de la connexion avec les autres.</p><p class="quote-author">Brené Brown</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre, mais il est la source de toutes les grandes choses.</p><p class="quote-author">Theodore Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on s'offre en vivant avec authenticité.</p><p class="quote-author">Carl Rogers</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se découvre qu'en aidant les autres.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend que de notre capacité à savourer l'instant présent.</p><p class="quote-author">Jon Kabat-Zinn</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art de vivre qui consiste à trouver la joie dans les simples plaisirs.</p><p class="quote-author">Marceline Desbordes-Valmore</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est souvent la seule chose qu'on puisse donner sans l'avoir et c'est en le donnant qu'on l'acquiert.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un miroir : lorsque vous y souriez, il vous sourit en retour.</p><p class="quote-author">Proverbe indien</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un oiseau qui ne se pose que sur la main qui ne cherche pas à l'attraper.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de penser heureux pour être heureux.</p><p class="quote-author">Dalaï Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix qui nécessite un effort.</p><p class="quote-author">Alexandre Jollien</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est lorsque vos actes sont en accord avec vos paroles.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas de posséder ce que l'on désire, mais d'apprécier ce que l'on possède.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la conscience d'une satisfaction complète et permanente.</p><p class="quote-author">Alain</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas dans la recherche sans fin du nouveau, mais dans la redécouverte de l'habituel.</p><p class="quote-author">Marcel Proust</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se multiplie quand on le partage.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est d'avoir une vocation, un but, une mission dans la vie.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas l'absence de problèmes, mais la capacité d'y faire face.</p><p class="quote-author">Steve Maraboli</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un don que l'on se fait à soi-même.</p><p class="quote-author">Daniel Pennac</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est comme un baiser. Il ne faut le demander qu'à quelqu'un qui veut bien vous le donner.</p><p class="quote-author">Jacques Salomé</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une décision personnelle.</p><p class="quote-author">Jorge Bucay</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à courir. C'est même le plus beau des risques.</p><p class="quote-author">Georges Bernanos</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un art à pratiquer, comme le violon.</p><p class="quote-author">John Lubbock</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une direction, pas un lieu.</p><p class="quote-author">Sydney J. Harris</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un bien que l'on multiplie en le divisant.</p><p class="quote-author">Alexandre Dumas</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui ne dépend pas des circonstances extérieures.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur, c'est de continuer à désirer ce que l'on possède.</p><p class="quote-author">Saint Augustin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la plus grande des conquêtes, celle que l'on fait contre le destin qui nous est assigné.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un choix courageux.</p><p class="quote-author">Barbara</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas de faire ce que l'on veut, mais de vouloir ce que l'on fait.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sourire intérieur qui se reflète à l'extérieur.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un jardin où l'amour, la paix et la joie poussent à l'infini.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la sensation que la puissance augmente, que la résistance est surmontée.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas d'avoir tout ce que l'on désire, mais d'apprécier ce que l'on a.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une chance que l'on se crée, un travail que l'on fait, une victoire que l'on remporte sur soi.</p><p class="quote-author">Romain Gary</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mystère comme la religion, et il ne faut jamais le rationaliser.</p><p class="quote-author">Gilbert Keith Chesterton</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un feu qu'on allume et qu'on entretient.</p><p class="quote-author">Jules Renard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui nous soit doublement douce quand nous l'avons obtenue par nos propres efforts.</p><p class="quote-author">Euripide</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un ami qui vient de loin.</p><p class="quote-author">Proverbe suédois</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un fromage qu'il faut savoir faire soi-même.</p><p class="quote-author">Proverbe français</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un oiseau qui cherche une cage.</p><p class="quote-author">Jules Renard</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une perpétuelle euphorie qui naît de la satisfaction de soi-même.</p><p class="quote-author">Marquis de Sade</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un idéal non du raisonnement mais de l'imagination.</p><p class="quote-author">Emmanuel Kant</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un mot qui signifie le désir de répéter une expérience.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un état d'âme qui naît du don de soi.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un risque à prendre. Il faut oser être heureux.</p><p class="quote-author">George Sand</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un présent que l'on se fait à soi-même.</p><p class="quote-author">Louise Hay</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un voyage, pas une destination.</p><p class="quote-author">Benoît G. Bardin</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la justice en action.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la suprême expression de l'amour.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un devoir.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est une chose qui peut être apprise.</p><p class="quote-author">Épicure</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un trésor qui ne se thésaurise pas.</p><p class="quote-author">André Comte-Sponville</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un souci constant de bien faire.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est un sentiment simple : c'est celui de la force qui augmente, qui résiste et qui vainc.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+            </div>
+        </section>
+
+
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+        <section id="amour" class="category-section active">
+            <h2 class="category-title">Amour</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">L’amour, c’est agir, c’est faire, c’est donner, c’est pardonner.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une force plus formidable que tout autre chose. Il est invisible, mais il est puissant.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Aimer, ce n’est pas se regarder l’un l’autre, c’est regarder ensemble dans la même direction.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour ne se voit pas, l’amour se ressent.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui aime, rayonne.</p><p class="quote-author">François Mauriac</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour vrai ne se mesure pas à la passion, mais à la tendresse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand bonheur au monde est celui de t’aimer.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui se multiplie quand on la partage.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">On ne meurt pas d’amour, on meurt d’orgueil.</p><p class="quote-author">Colette</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la réponse, et tu sais que tu as trouvé la bonne question.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas d’amour sans confiance, ni de confiance sans respect.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour commence par soi-même.</p><p class="quote-author">Osho</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la beauté de l’âme.</p><p class="quote-author">Saint Augustin</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour fait tout ce qu’il veut, et il le fait bien.</p><p class="quote-author">Molière</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un acte de foi, et celui qui n’a pas la foi n’aimera jamais vraiment.</p><p class="quote-author">Erich Fromm</p></div>
+                <div class="quote-card"><p class="quote-text">Aimer, c’est donner à quelqu’un le pouvoir de te briser le cœur, et lui faire confiance pour ne jamais le faire.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour n’est pas ce que nous faisons, mais ce que nous sommes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule richesse qui croît quand on la partage.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">Le véritable amour n’est pas dans les grands gestes, mais dans les petits riens.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est comme un parfum : il ne se voit pas, mais il se sent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas de chemin vers l’amour, l’amour est le chemin.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une flamme, mais il faut l’entretenir.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour ne vieillit jamais.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que l’on possède sans la posséder.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui a trouvé l’amour a trouvé un trésor.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un langage que tout le monde comprend, même sans parler.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour vrai ne cherche pas à posséder, il cherche à donner.</p><p class="quote-author">Rabindranath Tagore</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît pas.</p><p class="quote-author">Blaise Pascal</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la lumière qui dissipe toutes les ombres.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que personne ne peut t’enlever, sauf toi-même.</p><p class="quote-author">Osho</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour ne se demande pas, il se vit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est le plus grand des enseignements.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">Un cœur aimant est le véritable trésor du monde.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui grandit quand on la divise.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un jardin : il faut le cultiver chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour rend plus fort que la peur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas de plus belle preuve d’amour que la patience.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un feu qui brûle sans se consumer.</p><p class="quote-author">Michel de Montaigne</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui rend la vie digne d’être vécue.</p><p class="quote-author">Leo Tolstoï</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un miroir : il te montre qui tu es vraiment.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour n’a pas d’âge, de race, ni de frontières.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la voix du silence.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une promesse que l’on tient chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la poésie des sens.</p><p class="quote-author">Honoré de Balzac</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un acte de courage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour transforme le banal en extraordinaire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que l’on peut donner sans rien perdre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est le plus grand mystère, et la plus grande vérité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui donne un sens à l’existence.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un élan de l’âme vers l’infini.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui peut guérir une âme blessée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un don, pas une dette.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une étoile : même invisible, elle guide.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour n’est pas dans les mots, il est dans les actes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule révolution qui vaille.</p><p class="quote-author">Che Guevara</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une lumière que personne ne peut éteindre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est le plus doux des fardeaux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu emportes avec toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une prière silencieuse.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce que tu deviens quand tu donnes ton cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que l’on regrette de ne pas avoir assez donné.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une chanson que deux cœurs chantent ensemble.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule richesse qui ne s’épuise jamais.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un voyage, pas une destination.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu ne peux pas acheter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui rend l’impossible possible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la voix de l’âme.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un élan naturel, comme respirer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la plus belle des folies.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui grandit en étant partagée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux donner et garder en même temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la lumière dans les ténèbres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait battre le cœur de l’humanité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une force tranquille.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu ne peux pas forcer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un choix, pas seulement un sentiment.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui donne un sens au silence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui ne vieillit pas.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un pont entre deux solitudes.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te rend plus grand que toi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose qui ne peut être volée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce que tu ressens quand tu donnes sans attendre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux laisser en héritage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une danse silencieuse entre deux âmes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te rend vivant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que personne ne regrette.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une promesse éternelle dans un instant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te relie à l’univers.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux offrir gratuitement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui donne des ailes au cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu ne peux pas feindre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui rend les blessures supportables.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux transmettre sans la perdre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait que la vie vaut la peine d’être vécue.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux donner sans rien perdre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te rend humain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu ne peux pas contrôler.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne la force de continuer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux semer et récolter à la fois.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule réponse à la peur.</p><p class="quote-author">Marianne Williamson</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux donner et qui grandit en étant donnée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est un élan du cœur vers l’autre, sans condition.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour ne se cache pas, il rayonne.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui aime vraiment ne cherche pas à changer l’autre, mais à le comprendre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que personne ne peut te voler, sauf si tu la donnes toi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sourire quand tout le reste te fait pleurer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une lumière qui brille même dans la tempête.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te relie à l’éternité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux semer dans le cœur d’un autre et récolter dans le tien.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui rend le silence parlant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour n’est pas dans les yeux, il est dans l’âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait que deux solitudes ne sont plus seules.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux offrir sans rien attendre en retour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui donne un sens aux cicatrices.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une force silencieuse qui bouleverse tout.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter les imperfections comme des beautés.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux transmettre sans la perdre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te rend capable de tout pardonner.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une chaleur qui naît du cœur et réchauffe l’âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait que chaque jour est une aube nouvelle.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu peux donner et recevoir en même temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir vivant, même dans la douleur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne la force de te relever.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait que le monde tourne.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est la seule chose que tu ne peux pas acheter, vendre ou voler.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait voir la beauté là où les autres ne voient que vide.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui transforme la peur en courage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait croire à l’impossible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne envie de devenir meilleur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait oublier toi-même pour penser à l’autre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter l’autre tel qu’il est, sans masque.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir chez toi, même loin de chez toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui donne des ailes au cœur et des racines à l’âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui fait que chaque instant devient éternité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir unique, même dans une foule.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait comprendre que tu n’es pas seul.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sourire sans raison.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne envie de danser sous la pluie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait voir le monde en couleurs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tout est possible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait pardonner les erreurs du passé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait croire en la bonté humaine.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu n’es pas parfait.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir aimé, même quand tu doutes de toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait ouvrir ton cœur malgré la peur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait voir la lumière dans les yeux de l’autre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter les silences comme des paroles.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu appartiens à quelqu’un.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait oublier le temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir en paix avec le monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait voir la beauté dans la simplicité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne la force de continuer, même quand tout s’effondre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter les blessures comme des leçons.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait croire en un avenir meilleur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu as une mission.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait aimer la vie, même quand elle est dure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as besoin de l’autre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir en sécurité, même dans l’incertitude.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sourire en pensant à quelqu’un.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu n’es plus seul au monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu n’as pas toutes les réponses.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne envie de construire, pas de détruire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter les différences comme des richesses.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu es vu, entendu, compris.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu n’es pas indispensable, mais précieux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait croire que tout peut changer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être heureux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu es aimé, même quand tu ne le mérites pas.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te donne envie de partager ton pain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu n’es pas parfait, mais aimable.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait sentir que tu as une place dans ce monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’exister.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être vulnérable.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as besoin d’aide.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu n’es pas seul à souffrir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de pleurer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de rire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de rêver.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’espérer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’aimer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être aimé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être différent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être libre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de choisir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de changer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de grandir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de guérir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de recommencer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de t’aimer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de vivre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit de respirer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’exister.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être imparfait.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être humain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être faible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être fort.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être en paix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être en colère.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est ce qui te fait accepter que tu as le droit d’être en joie.</p><p class="quote-author">Anonyme</p></div>
+            </div>
+        </section>
+
+</body>
+</html>

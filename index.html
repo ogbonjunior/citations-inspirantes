@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations Inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 60px 0 40px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            bottom: -80px;
+            left: -30px;
+            width: 250px;
+            height: 250px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+        }
+
+        .header-content h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Navigation */
+        .category-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px auto 40px;
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+
+        .category-btn {
+            background: white;
+            border: 2px solid var(--primary);
+            padding: 16px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary);
+            transition: all 0.3s ease;
+            outline: none;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.15);
+        }
+
+        .category-btn:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
+        }
+
+
+        .category-section {
+            display: none;
+            padding: 2rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category-section.active {
+            display: block;
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .category-title::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            border-radius: 2px;
+        }
+
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .quote-card {
+            background: var(--card-bg);
+            color: var(--text);
+            padding: 28px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(139, 92, 246, 0.25);
+        }
+
+        .quote-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+            position: relative;
+            z-index: 2;
+        }
+
+        .quote-author {
+            text-align: right;
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.05rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 40px 0 20px 0;
+            margin-top: 60px;
+        }
+
+        footer p {
+            text-align: center;
+            font-size: 1rem;
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .copy {
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+            font-size: 0.95rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="header-content">
+            <h1> Citations Inspirantes </h1>
+            <p class="subtitle"> Des mots qui touchent l'âme et inspirent l'esprit </p>
+        </div>
+    </header>
+    
+    <nav class="category-nav">
+        <button onclick="Amour()" class="category-btn active" data-category="amour">Amour</button>
+        <button onclick="Vie()" class="category-btn active" data-category="vie">Vie</button>
+        <button onclick="Bonheur()" class="category-btn active" data-category="bonheur">Bonheur</button>
+        <button onclick="Amitié()" class="category-btn active" data-category="amitie">Amitié</button>
+        <button onclick="Ambition()" class="category-btn active" data-category="ambition">Ambition</button>
+        <button onclick="Colère()" class="category-btn active" data-category="colere">Colère</button>
+        <button onclick="Attitude()" class="category-btn active" data-category="attitude">Attitude</button>
+        <button onclick="Beauté()" class="category-btn active" data-category="beaute">Beauté</button>
+        <button onclick="Anniversaire()" class="category-btn active" data-category="anniversaire">Anniversaire</button>
+        <button onclick="Bénédiction()" class="category-btn active" data-category="bénédiction">Bénédiction</button>
+        <button onclick="Capacité()" class="category-btn active" data-category="capacite">Capacité</button>
+        <button onclick="Changement()" class="category-btn active" data-category="changement">Changement</button>
+        <button onclick="Coeurbrisé()" class="category-btn active" data-category="coeur-brisé">Coeur Brisé</button>
+        <button onclick="ÊtreSoiMême()" class="category-btn active" data-category="etre-soi-meme">Être Soi-Même</button>
+        <button onclick="Excuse()" class="category-btn active" data-category="excuse">Excuse</button>
+        <button onclick="MeilleureAmie()" class="category-btn active" data-category="meilleure-amie">Meilleure Amie</button>
+        <button onclick="Sourire()" class="category-btn active" data-category="sourire">Sourire</button>
+    </nav>
+
+    <footer>
+        <p>Contactez-nous : WhatsApp: +229 01 54 11 94 08 | Email: adnys2008@gmail.com pour plus d'informations.</p>
+        <p class="copy">&copy; 2025 Citations Inspirantes. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        function Amour(){
+            document.location.href = "Amour.html";
+        }
+        function Vie(){
+            document.location.href = "Vie.html";
+        }
+        function Bonheur(){
+            document.location.href = "Bonheur.html";
+        }
+        function Amitié(){
+            document.location.href = "Amitié.html";
+        }
+        function Ambition(){
+            document.location.href = "Ambition.html";
+        }
+        function Colère(){
+            document.location.href = "Colère.html";
+        }
+        function Attitude(){
+            document.location.href = "Attitude.html";
+        }
+        function Beauté(){
+            document.location.href = "Beauté.html";
+        }
+        function Anniversaire(){
+            document.location.href = "Anniversaire.html";
+        }
+        function Bénédiction(){
+            document.location.href = "Bénédiction.html";
+        }
+        function Capacité(){
+            document.location.href = "Capacité.html";
+        }
+        function Changement(){
+            document.location.href = "Changement.html";
+        }
+        function Coeurbrisé(){
+            document.location.href = "Coeur Brisé.html";
+        }
+        function ÊtreSoiMême(){
+            document.location.href = "Être soi-même.html";
+        }
+        function Excuse(){
+            document.location.href = "Excuse.html";
+        }
+        function MeilleureAmie(){
+            document.location.href = "Meilleure Amie.html";
+        }
+        function Sourire(){
+            document.location.href = "Sourire.html";
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const categorySections = document.querySelectorAll('.category-section');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    categorySections.forEach(section => section.classList.remove('active'));
+                    
+                    const category = this.getAttribute('data-category');
+                    const targetSection = document.getElementById(category);
+                    if (targetSection) {
+                        targetSection.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

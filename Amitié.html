@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="amitie" class="category-section active">
+            <h2 class="category-title">Amitié</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">L’amitié est un seul âme habitant deux corps.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Une amitié vraie ne se trouve qu’entre hommes de bien.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">Si on me presse de dire pourquoi je l’aimais, je sens que cela ne se peut exprimer qu’en répondant : Parce que c’était lui, parce que c’était moi.</p><p class="quote-author">Montaigne</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une âme dans deux corps.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est celui qui connaît ton âme et t’aime malgré tout.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">Le sage a des amis, mais il n’a pas de besoins.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une âme en deux corps, une pensée en deux esprits, un cœur qui bat pour deux.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un commerce délicat où il faut donner plus qu’on ne reçoit.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">De tous les biens que la sagesse procure pour le bonheur de la vie entière, le plus grand est l’acquisition de l’amitié.</p><p class="quote-author">Épicure</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami véritable est celui qui voit tes faiblesses et reste.</p><p class="quote-author">Léonard de Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand honneur qu’on puisse faire à un ami, c’est de le croire meilleur que soi.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau cadeau que la vie puisse offrir est un ami sincère.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le vrai ami est celui qui arrive quand tout le monde est parti.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">Bonne compagnie, bonne humeur, bon repas – voilà les éléments d’une bonne journée.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas de lien plus fort que celui forgé dans l’épreuve partagée.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est celui qui te tend la main quand tu tombes, même quand personne ne regarde.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Dans l’amitié, nous trouvons le courage de croire en un avenir meilleur.</p><p class="quote-author">Martin Luther King Jr.</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un rayon de soleil en hiver.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">Le monde n’est pas menacé par ceux qui font le mal, mais par ceux qui regardent sans rien faire. Un ami agit.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, comme la science, repose sur la confiance et la vérité.</p><p class="quote-author">Marie Curie</p></div>
+                <div class="quote-card"><p class="quote-text">Chaque homme a droit à deux amis : un qui l’écoute, un autre qui le comprend.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas de lien plus fort que celui du cœur loyal.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié double les joies, divise les chagrins.</p><p class="quote-author">Francis Bacon</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est comme la musique : elle ne se programme pas, elle se vit.</p><p class="quote-author">John Lennon</p></div>
+                <div class="quote-card"><p class="quote-text">Le véritable ami est celui qui marche à tes côtés quand tu marches dans l’obscurité.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas d’amitié plus sincère que celle née dans l’adversité.</p><p class="quote-author">Gabriel García Márquez</p></div>
+                <div class="quote-card"><p class="quote-text">Les amis sont les étoiles que tu vois quand la nuit est trop sombre.</p><p class="quote-author">Haruki Murakami</p></div>
+                <div class="quote-card"><p class="quote-text">Une amie, c’est quelqu’un qui entre dans ta vie et te dit : Tu n’es pas seul.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une liberté partagée.</p><p class="quote-author">Simone de Beauvoir</p></div>
+                <div class="quote-card"><p class="quote-text">Dans le désert de la vie moderne, l’amitié est une oasis.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami ne me regarde pas comme un objet, mais comme un sujet libre.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">J’ai peint des autoportraits parce que je suis souvent seule… mais j’ai aussi peint mes amis parce qu’ils sont ma famille choisie.</p><p class="quote-author">Frida Kahlo</p></div>
+                <div class="quote-card"><p class="quote-text">Les amis sont les couleurs que la vie oublie parfois d’ajouter.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">La vraie amitié ne se mesure pas en mots, mais en silences partagés.</p><p class="quote-author">Ernest Hemingway</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un bon livre : on peut le relire mille fois.</p><p class="quote-author">Hemingway</p></div>
+                <div class="quote-card"><p class="quote-text">Il y a un ami dans le monde qui m’attend, même si je ne le vois jamais.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">Je crois en toi, mon ami, même quand tu ne crois plus en toi-même.</p><p class="quote-author">Walt Whitman</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la lumière que personne ne peut éteindre.</p><p class="quote-author">Langston Hughes</p></div>
+                <div class="quote-card"><p class="quote-text">Les gens oublieront ce que tu as dit, mais jamais ce que tu leur as fait ressentir. Un ami fait toujours sentir qu’on compte.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La différence ne divise pas ; elle enrichit l’amitié.</p><p class="quote-author">Audre Lorde</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié vraie ne craint pas la vérité, elle la cherche.</p><p class="quote-author">James Baldwin</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est celui qui te rappelle qui tu es quand tu l’oublies.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est le miroir de ton âme.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est toujours un doux secret : elle ne se révèle jamais par besoin, mais par joie.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Avoir un ami avec qui marcher en silence est un grand bonheur.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un arbre solide : il t’abrite sans rien demander.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">Ne marche pas derrière moi, je pourrais ne pas guider. Ne marche pas devant moi, je pourrais ne pas suivre. Marche à côté de moi, et sois mon ami.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le meilleur moyen de développer l’amitié est la compassion.</p><p class="quote-author">Dalaï-Lama</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié pleine de conscience est un refuge pour deux âmes.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est celui qui te soutient quand le monde entier te tourne le dos.</p><p class="quote-author">Malala Yousafzai</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est née au moment où une personne dit à une autre : “Quoi ? Toi aussi ? Je croyais être le seul.”</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est celui qui te tend la main dans l’ombre de Mordor.</p><p class="quote-author">J.R.R. Tolkien</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié authentique est rare dans un monde où chacun a quelque chose à cacher.</p><p class="quote-author">George Orwell</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un jardin secret qu’on cultive avec sincérité.</p><p class="quote-author">Aldous Huxley</p></div>
+                <div class="quote-card"><p class="quote-text">Les amis sont les étoiles filantes dans la nuit de la solitude.</p><p class="quote-author">Ray Bradbury</p></div>
+                <div class="quote-card"><p class="quote-text">Même dans l’isolement, l’amitié peut toucher une âme.</p><p class="quote-author">Stephen Hawking</p></div>
+                <div class="quote-card"><p class="quote-text">Nous sommes tous faits de poussière d’étoiles, et nos amis sont celles qui brillent à nos côtés.</p><p class="quote-author">Carl Sagan</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, comme l’univers, est vaste, mystérieuse et précieuse.</p><p class="quote-author">Neil deGrasse Tyson</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami, c’est quelqu’un qui connaît tes cauchemars et reste quand même.</p><p class="quote-author">Stephen King</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, comme un bon mystère, se construit sur la confiance et le respect.</p><p class="quote-author">Agatha Christie</p></div>
+                <div class="quote-card"><p class="quote-text">Les vrais amis ne disparaissent jamais, ils grandissent avec toi.</p><p class="quote-author">Roald Dahl</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié n’est pas dans la magie ; c’est la magie elle-même.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami vrai ne te juge pas, il te comprend.</p><p class="quote-author">Harper Lee</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une route que deux âmes parcourent ensemble, sans savoir où elle mène.</p><p class="quote-author">Hermann Hesse</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est celui qui t’écrit quand tu es seul, même sans réponse.</p><p class="quote-author">Franz Kafka</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un espace où l’on peut être nu sans honte.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié commence quand le silence entre deux personnes est confortable.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est l’amour sans ailes ni promesses.</p><p class="quote-author">W.H. Auden</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est un souffle familier dans un monde étranger.</p><p class="quote-author">Seamus Heaney</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un poème que deux voix écrivent ensemble.</p><p class="quote-author">Derek Walcott</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un dialogue entre deux solitudes qui se reconnaissent.</p><p class="quote-author">Octavio Paz</p></div>
+                <div class="quote-card"><p class="quote-text">Je t’aime non seulement pour ce que tu es, mais pour ce que je suis quand je suis avec toi.</p><p class="quote-author">Pablo Neruda</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est celui qui chante quand ta voix se brise.</p><p class="quote-author">Federico García Lorca</p></div>
+                <div class="quote-card"><p class="quote-text">L’essentiel est invisible pour les yeux. L’ami, c’est ce qui rend l’essentiel visible.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une plante délicate ; elle demande soin, patience et vérité.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">Dans un monde absurde, l’amitié est un acte de révolte.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami, c’est un ennemi qu’on n’a pas encore trahi.</p><p class="quote-author">Jean Cocteau</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié féminine est un jardin secret où chaque fleur a sa place.</p><p class="quote-author">Colette</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une lumière qui ne vacille jamais.</p><p class="quote-author">Marguerite Yourcenar</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est le courage de dire la vérité avec douceur.</p><p class="quote-author">Simone Veil</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la seule chose que l’on puisse donner sans rien perdre.</p><p class="quote-author">Jean d’Ormesson</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une forme de résistance à l’uniformité.</p><p class="quote-author">Michel Foucault</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est celui que l’on appelle sans raison, juste pour dire : “Je pense à toi.”</p><p class="quote-author">Jacques Derrida</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié n’est pas une relation, c’est un devenir.</p><p class="quote-author">Gilles Deleuze</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié vraie ne se mesure pas en capital social, mais en confiance.</p><p class="quote-author">Pierre Bourdieu</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un lien complexe, fragile et essentiel.</p><p class="quote-author">Edgar Morin</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un échange d’âmes sans calcul.</p><p class="quote-author">Alain</p></div>
+                <div class="quote-card"><p class="quote-text">L’homme est ce qu’il fait de ses amis.</p><p class="quote-author">André Malraux</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un dialogue perpétuel entre deux intelligences.</p><p class="quote-author">Paul Valéry</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est l’âme qui se reconnaît dans une autre âme.</p><p class="quote-author">Charles Péguy</p></div>
+                <div class="quote-card"><p class="quote-text">Les vrais amis, c’est ceux qui te suivent dans la tempête, pas ceux qui fuient sous la pluie.</p><p class="quote-author">Louis-Ferdinand Céline</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la seule chose qu’on ne peut pas acheter.</p><p class="quote-author">Georges Simenon</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand on peut tout se dire, surtout les choses qu’on ne dit à personne.</p><p class="quote-author">Françoise Sagan</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une douleur partagée qui devient douceur.</p><p class="quote-author">Marguerite Duras</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami me regarde et me dit : “Tu es libre.”</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la seule relation où l’on peut être soi sans masque.</p><p class="quote-author">Simone de Beauvoir</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié politique est la plus rare, car elle exige loyauté et divergence.</p><p class="quote-author">Raymond Aron</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un échange de dons invisibles.</p><p class="quote-author">Claude Lévi-Strauss</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami, c’est celui qui lit entre mes lignes quand je me tais.</p><p class="quote-author">Roland Barthes</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une écologie des âmes.</p><p class="quote-author">Michel Serres</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié ne connaît pas de frontières, seulement des ponts.</p><p class="quote-author">John F. Kennedy</p></div>
+                <div class="quote-card"><p class="quote-text">Fais-toi des amis qui te poussent vers le haut, pas ceux qui te tirent vers le bas.</p><p class="quote-author">Theodore Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Je ne juge pas un homme à ses amis, mais à ses ennemis.</p><p class="quote-author">Abraham Lincoln</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la base de toute grande entreprise humaine.</p><p class="quote-author">Franklin D. Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est choisir sa famille.</p><p class="quote-author">Barack Obama</p></div>
+                <div class="quote-card"><p class="quote-text">Les vrais amis sont ceux qui te connaissent depuis toujours et t’aiment encore plus aujourd’hui.</p><p class="quote-author">Michelle Obama</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami est plus précieux qu’un trésor.</p><p class="quote-author">John Adams</p></div>
+                <div class="quote-card"><p class="quote-text">Méfie-toi de celui qui n’a pas d’amis.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est le plus grand des biens publics.</p><p class="quote-author">Thomas Jefferson</p></div>
+                <div class="quote-card"><p class="quote-text">L’honneur et l’amitié doivent marcher ensemble.</p><p class="quote-author">George Washington</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la clé magique qui ouvre toutes les portes du bonheur.</p><p class="quote-author">Walt Disney</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n’a de sens que si tu le partages avec des amis.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand quelqu’un croit en toi avant que tu n’y croies toi-même.</p><p class="quote-author">Bill Gates</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un bon investissement : rare, précieux, durable.</p><p class="quote-author">Elon Musk</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu peux dire “Je ne vais pas bien” et que l’autre répond : “Je suis là.”</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Mes amies sont mes sœurs d’âme.</p><p class="quote-author">Beyoncé</p></div>
+                <div class="quote-card"><p class="quote-text">Une vraie amie, c’est celle qui danse avec toi sous la pluie.</p><p class="quote-author">Rihanna</p></div>
+                <div class="quote-card"><p class="quote-text">Mes chansons parlent d’amour, mais mes amis, c’est ma vraie musique.</p><p class="quote-author">Taylor Swift</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la voix qui te dit : “Relève-toi.”</p><p class="quote-author">Adele</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est aimer quelqu’un pour ce qu’il est, pas pour ce qu’il semble être.</p><p class="quote-author">Lady Gaga</p></div>
+                <div class="quote-card"><p class="quote-text">Je suis fier d’être un étranger, mais fier aussi d’avoir des amis qui me comprennent.</p><p class="quote-author">David Bowie</p></div>
+                <div class="quote-card"><p class="quote-text">La scène, c’est ma vie, mais mes amis, c’est mon cœur.</p><p class="quote-author">Freddie Mercury</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un bon reggae : il te fait sentir en paix.</p><p class="quote-author">Bob Marley</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est chanter la vérité même quand ta voix tremble.</p><p class="quote-author">Johnny Cash</p></div>
+                <div class="quote-card"><p class="quote-text">Mes amis sont mes racines, ma musique est mes ailes.</p><p class="quote-author">Bruce Springsteen</p></div>
+                <div class="quote-card"><p class="quote-text">Le rock’n’roll est éphémère, mais l’amitié entre musiciens dure.</p><p class="quote-author">Mick Jagger</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est comme une chanson : elle grandit avec le temps.</p><p class="quote-author">Paul McCartney</p></div>
+                <div class="quote-card"><p class="quote-text">La paix, l’amour, et les amis – c’est tout ce dont on a besoin.</p><p class="quote-author">Ringo Starr</p></div>
+                <div class="quote-card"><p class="quote-text">La musique et l’amitié, c’est la même vibration.</p><p class="quote-author">John Coltrane</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami, c’est comme un bon solo : il te surprend, mais il te comprend.</p><p class="quote-author">Miles Davis</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est chanter en harmonie, même quand la vie est dissonante.</p><p class="quote-author">Ella Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">Quand tu as un ami, tu as tout, même si tu n’as rien.</p><p class="quote-author">Louis Armstrong</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une improvisation parfaite.</p><p class="quote-author">Dizzy Gillespie</p></div>
+                <div class="quote-card"><p class="quote-text">Un sourire, une larme, un ami – voilà la comédie humaine.</p><p class="quote-author">Charlie Chaplin</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est le seul thriller sans suspense.</p><p class="quote-author">Alfred Hitchcock</p></div>
+                <div class="quote-card"><p class="quote-text">Dans un monde froid, l’amitié est une lumière chaude.</p><p class="quote-author">Stanley Kubrick</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est un rêve éveillé partagé.</p><p class="quote-author">Federico Fellini</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami est celui qui voit tes démons et reste.</p><p class="quote-author">Ingmar Bergman</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un bon film : il te marque pour la vie.</p><p class="quote-author">Akira Kurosawa</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand deux âmes volent ensemble.</p><p class="quote-author">Hayao Miyazaki</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est traverser le désert ensemble.</p><p class="quote-author">Werner Herzog</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une passion silencieuse.</p><p class="quote-author">Pedro Almodóvar</p></div>
+                <div class="quote-card"><p class="quote-text">Les amis, c’est la famille qu’on choisit dans les rues de la vie.</p><p class="quote-author">Martin Scorsese</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami est comme un bon vin : il vieillit bien.</p><p class="quote-author">Francis Ford Coppola</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est le vrai miracle.</p><p class="quote-author">Steven Spielberg</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu peux tout te dire, même les trucs bizarres.</p><p class="quote-author">Quentin Tarantino</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la seule chose qui traverse les dimensions du temps.</p><p class="quote-author">Christopher Nolan</p></div>
+                <div class="quote-card"><p class="quote-text">Dans le silence étrange, l’ami est celui qui comprend sans mots.</p><p class="quote-author">David Lynch</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié féminine, c’est une douce révolte.</p><p class="quote-author">Sofia Coppola</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu te sens vue, même quand tu es invisible.</p><p class="quote-author">Greta Gerwig</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu combats pour la même cause, pas seulement pour toi.</p><p class="quote-author">Leonardo DiCaprio</p></div>
+                <div class="quote-card"><p class="quote-text">Les vrais amis sont ceux qui te disent la vérité avec amour.</p><p class="quote-author">Meryl Streep</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami, c’est comme un bon rôle : il te change la vie.</p><p class="quote-author">Tom Hanks</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu peux dire “Je suis fatigué” et que l’autre répond “Repose-toi, je garde la porte.”</p><p class="quote-author">Denzel Washington</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la solidarité entre âmes blessées mais debout.</p><p class="quote-author">Viola Davis</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu construis quelque chose de beau avec quelqu’un.</p><p class="quote-author">Brad Pitt</p></div>
+                <div class="quote-card"><p class="quote-text">Mes enfants et mes amis sont mes combats les plus sincères.</p><p class="quote-author">Angelina Jolie</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu peux rire même quand tout va mal.</p><p class="quote-author">George Clooney</p></div>
+                <div class="quote-card"><p class="quote-text">Un ami, c’est celui qui te dit : “Tu es folle, mais je t’aime.”</p><p class="quote-author">Jennifer Lawrence</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une science du cœur.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La vérité a besoin d’amis pour être entendue.</p><p class="quote-author">Galilée</p></div>
+                <div class="quote-card"><p class="quote-text">Si j’ai vu plus loin, c’est grâce aux amis qui m’ont porté.</p><p class="quote-author">Isaac Newton</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un instinct de survie.</p><p class="quote-author">Charles Darwin</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, comme les gènes, se transmet en silence.</p><p class="quote-author">Gregor Mendel</p></div>
+                <div class="quote-card"><p class="quote-text">La recherche scientifique a besoin de rigueur, mais l’amitié donne le courage.</p><p class="quote-author">Marie Curie</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, comme l’atome, est invisible mais essentielle.</p><p class="quote-author">Niels Bohr</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est quand tu connais l’âme de quelqu’un sans jamais la mesurer.</p><p class="quote-author">Werner Heisenberg</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la seule chose que la physique ne peut pas expliquer.</p><p class="quote-author">Richard Feynman</p></div>
+                <div class="quote-card"><p class="quote-text">Même dans un corps figé, l’amitié peut voyager à la vitesse de la lumière.</p><p class="quote-author">Stephen Hawking</p></div>
+                <div class="quote-card"><p class="quote-text">Si les chimpanzés peuvent être loyaux, l’homme peut l’être encore plus.</p><p class="quote-author">Jane Goodall</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la classification la plus noble des êtres humains.</p><p class="quote-author">Carl Linnaeus</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est un vaccin contre la solitude.</p><p class="quote-author">Louis Pasteur</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est un antibiotique pour l’âme.</p><p class="quote-author">Alexander Fleming</p></div>
+                <div class="quote-card"><p class="quote-text">Comme le vaccin, l’amitié se partage pour protéger.</p><p class="quote-author">Jonas Salk</p></div>
+                <div class="quote-card"><p class="quote-text">La première femme médecin a appris que l’amitié guérit aussi.</p><p class="quote-author">Elizabeth Blackwell</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est soigner sans uniforme.</p><p class="quote-author">Florence Nightingale</p></div>
+                <div class="quote-card"><p class="quote-text">Avant de guérir, sois un ami.</p><p class="quote-author">Hippocrate</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est l’expérimentation la plus humaine.</p><p class="quote-author">Claude Bernard</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses battements, l’ami a sa voix.</p><p class="quote-author">René Laennec</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est le meilleur remède contre l’indifférence.</p><p class="quote-author">André César Véla</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est une énergie qui rapproche les âmes.</p><p class="quote-author">Pierre Teilhard de Chardin</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît pas… comme l’amitié.</p><p class="quote-author">Blaise Pascal</p></div>
+                <div class="quote-card"><p class="quote-text">Je pense, donc je suis. J’aime mes amis, donc je vis.</p><p class="quote-author">René Descartes</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié naît là où la vanité meurt.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est l’encyclopédie du cœur.</p><p class="quote-author">Denis Diderot</p></div>
+                <div class="quote-card"><p class="quote-text">Le vrai ami ne croit pas en Dieu, mais il croit en toi.</p><p class="quote-author">Jean Meslier</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est une joie partagée qui augmente la puissance d’exister.</p><p class="quote-author">Baruch Spinoza</p></div>
+                <div class="quote-card"><p class="quote-text">Un bon ami vaut mieux que dix flatteurs.</p><p class="quote-author">Arthur Schopenhauer</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est la reconnaissance de l’autre comme soi.</p><p class="quote-author">Georg Wilhelm Friedrich Hegel</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié est un devoir moral.</p><p class="quote-author">Immanuel Kant</p></div>
+                <div class="quote-card"><p class="quote-text">La liberté sans amitié est une prison dorée.</p><p class="quote-author">John Stuart Mill</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur collectif commence par l’amitié.</p><p class="quote-author">Jeremy Bentham</p></div>
+                <div class="quote-card"><p class="quote-text">L’homme est un être social ; l’amitié est sa première révolution.</p><p class="quote-author">Karl Marx</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la solidarité en action.</p><p class="quote-author">Friedrich Engels</p></div>
+                <div class="quote-card"><p class="quote-text">L’ami, c’est celui qui me rend libre en me reconnaissant.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est l’amour sans exclusivité.</p><p class="quote-author">Simone de Beauvoir</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la politique du cœur.</p><p class="quote-author">Hannah Arendt</p></div>
+                <div class="quote-card"><p class="quote-text">L’attention est la forme la plus rare et la plus pure de la générosité – c’est cela, l’amitié.</p><p class="quote-author">Simone Weil</p></div>
+                <div class="quote-card"><p class="quote-text">Dans l’absurde, seul l’ami dit : “Je suis là.”</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">L’amitié, c’est la confiance qui précède toute parole.</p><p class="quote-author">Paul Ricoeur</p></div>
+            </div>
+        </section>
+
+
+    
+</body>
+</html>

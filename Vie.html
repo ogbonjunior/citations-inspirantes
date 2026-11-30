@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+
+    <style>
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+        <section id="vie" class="category-section active">
+            <h2 class="category-title">Vie</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">La vie, c’est ce qui arrive pendant que tu es occupé à faire d’autres projets.</p><p class="quote-author">John Lennon</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce que tu fais d’elle.</p><p class="quote-author">Gilbert Cesbron</p></div>
+                <div class="quote-card"><p class="quote-text">Vivre, ce n’est pas respirer, c’est agir.</p><p class="quote-author">Denis Diderot</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un voyage, pas une destination.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce que tu en fais. Sois-en l’artiste.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miroir : elle te renvoie ce que tu lui montres.</p><p class="quote-author">Sigmund Freud</p></div>
+                <div class="quote-card"><p class="quote-text">Il n’y a pas de chemin vers le bonheur. Le bonheur, c’est le chemin.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+                <div class="quote-card"><p class="quote-text">La vie ne se mesure pas en années, mais en souvenirs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un cadeau. Chaque jour est une nouvelle occasion de briller.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret de la vie, c’est de se laisser vivre.</p><p class="quote-author">Paul Valéry</p></div>
+                <div class="quote-card"><p class="quote-text">La vie n’est pas d’attendre que l’orage passe, mais d’apprendre à danser sous la pluie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est courte. Danse comme si personne ne regardait.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Vivre pleinement, c’est accepter de souffrir parfois.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un combat, mais aussi une célébration.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est trop courte pour être petite.</p><p class="quote-author">Benjamin Disraeli</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un roman qu’il faut écrire soi-même.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une flamme qui danse, non une torche qui brûle.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">Il faut vivre comme on parle, en disant ce qu’on pense.</p><p class="quote-author">Molière</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère qu’il faut vivre, pas un problème à résoudre.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve, faisons-en une réalité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce que tu en fais quand rien ne va comme prévu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie commence là où ta zone de confort s’arrête.</p><p class="quote-author">Neale Donald Walsch</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un éternel recommencement.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est belle, même dans la douleur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure audacieuse ou rien du tout.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">Ce n’est pas la vie qui compte, c’est la façon dont tu la vis.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un puzzle : chaque morceau a sa place.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un cadeau emballé dans un mystère.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson, chante-la.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une tempête, mais tu es le capitaine.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un jardin, cultive-la avec amour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un livre, ne lis pas seulement la première page.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un reflet de ton attitude intérieure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est trop précieuse pour être prise au sérieux.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan, pas une attente.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une opportunité, pas une garantie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un art, et toi, tu en es l’artiste.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse, trouve ton rythme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, un battement de cœur, un instant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une école où l’on apprend en tombant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une flamme que l’on doit entretenir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un voyage de mille lieues qui commence par un pas.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un équilibre entre tenir ferme et lâcher prise.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mélange de rires et de larmes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aube qui se lève sur chaque nouveau jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un cadeau que l’on doit ouvrir chaque matin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une histoire que tu écris chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor, pas une corvée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont, traverse-le avec grâce.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un cri de joie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une étoile filante, profite de chaque instant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un tableau que tu peins avec tes choix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un feu, alimente-le avec passion.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chandelle dans le vent, protège sa flamme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un fleuve, laisse-toi porter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un défi à relever, non un obstacle à fuir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers l’inconnu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse, tiens-la.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière, même dans les ténèbres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan de courage, pas de peur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une énigme, vis-la, ne la crains pas.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure, pas une sécurité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miracle quotidien.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle divin, respire-le pleinement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un chant, écoute-le.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une école de résilience.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un cadeau, remercie chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une tempête, mais aussi un arc-en-ciel.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que rien ne peut éteindre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une étoile, brille même dans l’ombre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promenade, pas une course.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve éveillé, vis-le intensément.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un lever de soleil, chaque jour est une renaissance.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une émotion, ressens-la pleinement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une histoire d’amour avec soi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la beauté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle sacré, traite-le avec respect.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse entre ombre et lumière.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse de renouveau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une mélodie, compose-la avec cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un jardin secret, cultive-le avec soin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor caché, cherche-le en toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aube perpétuelle.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une flamme intérieure, ne l’étouffe pas.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un appel à l’authenticité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une épreuve, mais aussi une bénédiction.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miracle, ouvre les yeux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure humaine, participe-y.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un don, utilise-le avec sagesse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une étoile intérieure, laisse-la briller.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi une tempête.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un voyage intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une invitation à aimer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un combat, mais aussi une paix retrouvée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une énigme, vis-la avec foi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miroir de ton âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson d’espoir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la lumière.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miracle en devenir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce que tu en fais. Alors, fais-en quelque chose de beau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce que tu en fais quand tu n’as pas le choix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Vivre, c’est oser se lever chaque matin avec un but.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie ne te promet rien, mais elle t’offre tout.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une flamme : si tu ne la nourris pas, elle s’éteint.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque dans la vie.</p><p class="quote-author">Mark Zuckerberg</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers l’avenir, même quand le passé pèse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une question d’attention : à quoi choisis-tu de prêter attention ?</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Tu n’as pas à voir toute l’escalier, juste à faire le premier pas.</p><p class="quote-author">Martin Luther King Jr.</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un équilibre entre ce que tu veux et ce que tu es prêt à donner.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miroir de ton état intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Ce n’est pas la longueur de la vie qui compte, mais sa profondeur.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un combat, mais aussi une prière.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Chaque jour est une page blanche. Écris-y quelque chose de beau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve que tu vis les yeux ouverts.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure, même quand tu restes immobile.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une école où l’on apprend surtout par l’échec.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un cri de révolte.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu allumes en toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une tempête, mais aussi un abri.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse que tu tiens à toi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont entre ce que tu étais et ce que tu deviens.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse entre le destin et le libre arbitre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor caché dans l’ordinaire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan, pas une attente.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson que tu chantes même sans voix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un feu sacré : alimente-le avec passion.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas à expliquer.</p><p class="quote-author">Lao Tseu</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un reflet de ton courage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aube que tu dois créer chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une histoire d’amour avec l’instant présent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une étoile intérieure qui ne s’éteint jamais.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promenade sous la pluie, parfois mouillée, toujours vivante.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi une tempête de sentiments.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un combat, mais aussi une paix intérieure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu portes en toi, même dans l’obscurité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve que tu vis éveillé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers ce qui te dépasse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une invitation à devenir qui tu es vraiment.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un jardin : tu récoltes ce que tu cultives.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle divin, un battement de cœur sacré.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson que tu chantes avec ton âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont entre l’ombre et la lumière.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une école de l’imprévu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers l’essentiel.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor que tu découvres en chemin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure humaine, pas une performance.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu allumes en aimant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un équilibre entre lâcher prise et tenir bon.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi une tempête de passions.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miroir : elle te renvoie ton regard intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse de renouveau, même après l’hiver.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse entre le cœur et la raison.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un feu intérieur que rien ne peut éteindre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un chant d’espoir, même dans le silence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la vérité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve que tu construis chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure de l’âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle précieux, respire-le pleinement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont entre ce que tu sais et ce que tu ignores.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu donnes aux autres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la beauté, même dans la douleur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson que tu écris avec tes choix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un jardin secret : entre seulement si tu aimes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un rugissement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un combat noble, même silencieux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière qui danse dans l’obscurité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers l’unité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas à résoudre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse que tu renouvelles chaque matin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure intérieure avant tout.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une étoile filante : regarde-la, crois-y, vis-la.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un feu sacré : ne le laisse pas s’éteindre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse entre le connu et l’inconnu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un appel à l’éternité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu allumes en souriant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont entre le passé et l’avenir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson d’amour pour l’existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la liberté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor que tu portes en toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle sacré, un don inestimable.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure, même quand tu restes chez toi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu donnes sans compter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers ce qui te rend vivant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miroir de ton amour pour toi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une promesse de recommencement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse entre le cœur et le monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un feu intérieur que tu alimentes par tes rêves.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un cri de liberté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu allumes en aidant les autres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers l’harmonie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un rêve que tu vis les yeux ouverts.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure de chaque instant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un souffle, mais aussi un élan vers l’absolu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une lumière que tu portes, même dans la nuit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un pont entre l’humain et le divin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson que tu chantes avec ton existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un élan vers la vérité de soi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un trésor que tu découvres en marchant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une flamme que tu passes à d’autres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère sacré : vis-le, ne le crains pas.</p><p class="quote-author">Anonyme</p></div>
+            </div>
+        </section>
+
+
+</body>
+</html>

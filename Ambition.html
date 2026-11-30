@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+        <section id="ambition" class="category-section active">
+            <h2 class="category-title">Ambition</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">L'ambition est l'enthousiasme avec un but.</p><p class="quote-author">Frank Tyger</p></div>
+                <div class="quote-card"><p class="quote-text">L'ambition est le chemin vers le succès. La persévérance est le véhicule que vous y conduisez.</p><p class="quote-author">Bill Bradley</p></div>
+                <div class="quote-card"><p class="quote-text">Garde tes rêves vivants. Comprendre que pour atteindre quoi que ce soit, il faut de la foi et de la croyance en soi, la vision, le travail acharné, la détermination et le dévouement.</p><p class="quote-author">Gail Devers</p></div>
+                <div class="quote-card"><p class="quote-text">Il est un beau spectacle pour les dieux que de voir un homme courageux aux prises avec l’adversité.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Trop d’ambition tue l’ambition.</p><p class="quote-author">Proverbe français</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition, c’est comme la faim ; elle obéit à aucune loi sauf à son appétit.</p><p class="quote-author">Josh Billings</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition n’est pas ce que l’homme fait… mais ce que l’homme voudrait faire.</p><p class="quote-author">Robert Browning</p></div>
+                <div class="quote-card"><p class="quote-text">La modération est la seule règle de ceux qui veulent être heureux.</p><p class="quote-author">Gustave Flaubert</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est le germe de toutes les réalisations. Toutes les grandes œuvres sont le fruit de l’ambition.</p><p class="quote-author">Orison Swett Marden</p></div>
+                <div class="quote-card"><p class="quote-text">Les grandes ambitions sont la passion des grandes caractères.</p><p class="quote-author">Honoré de Balzac</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est la flamme qui éclaire le chemin du succès.</p><p class="quote-author">William Arthur Ward</p></div>
+                <div class="quote-card"><p class="quote-text">N’attends pas. Le temps ne sera jamais juste.</p><p class="quote-author">Napoleon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est le premier pas vers la réussite.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Ce n’est pas la montagne que nous conquérons, mais nous-mêmes.</p><p class="quote-author">Sir Edmund Hillary</p></div>
+                <div class="quote-card"><p class="quote-text">Le seul endroit où le succès précède le travail est dans le dictionnaire.</p><p class="quote-author">Vidal Sassoon</p></div>
+                <div class="quote-card"><p class="quote-text">La seule limite à notre réalisation de demain est nos doutes et hésitations d’aujourd’hui.</p><p class="quote-author">Franklin D. Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est la clé de la réussite.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text">Ne vous arrêtez pas lorsque vous êtes fatigué. Arrêtez-vous lorsque vous avez terminé.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est le moteur de la réussite.</p><p class="quote-author">John C. Maxwell</p></div>
+                <div class="quote-card"><p class="quote-text">Ce que l’esprit de l’homme peut concevoir et croire, il peut l’accomplir.</p><p class="quote-author">Napoleon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est la mère de l’action.</p><p class="quote-author">Thomas Carlyle</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n’est pas la clé du bonheur. Le bonheur est la clé du succès.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">Votre travail va remplir une grande partie de votre vie, et la seule façon d’être vraiment satisfait est de faire ce que vous croyez être un excellent travail.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Faites ce que vous avez à faire jusqu’à ce que vous puissiez faire ce que vous voulez faire.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Tous nos rêves peuvent devenir réalité, encore faut-il avoir le courage de les poursuivre.</p><p class="quote-author">Walt Disney</p></div>
+                <div class="quote-card"><p class="quote-text"> Choisissez un travail que vous aimez et vous n’aurez jamais à travailler un seul jour de votre vie.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Faites ce que vous pouvez, avec ce que vous avez, là où vous êtes.</p><p class="quote-author">Theodore Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est le prix du succès, et le prix du succès est le travail acharné.</p><p class="quote-author">Vince Lombardi</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est soit une aventure audacieuse, soit rien.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret du succès est la constance dans l’objectif.</p><p class="quote-author">Benjamin Disraeli</p></div>
+                <div class="quote-card"><p class="quote-text">Beaucoup de succès naît de l’échec.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text">J’ai raté plus de 9000 tirs dans ma carrière. J’ai perdu presque 300 matchs.</p><p class="quote-author">Michael Jordan</p></div>
+                <div class="quote-card"><p class="quote-text">Le futur appartient à ceux qui croient à la beauté de leurs rêves.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Travaillez plus dur sur vous-même que sur votre travail.</p><p class="quote-author">Jim Rohn</p></div>
+                <div class="quote-card"><p class="quote-text"> Si vous voulez progresser, il faut viser haut et ne pas attendre qu’on vous donne la permission.</p><p class="quote-author">Sheryl Sandberg</p></div>
+                <div class="quote-card"><p class="quote-text">L’ambition est le moteur qui nous pousse à la vertu.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">L’âme ambitieuse est celle qui veut le bien et le vrai.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">Connais-toi toi-même, puis conquiers le monde.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">Impossible n’est pas français.</p><p class="quote-author">Napoléon Bonaparte</p></div>
+                <div class="quote-card"><p class="quote-text">Avant tout, essayez.</p><p class="quote-author">Alexander Graham Bell</p></div>
+                <div class="quote-card"><p class="quote-text">Les détails font la perfection, et la perfection n’est pas un détail.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">Tout ce que vous pouvez imaginer est réel.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">L’exemple n’est pas le principal moyen d’influencer les autres ; c’est le seul.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">La meilleure façon de prédire votre avenir est de le créer.</p><p class="quote-author">Abraham Lincoln</p></div>
+                <div class="quote-card"><p class="quote-text">Il ne s’agit pas de savoir combien vous avez de richesse, mais de ce que vous en faites.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Ne suivez pas les chemins tout tracés, laissez une trace.</p><p class="quote-author">Margaret Thatcher</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès est souvent atteint par ceux qui ne savent pas que l’échec est inévitable.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La victoire est dans la préparation.</p><p class="quote-author">Serena Williams</p></div>
+                <div class="quote-card"><p class="quote-text"> Quand quelque chose est suffisamment important, vous le faites même si les chances ne sont pas en votre faveur.</p><p class="quote-author">Elon Musk</p></div>
+                <div class="quote-card"><p class="quote-text">Votre ambition doit être plus grande que votre peur.</p><p class="quote-author">Bill Gates</p></div>
+                <div class="quote-card"><p class="quote-text"> Transformez vos blessures en sagesse.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Choisissez un objectif qui vous passionne.</p><p class="quote-author">Dalai Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Commencez avec la fin en tête.</p><p class="quote-author">Stephen Covey</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n’est pas final, l’échec n’est pas fatal : c’est le courage de continuer qui compte.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">Il est impossible de vivre sans échouer à quelque chose.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">Allez confiant dans la direction de vos rêves.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text"> Il n’y a rien de noble à être supérieur à ses semblables ; la vraie noblesse est d’être supérieur à son ancien moi.</p><p class="quote-author">Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">Ce que vous êtes parle si fort que je n’entends pas ce que vous dites.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text"> Les grandes choses sont accomplies par des individus qui agissent.</p><p class="quote-author">George Eliot</p></div>
+                <div class="quote-card"><p class="quote-text"> Vous devez être le changement que vous voulez voir dans le monde.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text"> Ceux qui vivent sont ceux qui luttent.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La stratégie sans ambition est comme un navire sans gouvernail.</p><p class="quote-author">Sun Tzu</p></div>
+                <div class="quote-card"><p class="quote-text"> La simplicité est la sophistication suprême.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">Le point de départ de tout accomplissement est le désir.</p><p class="quote-author">Napoleon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">Que vous pensiez pouvoir ou non, vous avez raison.</p><p class="quote-author">Henry Ford</p></div>
+                <div class="quote-card"><p class="quote-text">Soyez un critère de qualité. Certaines personnes ne sont pas habituées à un environnement où l’excellence est attendue.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Je trouve que le meilleur moyen d’obtenir quelque chose est de s’y engager totalement.</p><p class="quote-author">Thomas Jefferson</p></div>
+                <div class="quote-card"><p class="quote-text">L’homme qui déplace une montagne commence par déplacer de petites pierres.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text"> La logique vous mènera de A à B. L’imagination vous mènera partout.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Ils ne savaient pas que c’était impossible, alors ils l’ont fait.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">La différence entre ceux qui réussissent et les autres, c’est la persévérance.</p><p class="quote-author">Walt Disney</p></div>
+                <div class="quote-card"><p class="quote-text">Vous devez faire les choses que vous pensez ne pas pouvoir faire.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">L’échec est simplement l’opportunité de recommencer de manière plus intelligente.</p><p class="quote-author">Henry Ford</p></div>
+                <div class="quote-card"><p class="quote-text">Faites ce que vous aimez et laissez le monde suivre.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Soyez insatiables. Soyez fous.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Ne vous inquiétez pas des échecs, inquiétez-vous des occasions que vous manquez quand vous n’essayez pas.</p><p class="quote-author">Richard Branson</p></div>
+                <div class="quote-card"><p class="quote-text">Prendre des risques intelligents mène à de grandes récompenses.</p><p class="quote-author">Sheryl Sandberg</p></div>
+                <div class="quote-card"><p class="quote-text">Visez la lune. Même si vous la manquez, vous atteindrez les étoiles.</p><p class="quote-author">Les Brown</p></div>
+                <div class="quote-card"><p class="quote-text"> Les leaders passent 5% de leur temps sur les problèmes et 95% de leur temps sur les solutions.</p><p class="quote-author">Tony Robbins</p></div>
+                <div class="quote-card"><p class="quote-text"> La volonté de gagner est importante, mais la volonté de se préparer est vitale.</p><p class="quote-author">Muhammad Ali</p></div>
+                <div class="quote-card"><p class="quote-text"> L’ambition ne connaît pas de repos.</p><p class="quote-author">Serena Williams</p></div>
+                <div class="quote-card"><p class="quote-text">La chance favorise les esprits préparés.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">Une grande ambition commence par de petits pas quotidiens.</p><p class="quote-author">Dalai Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Donnez-moi six heures pour abattre un arbre et je passerai les quatre premières à affûter ma hache.</p><p class="quote-author">Abraham Lincoln</p></div>
+                <div class="quote-card"><p class="quote-text">La seule personne que vous êtes destiné à devenir est celle que vous décidez d’être.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Ne craignez pas d’aller lentement, craignez seulement de rester immobile.</p><p class="quote-author">George Eliot</p></div>
+                <div class="quote-card"><p class="quote-text">La force ne vient pas des capacités physiques, mais d’une volonté indomptable.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Rien ne résiste à une volonté persistante.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text"> Un général compétent remporte la victoire avant même de livrer bataille.</p><p class="quote-author">Sun Tzu</p></div>
+                <div class="quote-card"><p class="quote-text">L’apprentissage ne se termine jamais, la curiosité est sans limite.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text"> Les pensées sont des choses : puissantes lorsqu’elles sont combinées avec la détermination.</p><p class="quote-author">Napoleon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">Allez dans la direction de vos rêves avec courage et détermination.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text"> Restez affamés. Restez fous.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text"> Je n’ai pas échoué. J’ai trouvé 10 000 façons qui ne fonctionnent pas.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text"> La persévérance est très importante. Vous ne devez pas abandonner à moins d’être obligés d’abandonner.</p><p class="quote-author">Elon Musk</p></div>
+                <div class="quote-card"><p class="quote-text"> Ne comparez jamais votre chapitre 1 au chapitre 20 de quelqu’un d’autre.</p><p class="quote-author">Bill Gates</p></div>
+                <div class="quote-card"><p class="quote-text"> Le succès n’est pas final, l’échec n’est pas fatal : c’est le courage de continuer qui compte.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text"> Le succès n’est souvent atteint que par ceux qui n’ont pas peur d’échouer.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">Napoléon Bonaparte : La victoire appartient à celui qui ose.</p><p class="quote-author">Napoléon Bonaparte</p></div>
+                <div class="quote-card"><p class="quote-text"> Les grandes ambitions naissent d’un esprit qui ose rêver.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text"> L’ambition est l’âme du progrès.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text"> Le véritable succès est de progresser vers la sagesse et la vertu.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text"> La connaissance de soi est le début de toute ambition accomplie.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text"> Avant tout, essayez.</p><p class="quote-author">Alexander Graham Bell</p></div>
+                <div class="quote-card"><p class="quote-text"> Chaque acte créatif commence par un acte de courage.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text"> L’ambition est la lumière dans l’obscurité.</p><p class="quote-author">Thomas Carlyle</p></div>
+                <div class="quote-card"><p class="quote-text"> L’enthousiasme sans ambition est un feu sans direction.</p><p class="quote-author">Frank Tyger</p></div>
+                <div class="quote-card"><p class="quote-text"> La persévérance transforme l’ambition en succès.</p><p class="quote-author">Bill Bradley</p></div>
+                <div class="quote-card"><p class="quote-text"> L’ambition doit être accompagnée de discipline.</p><p class="quote-author">John C. Maxwell</p></div>
+                <div class="quote-card"><p class="quote-text"> Ne vous arrêtez jamais avant d’atteindre votre objectif.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text"> Les grands accomplissements nécessitent de grandes ambitions.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text"> La confiance en soi est le premier secret du succès.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text"> La différence entre un rêve et un objectif est un plan.</p><p class="quote-author">Vince Lombardi</p></div>
+                <div class="quote-card"><p class="quote-text"> La seule chose pire que de ne pas atteindre votre objectif est de ne pas en avoir.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text"> Engagez-vous totalement dans ce que vous entreprenez.</p><p class="quote-author">Thomas Jefferson</p></div>
+                <div class="quote-card"><p class="quote-text"> La qualité est plus importante que la quantité.</p><p class="quote-author">Steve Jobs</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>

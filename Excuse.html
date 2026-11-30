@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+        <section id="excuse" class="category-section active">
+    <h2 class="category-title">Excuse</h2>
+    <div class="quotes-grid">
+        <div class="quote-card"><p class="quote-text">Ne trouve pas des excuses, trouve des moyens.</p><p class="quote-author">Benjamin Franklin</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les clous qui construisent une maison d'échec.</p><p class="quote-author">Don Wilder</p></div>
+        <div class="quote-card"><p class="quote-text">Ne fais jamais d'excuses, tes amis n'en ont pas besoin et tes ennemis n'y croiront pas.</p><p class="quote-author">John Wooden</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la monnaie des perdants.</p><p class="quote-author">Dave Anderson</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui veut réussir trouve un moyen, celui qui ne veut pas trouve une excuse.</p><p class="quote-author">Stephen Dolley Jr.</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les outils du rien, elles construisent des monuments de néant.</p><p class="quote-author">Paul Adefarasin</p></div>
+        <div class="quote-card"><p class="quote-text">Une excuse n'est rien de plus qu'un mensonge en habits de cérémonie.</p><p class="quote-author">Doug Firebaugh</p></div>
+        <div class="quote-card"><p class="quote-text">Tu peux avoir des excuses ou tu peux avoir du succès, mais tu ne peux pas avoir les deux.</p><p class="quote-author">Jen Sincero</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses coûtent zéro, mais elles te volent tout.</p><p class="quote-author">Robin Sharma</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un virus qui tue la motivation.</p><p class="quote-author">John Mason</p></div>
+        <div class="quote-card"><p class="quote-text">Si c'est important pour toi, tu trouveras un chemin. Si ce ne l'est pas, tu trouveras une excuse.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont comme des nuages : elles passent, mais elles obscurcissent toujours un moment.</p><p class="quote-author">Vince Lombardi</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des mensonges déguisés en justifications.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">Ne t'excuse jamais d'être toi-même.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne changent jamais les résultats.</p><p class="quote-author">Jack Canfield</p></div>
+        <div class="quote-card"><p class="quote-text">Chaque excuse est une pierre qui bloque ton chemin vers la réussite.</p><p class="quote-author">Zig Ziglar</p></div>
+        <div class="quote-card"><p class="quote-text">Le succès ne connaît pas les excuses.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'ennemi de la responsabilité.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la preuve que tu refuses de changer.</p><p class="quote-author">John C. Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Si tu veux vraiment, tu trouveras une solution ; sinon, tu trouveras une excuse.</p><p class="quote-author">George Washington Carver</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des regrets prématurés.</p><p class="quote-author">William Shakespeare</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la voix de la peur.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Plus tu te justifies, plus tu perds ta crédibilité.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la langue maternelle de l'échec.</p><p class="quote-author">John L. Mason</p></div>
+        <div class="quote-card"><p class="quote-text">Ne gaspille pas ton énergie à expliquer pourquoi tu n'as pas fait, utilise-la pour faire.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne paient jamais les factures.</p><p class="quote-author">Harvey Mackay</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les assassins silencieux des rêves.</p><p class="quote-author">Eric Thomas</p></div>
+        <div class="quote-card"><p class="quote-text">Tu peux avoir une excuse ou un résultat, pas les deux.</p><p class="quote-author">Arnold Schwarzenegger</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des prières adressées aux dieux de l'échec.</p><p class="quote-author">Norman Vincent Peale</p></div>
+        <div class="quote-card"><p class="quote-text">S'excuser quand on a tort est une force, inventer des excuses est une faiblesse.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne changent rien, l'action change tout.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont toujours disponibles, mais les opportunités sont rares.</p><p class="quote-author">Mark Twain</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui excuse sa paresse condamne son avenir.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les béquilles des faibles.</p><p class="quote-author">George Washington</p></div>
+        <div class="quote-card"><p class="quote-text">Plus tu te justifies, plus tu t'éloignes de ton objectif.</p><p class="quote-author">Thomas Edison</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont faciles à trouver, mais les solutions demandent du courage.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la clé qui ferme la porte du succès.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">S'excuser quand on a tort est honorable, mais inventer des excuses est honteux.</p><p class="quote-author">Socrate</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui veut vraiment trouve une raison, celui qui ne veut pas trouve une excuse.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">Le succès ne connaît pas de "mais".</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses détruisent plus de rêves que l'échec lui-même.</p><p class="quote-author">Chris Grosser</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont comme une chaise à bascule : elles donnent quelque chose à faire, mais ne mènent nulle part.</p><p class="quote-author">Lou Holtz</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le langage de ceux qui abandonnent.</p><p class="quote-author">John Mason</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une prison invisible.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">S'excuser sans changer, c'est manipuler.</p><p class="quote-author">Mahatma Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui cherche une excuse la trouvera toujours.</p><p class="quote-author">Benjamin Franklin</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un investissement sans rendement.</p><p class="quote-author">Dale Carnegie</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses justifient la stagnation.</p><p class="quote-author">Peter Drucker</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui s'excuse d'essayer n'a jamais essayé.</p><p class="quote-author">Thomas Jefferson</p></div>
+        <div class="quote-card"><p class="quote-text">Une excuse n'est que le refus d'apprendre.</p><p class="quote-author">Leonardo da Vinci</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses alimentent la procrastination.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">S'excuser quand on a tort est la sagesse, s'excuser toujours est la faiblesse.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la monnaie de ceux qui ne paient jamais le prix du succès.</p><p class="quote-author">Zig Ziglar</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses se trouvent, les victoires se gagnent.</p><p class="quote-author">Mike Tyson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne nourrissent pas la victoire.</p><p class="quote-author">Serena Williams</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une drogue douce qui rend dépendant.</p><p class="quote-author">Robin Sharma</p></div>
+        <div class="quote-card"><p class="quote-text">L'excuse est le plus grand obstacle de la réussite.</p><p class="quote-author">Eric Thomas</p></div>
+        <div class="quote-card"><p class="quote-text">Chaque excuse repousse ton destin.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui s'excuse de tout n'accomplit rien.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les ennemies de la discipline.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses protègent l'ego mais détruisent les résultats.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Plus tu inventes d'excuses, moins tu as de pouvoir.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Une excuse est un mensonge que tu te racontes.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne font pas avancer les horloges.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le vernis du regret.</p><p class="quote-author">Maya Angelou</p></div>
+        <div class="quote-card"><p class="quote-text">Le courage ne connaît pas d'excuse.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les fleurs fanées de la volonté.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui cherche une excuse trouve une porte fermée.</p><p class="quote-author">Henry Ford</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne construisent rien.</p><p class="quote-author">Mark Cuban</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'ennemi du progrès.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Une excuse est toujours plus facile qu'une solution.</p><p class="quote-author">Aristotle Onassis</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le luxe des paresseux.</p><p class="quote-author">Charles Spurgeon</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui vit d'excuses meurt sans résultats.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le déguisement de la peur.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses prolongent la souffrance.</p><p class="quote-author">Dalai Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les mensonges de la raison.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses nourrissent l'échec comme l'eau nourrit une plante.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les barreaux de la prison mentale.</p><p class="quote-author">John Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses coûtent toujours plus cher que l'effort.</p><p class="quote-author">Richard Branson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une dette envers toi-même.</p><p class="quote-author">Wayne Dyer</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le ciment de la médiocrité.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne construisent pas de légendes.</p><p class="quote-author">Michael Jordan</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui invente des excuses trahit ses rêves.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une fuite en arrière.</p><p class="quote-author">Albert Camus</p></div>
+        <div class="quote-card"><p class="quote-text">S'excuser sans agir, c'est insulter le pardon.</p><p class="quote-author">Martin Luther King Jr.</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses repoussent toujours le succès au lendemain.</p><p class="quote-author">John C. Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un poison sucré.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses font du bruit, les résultats parlent.</p><p class="quote-author">Elon Musk</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses t'emprisonnent dans le passé.</p><p class="quote-author">Eckhart Tolle</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la justification de la peur.</p><p class="quote-author">Marianne Williamson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses nourrissent la paresse et affament la réussite.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui ne s'excuse jamais devient arrogant, celui qui s'excuse toujours devient inutile.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses effacent la crédibilité.</p><p class="quote-author">John Wooden</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les racines de l'échec.</p><p class="quote-author">Vince Lombardi</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le manteau du renoncement.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Plus l'excuse est longue, plus le mensonge est grand.</p><p class="quote-author">Publilius Syrus</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne changent pas les faits.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la consolation des perdants.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les limites de l'imagination.</p><p class="quote-author">Walt Disney</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la barrière invisible du succès.</p><p class="quote-author">Jack Canfield</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l’ombre des occasions perdues.</p><p class="quote-author">Charles Dickens</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses affaiblissent le caractère.</p><p class="quote-author">John Locke</p></div>
+        <div class="quote-card"><p class="quote-text">L’excuse d’aujourd’hui devient le regret de demain.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses masquent la vérité, mais ne l’effacent jamais.</p><p class="quote-author">George Orwell</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le voile des échecs.</p><p class="quote-author">Voltaire</p></div>
+        <div class="quote-card"><p class="quote-text">Le succès fuit les excuses.</p><p class="quote-author">Richard Branson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une mauvaise compagnie.</p><p class="quote-author">Andrew Carnegie</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des illusions qui nourrissent l’inaction.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des barrières invisibles.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">L’homme qui excuse sa faiblesse l’entretient.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l’allié de la paresse.</p><p class="quote-author">Dale Carnegie</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses volent du temps.</p><p class="quote-author">Benjamin Franklin</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses rendent l’échec confortable.</p><p class="quote-author">Eric Thomas</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les pierres tombales des rêves.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">Ne trouve pas des excuses, trouve un plan.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les mensonges de l'ego.</p><p class="quote-author">Carl Jung</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne nourrissent pas le progrès.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses coûtent toujours plus que l'effort.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses affaiblissent la volonté.</p><p class="quote-author">Mahatma Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses retardent le succès.</p><p class="quote-author">John Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la mère de l'échec.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui s'excuse échoue deux fois.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses détruisent la discipline.</p><p class="quote-author">Vince Lombardi</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une insulte à la vérité.</p><p class="quote-author">Mark Twain</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'ennemi du travail.</p><p class="quote-author">Thomas Edison</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses condamnent à la médiocrité.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses nourrissent la peur.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses créent des regrets.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des mensonges déguisés.</p><p class="quote-author">Robin Sharma</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne changent pas le passé.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'arme des faibles.</p><p class="quote-author">George Washington</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses paralysent l'action.</p><p class="quote-author">Henry Ford</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une fuite devant la responsabilité.</p><p class="quote-author">Albert Camus</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses enterrent les talents.</p><p class="quote-author">Maya Angelou</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la prison de l'esprit.</p><p class="quote-author">Wayne Dyer</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des freins invisibles.</p><p class="quote-author">Zig Ziglar</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des chaînes légères mais solides.</p><p class="quote-author">John Locke</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des dettes qui ne s'effacent pas.</p><p class="quote-author">Socrate</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses alimentent la défaite.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'art du renoncement.</p><p class="quote-author">Voltaire</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des murs que tu construis toi-même.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne changent pas les faits.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses rendent le mensonge acceptable.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le poison du courage.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui invente des excuses refuse la grandeur.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un luxe dangereux.</p><p class="quote-author">Richard Branson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne sont jamais des solutions.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des illusions confortables.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un obstacle invisible.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses paralysent l'imagination.</p><p class="quote-author">Walt Disney</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des mensonges à répétition.</p><p class="quote-author">Dale Carnegie</p></div>
+        <div class="quote-card"><p class="quote-text">Celui qui vit d'excuses finit pauvre en résultats.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses rendent l'échec acceptable.</p><p class="quote-author">Eric Thomas</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la consolation des médiocres.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une justification de l'inaction.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses masquent les peurs.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la voie de la facilité.</p><p class="quote-author">Mark Cuban</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses entretiennent la stagnation.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont une dette d'honneur non payée.</p><p class="quote-author">Socrate</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses empêchent l'évolution.</p><p class="quote-author">Carl Jung</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le masque du renoncement.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'ennemi du courage.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses tuent plus de rêves que l'échec.</p><p class="quote-author">Suzy Kassem</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la justification de la peur.</p><p class="quote-author">Marianne Williamson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses détruisent l'intégrité.</p><p class="quote-author">John Wooden</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne résolvent jamais rien.</p><p class="quote-author">Peter Drucker</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la langue des défaitistes.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un poison mental.</p><p class="quote-author">Deepak Chopra</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne t'amèneront jamais au sommet.</p><p class="quote-author">Richard Branson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne bâtissent aucune victoire.</p><p class="quote-author">Serena Williams</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des histoires que tu racontes pour rester immobile.</p><p class="quote-author">Robin Sharma</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne produisent que des regrets.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne nourrissent pas les résultats.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses font perdre du temps et de l'énergie.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'ennemi du progrès.</p><p class="quote-author">Elon Musk</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses effacent la responsabilité.</p><p class="quote-author">Jack Welch</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des chaînes invisibles.</p><p class="quote-author">Carl Jung</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses coûtent plus cher que le risque.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les amis de la paresse.</p><p class="quote-author">Benjamin Franklin</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la racine de l'inaction.</p><p class="quote-author">Henry David Thoreau</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ne servent qu'à tromper soi-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont le miroir de la peur.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des obstacles déguisés.</p><p class="quote-author">Napoleon Hill</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses rendent impossible ce qui était possible.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses rendent faibles les forts.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses ruinent les opportunités.</p><p class="quote-author">Warren Buffett</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un mur contre la discipline.</p><p class="quote-author">Vince Lombardi</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'illusion des vaincus.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses transforment les rêves en regrets.</p><p class="quote-author">Jim Rohn</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses paralysent l'esprit créatif.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont un piège invisible.</p><p class="quote-author">John Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses remplacent la responsabilité.</p><p class="quote-author">Brian Tracy</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses volent l'avenir.</p><p class="quote-author">Les Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses limitent le potentiel.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont l'art de s'arrêter avant d'essayer.</p><p class="quote-author">Zig Ziglar</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la preuve du manque de volonté.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont les ennemis de la croissance.</p><p class="quote-author">Peter Drucker</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont la barrière des grands rêves.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses empêchent l'excellence.</p><p class="quote-author">Robin Sharma</p></div>
+        <div class="quote-card"><p class="quote-text">Les excuses sont des mensonges qui bloquent le progrès.</p><p class="quote-author">Nelson Mandela</p></div>
+    </div>
+</section>
+
+
+
+    
+</body>
+</html>

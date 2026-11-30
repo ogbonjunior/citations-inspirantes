@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="capacite" class="category-section active">
+            <h2 class="category-title">Capacité</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">Quand on veut, on peut.</p><p class="quote-author">Napoléon Bonaparte</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère qu'il faut vivre, et non un problème à résoudre.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">L'avenir appartient à ceux qui croient en la beauté de leurs rêves.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès c'est tomber sept fois, se relever huit.</p><p class="quote-author">Proverbe japonais</p></div>
+                <div class="quote-card"><p class="quote-text">La seule limite à notre épanouissement de demain sera nos doutes d'aujourd'hui.</p><p class="quote-author">Franklin D. Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">Vous ne pouvez pas traverser la mer simplement en regardant l'eau.</p><p class="quote-author">Rabindranath Tagore</p></div>
+                <div class="quote-card"><p class="quote-text">Croire en soi, c'est déjà presque réussir.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Tout est impossible jusqu'à ce que quelqu'un le fasse.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">La meilleure façon de prédire l'avenir est de le créer.</p><p class="quote-author">Peter Drucker</p></div>
+                <div class="quote-card"><p class="quote-text">Le courage n'est pas l'absence de peur, mais la capacité de vaincre ce qui fait peur.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">Visez toujours la lune, même si vous ratez, vous atterrirez parmi les étoiles.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas quelque chose de tout fait. Il découle de vos propres actions.</p><p class="quote-author">Dalaï Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Mark Zuckerberg</p></div>
+                <div class="quote-card"><p class="quote-text">Votre temps est limité, ne le gâchez pas en menant une existence qui n'est pas la vôtre.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Sois le changement que tu veux voir dans le monde.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">L'imagination est plus importante que le savoir.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">On reconnaît l'arbre à ses fruits, et l'homme à ses actions.</p><p class="quote-author">Jean de La Fontaine</p></div>
+                <div class="quote-card"><p class="quote-text">Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas d'hommes self-made. On est tous le produit de milliers d'autres.</p><p class="quote-author">Les Brown</p></div>
+                <div class="quote-card"><p class="quote-text">La vie, c'est comme une bicyclette, il faut avancer pour ne pas perdre l'équilibre.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès est un mauvais professeur. Il pousse les gens intelligents à croire qu'ils sont infaillibles.</p><p class="quote-author">Bill Gates</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la sophistication suprême.</p><p class="quote-author">Léonard de Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">N'attendez pas que les circonstances soient idéales pour agir. Agissez et rendez les circonstances idéales.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">La mesure de l'intelligence est la capacité à changer.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de honte à préférer le bonheur.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">La seule chose qui empêche nos rêves de se réaliser, c'est la peur de l'échec.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">L'éducation est l'arme la plus puissante pour changer le monde.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus difficile n'est pas de monter, mais de rester en haut.</p><p class="quote-author">Ferdinand Foch</p></div>
+                <div class="quote-card"><p class="quote-text">La chance, ça n'existe pas. Ce que vous appelez chance, c'est l'attention aux détails.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La véritable générosité envers l'avenir consiste à tout donner au présent.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le but n'est pas toujours meant to be reached, il sert souvent de cible à viser.</p><p class="quote-author">Bruce Lee</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est la capacité de transformer la vision en réalité.</p><p class="quote-author">Warren Bennis</p></div>
+                <div class="quote-card"><p class="quote-text">Le doute est le commencement de la sagesse.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand ennemi de la connaissance n'est pas l'ignorance, c'est l'illusion de la connaissance.</p><p class="quote-author">Stephen Hawking</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce qui vous arrive pendant que vous êtes occupé à faire d'autres projets.</p><p class="quote-author">John Lennon</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire l'avenir.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">La maturité, c'est d'avoir retrouvé le sérieux qu'on avait au jeu quand on était enfant.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a point de génie sans un grain de folie.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La confiance en soi est le premier secret du succès.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand plaisir de l'homme, c'est de faire ce que l'on dit qu'il ne peut pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+                <div class="quote-card"><p class="quote-text">L'art de la vie est de savoir s'adapter.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La patience est amère, mais son fruit est doux.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">Le monde appartient à ceux qui ont soif d'apprendre.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La qualité n'est jamais un accident; elle est toujours le résultat d'un effort intelligent.</p><p class="quote-author">John Ruskin</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de la vie est de donner vie à un but.</p><p class="quote-author">Victor Frankl</p></div>
+                <div class="quote-card"><p class="quote-text">L'action est la clé fondamentale de tout succès.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand danger pour la plupart d'entre nous n'est pas que notre but soit trop élevé et que nous le manquions, mais qu'il soit trop bas et que nous l'atteignions.</p><p class="quote-author">Michel-Ange</p></div>
+                <div class="quote-card"><p class="quote-text">La persévérance est le travail dur que vous faites après avoir été fatigué du travail dur que vous avez déjà fait.</p><p class="quote-author">Newt Gingrich</p></div>
+                <div class="quote-card"><p class="quote-text">Le génie est fait de 1% d'inspiration et de 99% de transpiration.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la gloire de l'expression.</p><p class="quote-author">Walt Whitman</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est une affaire de courage, pas de titre.</p><p class="quote-author">Robin Sharma</p></div>
+                <div class="quote-card"><p class="quote-text">La seule personne que vous êtes destiné à devenir est la personne que vous décidez d'être.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bon sens est la chose du monde la mieux partagée.</p><p class="quote-author">René Descartes</p></div>
+                <div class="quote-card"><p class="quote-text">La liberté n'est pas l'absence d'engagement, mais la capacité de choisir.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas la clé du bonheur. Le bonheur est la clé du succès.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">La meilleure revanche, c'est le succès colossal.</p><p class="quote-author">Frank Sinatra</p></div>
+                <div class="quote-card"><p class="quote-text">Le doute tue plus de rêves que l'échec n'en tuera jamais.</p><p class="quote-author">Suzy Kassem</p></div>
+                <div class="quote-card"><p class="quote-text">La discipline est le pont entre les objectifs et l'accomplissement.</p><p class="quote-author">Jim Rohn</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand exploit de l'homme est de dominer ses propres défauts.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est simple, mais nous insistons à la compliquer.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Le changement ne viendra pas si nous attendons une autre personne ou un autre moment. Nous sommes ceux que nous attendons.</p><p class="quote-author">Barack Obama</p></div>
+                <div class="quote-card"><p class="quote-text">La gratitude transforme ce que nous avons en assez.</p><p class="quote-author">Melody Beattie</p></div>
+                <div class="quote-card"><p class="quote-text">Le pouvoir de l'imagination nous rend infinis.</p><p class="quote-author">John Muir</p></div>
+                <div class="quote-card"><p class="quote-text">La passion est le moteur qui mène vers l'excellence.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de l'apprentissage est la croissance, et notre esprit, contrairement à notre corps, peut continuer à croître tout au long de notre vie.</p><p class="quote-author">Mortimer Adler</p></div>
+                <div class="quote-card"><p class="quote-text">La créativité, c'est l'intelligence qui s'amuse.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès consiste à obtenir ce que vous voulez. Le bonheur à apprécier ce que vous obtenez.</p><p class="quote-author">Dale Carnegie</p></div>
+                <div class="quote-card"><p class="quote-text">La détermination d'aujourd'hui prépare le succès de demain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau voyage, c'est celui qu'on n'a pas encore fait.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La victoire est toujours possible pour la personne qui refuse de se battre.</p><p class="quote-author">Napoléon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">Le savoir parle, mais la sagesse écoute.</p><p class="quote-author">Jimi Hendrix</p></div>
+                <div class="quote-card"><p class="quote-text">La gentillesse est un langage que les sourds peuvent entendre et que les aveugles peuvent voir.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">Le courage est la résistance à la peur, la maîtrise de la peur, pas l'absence de peur.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">La fonction de leader est de produire plus de leaders, pas plus de suiveurs.</p><p class="quote-author">Ralph Nader</p></div>
+                <div class="quote-card"><p class="quote-text">Le pessimiste se plaint du vent, l'optimiste attend qu'il change, le réaliste ajuste les voiles.</p><p class="quote-author">William Arthur Ward</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans les yeux de celui qui regarde.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps est plus précieux que l'argent. Vous pouvez obtenir plus d'argent, mais vous ne pouvez pas obtenir plus de temps.</p><p class="quote-author">Jim Rohn</p></div>
+                <div class="quote-card"><p class="quote-text">La seule façon de faire du bon travail est d'aimer ce que vous faites.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Le rire est le soleil qui chasse l'hiver du visage humain.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La modération des petites choses est plus importante que l'abondance des grandes.</p><p class="quote-author">Proverbe arabe</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas définitif, l'échec n'est pas fatal : c'est le courage de continuer qui compte.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est 10% ce qui vous arrive et 90% comment vous y réagissez.</p><p class="quote-author">Charles R. Swindoll</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand respect que l'on puisse montrer à une idée est de la mettre en pratique.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la sophistication suprême.</p><p class="quote-author">Léonard de Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">Le talent gagne des matches, mais le travail d'équipe et l'intelligence gagnent des championnats.</p><p class="quote-author">Michael Jordan</p></div>
+                <div class="quote-card"><p class="quote-text">La peur est le chemin vers le côté obscur. La peur mène à la colère, la colère mène à la haine, la haine mène à la souffrance.</p><p class="quote-author">Yoda (George Lucas)</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de l'éducation est de remplir un esprit vide avec un esprit ouvert.</p><p class="quote-author">Malcolm Forbes</p></div>
+                <div class="quote-card"><p class="quote-text">La différence entre l'ordinaire et l'extraordinaire est ce petit "extra".</p><p class="quote-author">Jimmy Johnson</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est une affaire de service, pas de statut.</p><p class="quote-author">Simon Sinek</p></div>
+                <div class="quote-card"><p class="quote-text">La créativité, c'est inventer, expérimenter, grandir, prendre des risques, briser les règles, faire des erreurs et s'amuser.</p><p class="quote-author">Mary Lou Cook</p></div>
+                <div class="quote-card"><p class="quote-text">Le silence est une source de grande force.</p><p class="quote-author">Lao Tzu</p></div>
+                <div class="quote-card"><p class="quote-text">La volonté trouve un chemin.</p><p class="quote-author">Orison Swett Marden</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas la destination, c'est le voyage.</p><p class="quote-author">Zig Ziglar</p></div>
+                <div class="quote-card"><p class="quote-text">La joie est en tout ; il faut savoir l'extraire.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand échec est de ne pas avoir essayé.</p><p class="quote-author">Wayne Gretzky</p></div>
+                <div class="quote-card"><p class="quote-text">La connaissance s'acquiert par l'expérience, tout le reste n'est que de l'information.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le bon leader est celui qui, ayant accompli sa tâche, les gens disent : "C'est nous qui l'avons fait".</p><p class="quote-author">Lao Tzu</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un défi à relever, un bonheur à mériter, une aventure à tenter.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Le changement est la loi de la vie. Et ceux qui regardent seulement vers le passé ou le présent sont certains de rater l'avenir.</p><p class="quote-author">John F. Kennedy</p></div>
+                <div class="quote-card"><p class="quote-text">La patience est la clé de la délivrance.</p><p class="quote-author">Proverbe persan</p></div>
+                <div class="quote-card"><p class="quote-text">Le courage n'est pas de ne pas avoir peur, mais de vaincre sa peur.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">La reconnaissance est la mémoire du cœur.</p><p class="quote-author">Jean-Baptiste Massieu</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez donner est le bonheur que vous partagez.</p><p class="quote-author">Robert Ingersoll</p></div>
+                <div class="quote-card"><p class="quote-text">La vie sans amour est comme un arbre sans fleurs ni fruits.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas de toujours réussir, mais de ne jamais abandonner.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la clé du bonheur.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de la vie est de vivre une vie qui a un but.</p><p class="quote-author">Richard Leider</p></div>
+                <div class="quote-card"><p class="quote-text">La confiance est comme une gomme, elle diminue après chaque erreur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Jack Ma</p></div>
+                <div class="quote-card"><p class="quote-text">La persévérance est la mère de la chance.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership n'est pas un titre ou une position, c'est l'action et l'exemple.</p><p class="quote-author">Cory Booker</p></div>
+                <div class="quote-card"><p class="quote-text">La gratitude est la plus belle des vertus.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'est pas chose aisée. Il est très difficile de le trouver en nous, et impossible de le trouver ailleurs.</p><p class="quote-author">Nicolas Chamfort</p></div>
+                <div class="quote-card"><p class="quote-text">La créativité, c'est l'intelligence qui s'amuse.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès est un état d'esprit. Si vous voulez réussir, commencez par penser que vous êtes un succès.</p><p class="quote-author">Joyce Brothers</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est faite de petites victoires.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le doute est le commencement de la sagesse.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La meilleure façon de prédire l'avenir est de l'inventer.</p><p class="quote-author">Alan Kay</p></div>
+                <div class="quote-card"><p class="quote-text">Le travail acharné bat le talent quand le talent ne travaille pas dur.</p><p class="quote-author">Tim Notke</p></div>
+                <div class="quote-card"><p class="quote-text">La paix vient de l'intérieur. Ne la cherchez pas à l'extérieur.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand pouvoir de l'homme est sa capacité de choisir.</p><p class="quote-author">J. Martin Kohe</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de la vie réside dans les détails.</p><p class="quote-author">Frank Lloyd Wright</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas la clé du bonheur. Le bonheur est la clé du succès.</p><p class="quote-author">Herman Cain</p></div>
+                <div class="quote-card"><p class="quote-text">La discipline est la partie la plus importante du succès.</p><p class="quote-author">Truman Capote</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de l'art est de représenter non pas l'apparence externe des choses, mais leur signification intérieure.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Søren Kierkegaard</p></div>
+                <div class="quote-card"><p class="quote-text">Le courage est la première des qualités humaines, car elle garantit toutes les autres.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la sophistication suprême.</p><p class="quote-author">Clare Boothe Luce</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est la capacité de transformer la vision en réalité.</p><p class="quote-author">Warren Bennis</p></div>
+                <div class="quote-card"><p class="quote-text">La joie est en tout ; il faut savoir l'extraire.</p><p class="quote-author">Hippocrate</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand exploit est de dominer ses propres défauts.</p><p class="quote-author">Bénédict de Spinoza</p></div>
+                <div class="quote-card"><p class="quote-text">La confiance en soi est le premier secret du succès.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès consiste à aller d'échec en échec sans perdre son enthousiasme.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La patience est amère, mais son fruit est doux.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">Le génie est fait de 1% d'inspiration et de 99% de transpiration.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce qui vous arrive pendant que vous êtes occupé à faire d'autres projets.</p><p class="quote-author">Allen Saunders</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus difficile n'est pas de monter, mais de rester en haut.</p><p class="quote-author">Ferdinand Foch</p></div>
+                <div class="quote-card"><p class="quote-text">La chance, ça n'existe pas. Ce que vous appelez chance, c'est l'attention aux détails.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La véritable générosité envers l'avenir consiste à tout donner au présent.</p><p class="quote-author">Albert Camus</p></div>
+                <div class="quote-card"><p class="quote-text">Le but n'est pas toujours meant to be reached, il sert souvent de cible à viser.</p><p class="quote-author">Bruce Lee</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est la capacité de transformer la vision en réalité.</p><p class="quote-author">Warren Bennis</p></div>
+                <div class="quote-card"><p class="quote-text">Le doute est le commencement de la sagesse.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand ennemi de la connaissance n'est pas l'ignorance, c'est l'illusion de la connaissance.</p><p class="quote-author">Stephen Hawking</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce qui vous arrive pendant que vous êtes occupé à faire d'autres projets.</p><p class="quote-author">John Lennon</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire l'avenir.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">La maturité, c'est d'avoir retrouvé le sérieux qu'on avait au jeu quand on était enfant.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a point de génie sans un grain de folie.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La confiance en soi est le premier secret du succès.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand plaisir de l'homme, c'est de faire ce que l'on dit qu'il ne peut pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+                <div class="quote-card"><p class="quote-text">L'art de la vie est de savoir s'adapter.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La patience est amère, mais son fruit est doux.</p><p class="quote-author">Jean-Jacques Rousseau</p></div>
+                <div class="quote-card"><p class="quote-text">Le monde appartient à ceux qui ont soif d'apprendre.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La qualité n'est jamais un accident; elle est toujours le résultat d'un effort intelligent.</p><p class="quote-author">John Ruskin</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de la vie est de donner vie à un but.</p><p class="quote-author">Victor Frankl</p></div>
+                <div class="quote-card"><p class="quote-text">L'action est la clé fondamentale de tout succès.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand danger pour la plupart d'entre nous n'est pas que notre but soit trop élevé et que nous le manquions, mais qu'il soit trop bas et que nous l'atteignions.</p><p class="quote-author">Michel-Ange</p></div>
+                <div class="quote-card"><p class="quote-text">La persévérance est le travail dur que vous faites après avoir été fatigué du travail dur que vous avez déjà fait.</p><p class="quote-author">Newt Gingrich</p></div>
+                <div class="quote-card"><p class="quote-text">Le génie est fait de 1% d'inspiration et de 99% de transpiration.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la gloire de l'expression.</p><p class="quote-author">Walt Whitman</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est une affaire de courage, pas de titre.</p><p class="quote-author">Robin Sharma</p></div>
+                <div class="quote-card"><p class="quote-text">La seule personne que vous êtes destiné à devenir est la personne que vous décidez d'être.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Le bon sens est la chose du monde la mieux partagée.</p><p class="quote-author">René Descartes</p></div>
+                <div class="quote-card"><p class="quote-text">La liberté n'est pas l'absence d'engagement, mais la capacité de choisir.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas la clé du bonheur. Le bonheur est la clé du succès.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">La meilleure revanche, c'est le succès colossal.</p><p class="quote-author">Frank Sinatra</p></div>
+                <div class="quote-card"><p class="quote-text">Le doute tue plus de rêves que l'échec n'en tuera jamais.</p><p class="quote-author">Suzy Kassem</p></div>
+                <div class="quote-card"><p class="quote-text">La discipline est le pont entre les objectifs et l'accomplissement.</p><p class="quote-author">Jim Rohn</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand exploit de l'homme est de dominer ses propres défauts.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est simple, mais nous insistons à la compliquer.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Le changement ne viendra pas si nous attendons une autre personne ou un autre moment. Nous sommes ceux que nous attendons.</p><p class="quote-author">Barack Obama</p></div>
+                <div class="quote-card"><p class="quote-text">La gratitude transforme ce que nous avons en assez.</p><p class="quote-author">Melody Beattie</p></div>
+                <div class="quote-card"><p class="quote-text">Le pouvoir de l'imagination nous rend infinis.</p><p class="quote-author">John Muir</p></div>
+                <div class="quote-card"><p class="quote-text">La passion est le moteur qui mène vers l'excellence.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de l'apprentissage est la croissance, et notre esprit, contrairement à notre corps, peut continuer à croître tout au long de notre vie.</p><p class="quote-author">Mortimer Adler</p></div>
+                <div class="quote-card"><p class="quote-text">La créativité, c'est l'intelligence qui s'amuse.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès consiste à obtenir ce que vous voulez. Le bonheur à apprécier ce que vous obtenez.</p><p class="quote-author">Dale Carnegie</p></div>
+                <div class="quote-card"><p class="quote-text">La déterminination d'aujourd'hui prépare le succès de demain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau voyage, c'est celui qu'on n'a pas encore fait.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La victoire est toujours possible pour la personne qui refuse de se battre.</p><p class="quote-author">Napoléon Hill</p></div>
+                <div class="quote-card"><p class="quote-text">Le savoir parle, mais la sagesse écoute.</p><p class="quote-author">Jimi Hendrix</p></div>
+                <div class="quote-card"><p class="quote-text">La gentillesse est un langage que les sourds peuvent entendre et que les aveugles peuvent voir.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">Le courage est la résistance à la peur, la maîtrise de la peur, pas l'absence de peur.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">La fonction de leader est de produire plus de leaders, pas plus de suiveurs.</p><p class="quote-author">Ralph Nader</p></div>
+                <div class="quote-card"><p class="quote-text">Le pessimiste se plaint du vent, l'optimiste attend qu'il change, le réaliste ajuste les voiles.</p><p class="quote-author">William Arthur Ward</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans les yeux de celui qui regarde.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps est plus précieux que l'argent. Vous pouvez obtenir plus d'argent, mais vous ne pouvez pas obtenir plus de temps.</p><p class="quote-author">Jim Rohn</p></div>
+                <div class="quote-card"><p class="quote-text">La seule façon de faire du bon travail est d'aimer ce que vous faites.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">Le rire est le soleil qui chasse l'hiver du visage humain.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La modération des petites choses est plus importante que l'abondance des grandes.</p><p class="quote-author">Proverbe arabe</p></div>
+                <div class="quote-card"><p class="quote-text">Le succès n'est pas définitif, l'échec n'est pas fatal : c'est le courage de continuer qui compte.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est 10% ce qui vous arrive et 90% comment vous y réagissez.</p><p class="quote-author">Charles R. Swindoll</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand respect que l'on puisse montrer à une idée est de la mettre en pratique.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">La simplicité est la sophistication suprême.</p><p class="quote-author">Léonard de Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">Le talent gagne des matches, mais le travail d'équipe et l'intelligence gagnent des championnats.</p><p class="quote-author">Michael Jordan</p></div>
+                <div class="quote-card"><p class="quote-text">La peur est le chemin vers le côté obscur. La peur mène à la colère, la colère mène à la haine, la haine mène à la souffrance.</p><p class="quote-author">Yoda (George Lucas)</p></div>
+                <div class="quote-card"><p class="quote-text">Le but de l'éducation est de remplir un esprit vide avec un esprit ouvert.</p><p class="quote-author">Malcolm Forbes</p></div>
+                <div class="quote-card"><p class="quote-text">La différence entre l'ordinaire et l'extraordinaire est ce petit "extra".</p><p class="quote-author">Jimmy Johnson</p></div>
+                <div class="quote-card"><p class="quote-text">Le leadership est une affaire de service, pas de statut.</p><p class="quote-author">Simon Sinek</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>

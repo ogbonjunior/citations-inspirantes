@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <section id="etre-soi-meme" class="category-section active">
+    <h2 class="category-title">Être soi-même</h2>
+    <div class="quotes-grid">
+        <div class="quote-card"><p class="quote-text">Soyez vous-même, tous les autres sont déjà pris.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Je préfère être un superbe original qu'une copie médiocre.</p><p class="quote-author">Judy Garland</p></div>
+        <div class="quote-card"><p class="quote-text">Votre temps est limité, ne le gâchez pas en menant une existence qui n'est pas la vôtre.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Etre soi-même dans un monde qui tente constamment de faire de vous quelque chose d'autre est le plus grand des accomplissements.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Je suis reconnaissant d'être qui je suis, sans permission de personne.</p><p class="quote-author">Maya Angelou</p></div>
+        <div class="quote-card"><p class="quote-text">La liberté, c'est de choisir sa propre peur.</p><p class="quote-author">Amélie Nothomb</p></div>
+        <div class="quote-card"><p class="quote-text">Connaître les autres, c'est sagesse. Se connaître soi-même, c'est sagesse supérieure.</p><p class="quote-author">Lao Tzu</p></div>
+        <div class="quote-card"><p class="quote-text">Pour être irremplaçable, il faut être différente.</p><p class="quote-author">Coco Chanel</p></div>
+        <div class="quote-card"><p class="quote-text">La plus grande gloire n'est pas de ne jamais tomber, mais de se relever à chaque chute.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">N'imitez personne. Un être original est toujours un phénomène.</p><p class="quote-author">George Sand</p></div>
+        <div class="quote-card"><p class="quote-text">Ce que vous êtes crie si fort à mes oreilles que je n'entends pas ce que vous dites.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">L'individu a toujours dû lutter pour ne pas être submergé par la tribu. Si vous essayez, vous serez souvent seul, et parfois effrayé. Mais aucun prix n'est trop élevé pour le privilège de se posséder soi-même.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+        <div class="quote-card"><p class="quote-text">Pourquoi essayer de suivre l'opinion des autres quand vous pouvez créer la vôtre ?</p><p class="quote-author">Diane von Fürstenberg</p></div>
+        <div class="quote-card"><p class="quote-text">L'authenticité est la collection de choix que nous faisons chaque jour. Ce sont les choix qui représentent qui nous sommes vraiment.</p><p class="quote-author">Brene Brown</p></div>
+        <div class="quote-card"><p class="quote-text">Sois toi-même, les autres sont déjà pris.</p><p class="quote-author">Bernard Shaw</p></div>
+        <div class="quote-card"><p class="quote-text">La pire solitude est de ne pas être à l'aise avec soi-même.</p><p class="quote-author">Mark Twain</p></div>
+        <div class="quote-card"><p class="quote-text">Je ne veux pas que ma life soit modelée par des gens qui n'ont même pas le courage de vivre la leur.</p><p class="quote-author">André Malraux</p></div>
+        <div class="quote-card"><p class="quote-text">Le privilège d'une vie est de devenir qui vous êtes véritablement.</p><p class="quote-author">Carl Gustav Jung</p></div>
+        <div class="quote-card"><p class="quote-text">Ne vous laissez pas mettre dans des cases. N'acceptez les définitions que d'une seule personne : vous-même.</p><p class="quote-author">Michelle Obama</p></div>
+        <div class="quote-card"><p class="quote-text">Là où tu es, sois-y.</p><p class="quote-author">Proverbe Zen</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus difficile dans la vie est de savoir qui tu es.</p><p class="quote-author">Joni Mitchell</p></div>
+        <div class="quote-card"><p class="quote-text">Accepte ce qui est, laisse aller ce qui était et aie confiance en ce qui sera.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">La confiance en soi est le premier secret du succès.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Ne vous comparez à personne. Vous pourriez devenir vaniteux ou amer, car il y aura toujours des gens plus grands et des gens plus petits que vous.</p><p class="quote-author">Max Ehrmann</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur, c'est lorsque vos actes sont en accord avec vos paroles.</p><p class="quote-author">Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Je suis l'artiste de ma propre vie. J'utilise parfois trop de bleu.</p><p class="quote-author">Pablo Picasso</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est très simple, mais nous insistons pour la rendre compliquée.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">N'attendez pas que les autres vous donnent la permission d'être vous-même.</p><p class="quote-author">Iyanla Vanzant</p></div>
+        <div class="quote-card"><p class="quote-text">Là où vos talents et les besoins du monde se rencontrent, là se trouve votre vocation.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">Le day où vous déciderez d'être vous-même, ce jour-là, vous connaîtrez la vraie liberté.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le courage est la première des qualités humaines, car elle garantit toutes les autres.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">Ne soyez pas poussière que la route emporte, soyez la route elle-même.</p><p class="quote-author">Rûmî</p></div>
+        <div class="quote-card"><p class="quote-text">La folie, c'est de se comporter toujours de la même manière et d'attendre un résultat différent.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">La seule personne que vous êtes destiné à devenir est la personne que vous décidez d'être.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Je préfère marcher seule que avec une foule qui va dans la mauvaise direction.</p><p class="quote-author">Diane Nash</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour de soi est le point de départ de la croissance de la personne qui a le courage de prendre en charge sa propre existence.</p><p class="quote-author">Virginia Satir</p></div>
+        <div class="quote-card"><p class="quote-text">Ne perdez pas votre authenticité pour plaire à ceux qui ne peuvent pas vous voir pour qui vous êtes.</p><p class="quote-author">Oprah Winfrey</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur, c'est de se sentir à sa place.</p><p class="quote-author">Gustave Flaubert</p></div>
+        <div class="quote-card"><p class="quote-text">La vie n'est pas de trouver qui tu es, c'est de créer qui tu es.</p><p class="quote-author">George Bernard Shaw</p></div>
+        <div class="quote-card"><p class="quote-text">La plus grande aventure est d'être soi-même.</p><p class="quote-author">Thomas Merton</p></div>
+        <div class="quote-card"><p class="quote-text">Je ne suis pas bizarre, je suis une édition limitée.</p><p class="quote-author">Salvador Dalí</p></div>
+        <div class="quote-card"><p class="quote-text">La simplicité est la sophistication suprême.</p><p class="quote-author">Léonard de Vinci</p></div>
+        <div class="quote-card"><p class="quote-text">La voix intérieure me dit de poursuivre la lutte contre l'injustice.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">L'échec est le condiment qui donne sa saveur au succès.</p><p class="quote-author">Truman Capote</p></div>
+        <div class="quote-card"><p class="quote-text">Le but n'est pas de vivre éternellement, mais de créer quelque chose qui le fera.</p><p class="quote-author">Andy Warhol</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est ce qui nous arrive pendant que nous sommes occupés à faire d'autres projets.</p><p class="quote-author">John Lennon</p></div>
+        <div class="quote-card"><p class="quote-text">La beauté commence au moment où vous décidez d'être vous-même.</p><p class="quote-author">Coco Chanel</p></div>
+        <div class="quote-card"><p class="quote-text">Il n'y a qu'une seule chose qui rend un rêve impossible à réaliser : la peur de l'échec.</p><p class="quote-author">Paulo Coelho</p></div>
+        <div class="quote-card"><p class="quote-text">Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">La seule limite à notre épanouissement de demain sera nos doutes d'aujourd'hui.</p><p class="quote-author">Franklin D. Roosevelt</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Mark Zuckerberg</p></div>
+        <div class="quote-card"><p class="quote-text">La créativité, c'est l'intelligence qui s'amuse.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Ne craignez pas la perfection, vous ne l'atteindrez jamais.</p><p class="quote-author">Salvador Dalí</p></div>
+        <div class="quote-card"><p class="quote-text">Votre vie est votre message au monde. Faites en sorte qu'elle soit inspirante.</p><p class="quote-author">Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">L'imagination est plus importante que le savoir.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">La meilleure façon de prédire l'avenir est de le créer.</p><p class="quote-author">Peter Drucker</p></div>
+        <div class="quote-card"><p class="quote-text">Le travail que vous aimez n'est pas du travail.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère qu'il faut vivre, et non un problème à résoudre.</p><p class="quote-author">Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas quelque chose de tout fait. Il vient de vos propres actions.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">La gratitude transforme ce que nous avons en assez.</p><p class="quote-author">Melody Beattie</p></div>
+        <div class="quote-card"><p class="quote-text">La paix vient de l'intérieur. Ne la cherchez pas à l'extérieur.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">Le changement commence par soi-même.</p><p class="quote-author">Leo Tolstoy</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un miroir : elle renvoie à celui qui s'y regarde l'image de ses propres pensées.</p><p class="quote-author">Wayne Dyer</p></div>
+        <div class="quote-card"><p class="quote-text">Le seul vrai voyage, ce ne serait pas d'aller vers de nouveaux paysages, mais d'avoir d'autres yeux.</p><p class="quote-author">Marcel Proust</p></div>
+        <div class="quote-card"><p class="quote-text">La simplicité est la clé du bonheur.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est trop courte pour être petite.</p><p class="quote-author">Benjamin Disraeli</p></div>
+        <div class="quote-card"><p class="quote-text">Le courage n'est pas l'absence de peur, mais la capacité de vaincre ce qui fait peur.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">La plus grande gloire est de tomber sept fois et de se relever huit.</p><p class="quote-author">Proverbe japonais</p></div>
+        <div class="quote-card"><p class="quote-text">Le succès n'est pas la clé du bonheur. Le bonheur est la clé du succès.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi à relever, un bonheur à mériter, une aventure à tenter.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur, c'est quand ce que vous pensez, ce que vous dites et ce que vous faites sont en harmonie.</p><p class="quote-author">Mahatma Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">La seule façon de faire du bon travail est d'aimer ce que vous faites.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Le but de la vie est de vivre une vie qui a un but.</p><p class="quote-author">Richard Leider</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un processus de devenir, une combinaison d'états que nous devons traverser.</p><p class="quote-author">Anaïs Nin</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas une destination, c'est une façon de voyager.</p><p class="quote-author">Margaret Lee Runbeck</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est ce que nous en faisons. Toujours a été, toujours sera.</p><p class="quote-author">Grandma Moses</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">William Saroyan</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un cadeau, et elle nous offre le privilège, l'opportunité et la responsabilité de rendre quelque chose en devenant plus.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de décider d'être heureux.</p><p class="quote-author">Abraham Lincoln</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est trop importante pour être prise au sérieux.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisur de la vie est de faire ce que les gens disent que vous ne pouvez pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Søren Kierkegaard</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la signification et le but de la vie, tout le but et la fin de l'existence humaine.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un roman que nous écrivons nous-mêmes.</p><p class="quote-author">Jules Renard</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Jack Ma</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un papillon qui, lorsqu'il est poursuivi, est toujours juste au-delà de votre portée, mais qui, si vous vous asseyez tranquillement, peut se poser sur vous.</p><p class="quote-author">Nathaniel Hawthorne</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la vie est d'être aimé pour ce que l'on est, ou plutôt, d'être aimé malgré ce que l'on est.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est une aventure audacieuse ou elle n'est rien.</p><p class="quote-author">Helen Keller</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas chose aisée. Il est très difficile de le trouver en nous, et impossible de le trouver ailleurs.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un rêve pour les sages, un jeu pour les fous, une comédie pour les riches, une tragédie pour les pauvres.</p><p class="quote-author">Sholom Aleichem</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">Albert Camus</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un don de la nature... mais c'est aussi un art.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se double si on le partage.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un processus de création permanent.</p><p class="quote-author">Joseph Campbell</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire le bien.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la vie est la conviction que nous sommes aimés.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas une station où l'on arrive, mais une manière de voyager.</p><p class="quote-author">Margaret Lee Runbeck</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un cadeau, et elle nous offre le privilège, l'opportunité et la responsabilité de rendre quelque chose en devenant plus.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">William Saroyan</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est ce que nous en faisons. Toujours a été, toujours sera.</p><p class="quote-author">Grandma Moses</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de décider d'être heureux.</p><p class="quote-author">Abraham Lincoln</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est trop importante pour être prise au sérieux.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire ce que les gens disent que vous ne pouvez pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Søren Kierkegaard</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la signification et le but de la vie, tout le but et la fin de l'existence humaine.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un roman que nous écrivons nous-mêmes.</p><p class="quote-author">Jules Renard</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Jack Ma</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un papillon qui, lorsqu'il est poursuivi, est toujours juste au-delà de votre portée, mais qui, si vous vous asseyez tranquillement, peut se poser sur vous.</p><p class="quote-author">Nathaniel Hawthorne</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la vie est d'être aimé pour ce que l'on est, ou plutôt, d'être aimé malgré ce que l'on est.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La life est une aventure audacieuse ou elle n'est rien.</p><p class="quote-author">Helen Keller</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas chose aisée. Il est très difficile de le trouver en nous, et impossible de le trouver ailleurs.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un rêve pour les sages, un jeu pour les fous, une comédie pour les riches, une tragédie pour les pauvres.</p><p class="quote-author">Sholom Aleichem</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">Albert Camus</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un don de la nature... mais c'est aussi un art.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se double si on le partage.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un processus de création permanent.</p><p class="quote-author">Joseph Campbell</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire le bien.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la vie est la conviction que nous sommes aimés.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas une station où l'on arrive, mais une manière de voyager.</p><p class="quote-author">Margaret Lee Runbeck</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un cadeau, et elle nous offre le privilège, l'opportunité et la responsabilité de rendre quelque chose en devenant plus.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">William Saroyan</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est ce que nous en faisons. Toujours a été, toujours sera.</p><p class="quote-author">Grandma Moses</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de décider d'être heureux.</p><p class="quote-author">Abraham Lincoln</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est trop importante pour être prise au sérieux.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire ce que les gens disent que vous ne pouvez pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Søren Kierkegaard</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la signification et le but de la vie, tout le but et la fin de l'existence humaine.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un roman que nous écrivons nous-mêmes.</p><p class="quote-author">Jules Renard</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Jack Ma</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un papillon qui, lorsqu'il est poursuivi, est toujours juste au-delà de votre portée, mais qui, si vous vous asseyez tranquillement, peut se poser sur vous.</p><p class="quote-author">Nathaniel Hawthorne</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la life est d'être aimé pour ce que l'on est, ou plutôt, d'être aimé malgré ce que l'on est.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est une aventure audacieuse ou elle n'est rien.</p><p class="quote-author">Helen Keller</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas chose aisée. Il est très difficile de le trouver en nous, et impossible de le trouver ailleurs.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un rêve pour les sages, un jeu pour les fous, une comédie pour les riches, une tragédie pour les pauvres.</p><p class="quote-author">Sholom Aleichem</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">Albert Camus</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un don de la nature... mais c'est aussi un art.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui se double si on le partage.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un processus de création permanent.</p><p class="quote-author">Joseph Campbell</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire le bien.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un parfum que vous ne pouvez pas répandre sur les autres sans en faire tomber quelques gouttes sur vous-même.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur dans la vie est la conviction que nous sommes aimés.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un jeu, jouez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur n'est pas une station où l'on arrive, mais une manière de voyager.</p><p class="quote-author">Margaret Lee Runbeck</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un cadeau, et elle nous offre le privilège, l'opportunité et la responsabilité de rendre quelque chose en devenant plus.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez avoir est de savoir que vous ne cherchez pas nécessairement le bonheur.</p><p class="quote-author">William Saroyan</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est ce que nous en faisons. Toujours a été, toujours sera.</p><p class="quote-author">Grandma Moses</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un état d'esprit. Il suffit de décider d'être heureux.</p><p class="quote-author">Abraham Lincoln</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est trop importante pour être prise au sérieux.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand plaisir de la vie est de faire ce que les gens disent que vous ne pouvez pas faire.</p><p class="quote-author">Walter Bagehot</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un mystère à vivre, pas un problème à résoudre.</p><p class="quote-author">Søren Kierkegaard</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est la signification et le but de la vie, tout le but et la fin de l'existence humaine.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un roman que nous écrivons nous-mêmes.</p><p class="quote-author">Jules Renard</p></div>
+        <div class="quote-card"><p class="quote-text">Le plus grand risque est de ne prendre aucun risque.</p><p class="quote-author">Jack Ma</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est un défi, affrontez-le.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le bonheur est un papillon qui, lorsqu'il est poursuivi, est toujours juste au-delà de votre portée, mais qui, si vous vous asseyez tranquillement, peut se poser sur vous.</p><p class="quote-author">Nathaniel Hawthorne</p></div>
+    </div>
+</section>
+    
+</body>
+</html>

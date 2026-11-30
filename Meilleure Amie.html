@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <section id="meilleure-amie" class="category-section active">
+    <h2 class="category-title">Meilleure amie</h2>
+    <div class="quotes-grid">
+        <div class="quote-card"><p class="quote-text">L'amitié double les joies et réduit de moitié les peines.</p><p class="quote-author">Francis Bacon</p></div>
+        <div class="quote-card"><p class="quote-text">Une amie fidèle est une tour de refuge.</p><p class="quote-author">Proverbe français</p></div>
+        <div class="quote-card"><p class="quote-text">Les amies sont la famille que l'on choisit.</p><p class="quote-author">Edna Buchanan</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la plus belle chose qu'une âme puisse offrir.</p><p class="quote-author">François-René de Chateaubriand</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui connaît la chanson de ton cœur et peut te la chanter quand tu en oublies les paroles.</p><p class="quote-author">Donna Roberts</p></div>
+        <div class="quote-card"><p class="quote-text">Les véritables amies sont comme des étoiles, on ne les voit pas toujours mais on sait qu'elles sont là.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est l'amour sans ailes.</p><p class="quote-author">George Gordon Byron</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie voit la douleur dans tes yeux alors que tout le monde croit à ton sourire.</p><p class="quote-author">Proverbe moderne</p></div>
+        <div class="quote-card"><p class="quote-text">Les amies rendent les bons moments plus beaux et les moments difficiles plus faciles.</p><p class="quote-author">Unknown</p></div>
+        <div class="quote-card"><p class="quote-text">Avoir une meilleure amie, c'est avoir une sœur que la vie nous a donnée.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Les amies sont comme des fleurs, chacune apporte une couleur différente dans notre vie.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie, c'est celle qui reste quand tout le monde s'en va.</p><p class="quote-author">Walter Winchell</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable résiste au temps, à la distance et au silence.</p><p class="quote-author">Isabel Allende</p></div>
+        <div class="quote-card"><p class="quote-text">On reconnaît une meilleure amie à sa capacité à garder nos secrets comme si c'était les siens.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une âme sœur en qui l'on peut toujours avoir confiance.</p><p class="quote-author">Victoria Secunda</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un diamant rare qu'il faut chérir.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Le langage de l'amitié n'est pas des mots mais des significations.</p><p class="quote-author">Henry David Thoreau</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie connaît toutes tes histoires, mais elle t'aime quand même.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est l'unique ciment qui tiendra toujours le monde.</p><p class="quote-author">Woodrow Wilson</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui t'accepte telle que tu es, mais qui t'aide à devenir ce que tu devrais être.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est comme une mélodie éternelle dans le cœur.</p><p class="quote-author">Johann Wolfgang von Goethe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton miroir honnête et ton soutien silencieux.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Il vaut mieux marcher avec une amie dans le noir que seule dans la lumière.</p><p class="quote-author">Helen Keller</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est comme un abri contre l'orage de la vie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la consolation des cœurs solitaires.</p><p class="quote-author">Proverbe latin</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une présence constante dans un monde changeant.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié, c'est une âme en deux corps.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui entre quand le reste du monde sort.</p><p class="quote-author">Grace Pulpit</p></div>
+        <div class="quote-card"><p class="quote-text">Les meilleures amies sont comme les étoiles filantes, rares mais merveilleuses.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié n'est pas quelque chose que vous apprenez à l'école, mais si vous n'avez pas appris la signification de l'amitié, vous n'avez vraiment rien appris.</p><p class="quote-author">Muhammad Ali</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie rend les souvenirs inoubliables.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est plus solide que les chaînes de fer.</p><p class="quote-author">William Shakespeare</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie comprend ton silence plus que tes mots.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Les meilleures amies sont les gardiennes de nos secrets et les témoins de nos vies.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Une seule rose peut être mon jardin… une seule amie, mon monde.</p><p class="quote-author">Leo Buscaglia</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une bénédiction rare et précieuse.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la douce responsabilité de la vie.</p><p class="quote-author">Khalil Gibran</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la sœur que ton cœur a choisie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Il n'y a pas de mot pour exprimer la valeur d'une véritable amie.</p><p class="quote-author">Cicéron</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui rend ta vie plus belle simplement par sa présence.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Les amies sont comme des anges qui nous relèvent quand nos ailes n'arrivent plus à voler.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie connaît la mélodie de ton âme.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable se reconnaît à la fidélité dans les petites choses.</p><p class="quote-author">Samuel Johnson</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie, c'est celle qui te fait rire même quand tu ne veux pas sourire.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">Les meilleures amies partagent les larmes comme les éclats de rire.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la plus pure des affections.</p><p class="quote-author">Jean de La Fontaine</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie croit en toi même quand tu cesses d'y croire.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié ne consiste pas à être inséparable, mais à être séparées et rien ne change.</p><p class="quote-author">Elisabeth Foley</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une lumière dans les ténèbres.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable commence quand deux personnes peuvent garder le silence ensemble et être à l'aise.</p><p class="quote-author">David Tyson</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui transforme les moments ordinaires en souvenirs extraordinaires.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un trésor qui ne se ternit jamais.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est le plus beau cadeau que la vie puisse offrir.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié naît au moment où une personne dit à une autre : "Quoi ? Toi aussi ? Je pensais être la seule !"</p><p class="quote-author">C.S. Lewis</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie sait qui tu étais, comprend qui tu es et croit en ce que tu deviendras.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est comme un arbre : plus elle vieillit, plus ses racines sont profondes.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la première personne à rire quand tu tombes, et la première à t'aider à te relever.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est l'ombre du soir, qui s'accroît avec le couchant du soleil de la vie.</p><p class="quote-author">Jean de La Fontaine</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui comprend ton passé, croit en ton avenir et t'accepte telle que tu es.</p><p class="quote-author">Unknown</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une fleur qui s'épanouit dans le cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton refuge dans les tempêtes de la vie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la plus précieuse des richesses.</p><p class="quote-author">Proverbe indien</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un livre où tu écris ton histoire.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est l'or de la vie.</p><p class="quote-author">Proverbe arabe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui ne se lasse jamais de tes histoires, même quand tu les répètes cent fois.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une âme en deux corps.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie connaît toutes tes faiblesses mais choisit de voir tes forces.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la clef des cœurs fermés.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une lumière constante dans un monde d'ombres.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est plus forte que le temps et la distance.</p><p class="quote-author">Euripide</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie sait quand tu as besoin d'un câlin sans que tu le dises.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une douce égalité des âmes.</p><p class="quote-author">Montaigne</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la gardienne de tes secrets.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un fil invisible qui relie deux cœurs.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est comme un rayon de soleil après la pluie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié ne se mesure pas au temps passé ensemble, mais à l'intensité du lien.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un miroir fidèle et bienveillant.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la consolation des âmes fatiguées.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui sait te redonner confiance quand tu doutes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une seconde vie.</p><p class="quote-author">Baltasar Gracián</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie rend chaque victoire plus belle.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une perle rare que peu savent trouver.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la première personne à te dire la vérité même quand ça fait mal.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable n'a pas besoin de preuves, elle existe tout simplement.</p><p class="quote-author">Georges Sand</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une épaule qui sèche tes larmes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une étoile qui brille même dans la nuit la plus sombre.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une boussole dans les moments de confusion.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une mélodie qui ne s'éteint jamais.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une promesse de soutien à vie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est l'art de rester lié malgré les différences.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie sait rire avec toi dans les bons moments et pleurer avec toi dans les mauvais.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une lumière dans les ténèbres de l'existence.</p><p class="quote-author">Euripide</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui te rappelle ta valeur quand tu l'oublies.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une maison dont les fondations sont la confiance.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui partage ton silence et le comprend.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une richesse qui ne se dévalue jamais.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une ancre dans l'océan de la vie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la poésie du cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton plus beau soutien dans les épreuves.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le vin de la vie.</p><p class="quote-author">Edward Young</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le vin de la vie.</p><p class="quote-author">Edward Young</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui t'aide à trouver la lumière dans l'obscurité.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le seul ciment qui ne se fissure jamais.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui rend ton monde plus doux.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une promesse tacite d'éternité.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est le sourire au milieu de tes larmes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié n'a pas besoin de beaucoup de mots, seulement de sincérité.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un rappel constant que tu n'es jamais seule.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une lumière qui traverse toutes les ombres.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la preuve que la famille peut être choisie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la clef qui ouvre les portes fermées du cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une épaule solide où tu peux t'appuyer.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable est désintéressée et libre.</p><p class="quote-author">Sénèque</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une alliée contre toutes les tempêtes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une corde invisible qui relie deux âmes.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie transforme ton quotidien en aventure.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une fleur qui éclôt sans saison.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton plus beau miroir.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un feu qui ne s'éteint jamais.</p><p class="quote-author">Proverbe latin</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un cadeau que le temps ne peut voler.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié véritable survit aux silences et aux absences.</p><p class="quote-author">George Eliot</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un éclat de rire dans ton quotidien.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une fidélité du cœur.</p><p class="quote-author">Platon</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui t'accepte avec tes défauts.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une étoile qui brille même dans la nuit la plus noire.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton refuge contre les peurs.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une alliance sacrée.</p><p class="quote-author">Pythagore</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un rayon de soleil constant.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une harmonie d'âmes.</p><p class="quote-author">Confucius</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui connaît ta douleur sans explication.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le sel de la vie.</p><p class="quote-author">Socrate</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton soutien dans tes luttes les plus difficiles.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un trésor inestimable.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui croit en toi quand tu doutes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un parfum qui adoucit la vie.</p><p class="quote-author">Proverbe arabe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une source d'inspiration permanente.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le langage du cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui connaît ton vrai visage.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une lueur dans les ténèbres.</p><p class="quote-author">Euripide</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton plus grand soutien dans tes rêves.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une richesse qui ne se partage qu'avec sincérité.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une présence qui ne te juge jamais.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le plus pur des liens humains.</p><p class="quote-author">Cicéron</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la gardienne de tes secrets les plus précieux.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un bien que rien ne peut remplacer.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton âme sœur en version amie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une force invisible qui nous élève.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un phare dans les tempêtes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une graine qui devient arbre.</p><p class="quote-author">Proverbe africain</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton ombre dans la solitude.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une source intarissable de joie.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la preuve que tu es digne d'être aimée.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une douce mélodie.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une lumière qui brille même dans ton obscurité.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un feu sacré qui ne s'éteint jamais.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un sourire dans ta nuit.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la santé de l'âme.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton pilier dans la tourmente.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une seconde famille.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la clé de ton bonheur quotidien.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une force silencieuse mais invincible.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton miroir sans jugement.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une main tendue dans l'épreuve.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton espoir quand tout semble perdu.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une promesse de soutien éternel.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un rayon d'espoir constant.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la base de la paix.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une perle unique.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une lumière douce mais constante.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un ange sans ailes.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une douce habitude.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la voix qui t'encourage dans le silence.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un abri contre la solitude.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un sourire qui répare ton cœur.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une union sacrée.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui t'aide à voir le beau en toi.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une musique de l'âme.</p><p class="quote-author">Platon</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton feu sacré quand tu es éteinte.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la plus grande des richesses.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une promesse tenue.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la fleur de la vie.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton étoile quand la nuit tombe.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la joie de deux cœurs qui se comprennent.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est un guide silencieux.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la fidélité du cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton souffle quand tu manques d'air.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le plus beau des présents.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une main qui ne lâche jamais la tienne.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la lumière de la vie.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est celle qui te connaît mieux que toi-même.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la poésie de l'existence.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton espoir habillé d'amour.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est une rosée qui rafraîchit le cœur.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est une mélodie qui apaise ton âme.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est la clarté dans l'ombre.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est la preuve que le bonheur existe.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le lien sacré de l'humanité.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton alliée à vie.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est un soleil qui réchauffe même en hiver.</p><p class="quote-author">Proverbe</p></div>
+        <div class="quote-card"><p class="quote-text">Une meilleure amie est ton éternelle confidente.</p><p class="quote-author">Citation originale</p></div>
+        <div class="quote-card"><p class="quote-text">L'amitié est le plus sûr des refuges.</p><p class="quote-author">Aristote</p></div>
+    </div>
+</section>
+
+    
+</body>
+</html>

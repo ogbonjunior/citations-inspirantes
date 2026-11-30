@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <section id="sourire" class="category-section active">
+    <h2 class="category-title">Sourire</h2>
+    <div class="quotes-grid">
+        <div class="quote-card"><p class="quote-text">La paix commence par un sourire.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est gratuit.</p><p class="quote-author">Proverbe populaire</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une clé secrète qui ouvre bien des cœurs.</p><p class="quote-author">Robert Baden-Powell</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire coûte moins cher que l'électricité et donne autant de lumière.</p><p class="quote-author">Abbé Pierre</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez dans le miroir. Faites-le tous les matins et vous commencerez à voir une grande différence dans votre vie.</p><p class="quote-author">Yoko Ono</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le langage universel de la bonté.</p><p class="quote-author">William Arthur Ward</p></div>
+        <div class="quote-card"><p class="quote-text">On gagne plus à montrer un visage souriant qu'à se plaindre de ses tracas.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Un jour sans rire est un jour perdu.</p><p class="quote-author">Charlie Chaplin</p></div>
+        <div class="quote-card"><p class="quote-text">Le rire est le soleil qui chasse l'hiver du visage humain.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, car chaque vie est une longue histoire à succès.</p><p class="quote-author">Marcel Pagnol</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le plus beau maquillage qu'une femme puisse porter.</p><p class="quote-author">Marilyn Monroe</p></div>
+        <div class="quote-card"><p class="quote-text">La vie est comme un miroir, elle vous sourit si vous la regardez en souriant.</p><p class="quote-author">James Allen</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est une lumière qui, à travers la fenêtre des yeux, indique que le cœur est à la maison.</p><p class="quote-author">Max Lucado</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une courbe qui redresse tout.</p><p class="quote-author">Phyllis Diller</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le plus court chemin d'un être humain à un autre.</p><p class="quote-author">Georges Wolinski</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez aux inconnus. Cela pourrait bien illuminer leur journée.</p><p class="quote-author">H. Jackson Brown Jr.</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la fleur de la bouche et le parfum du cœur.</p><p class="quote-author">Raoul Follereau</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le reflet de l'âme.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire ne coûte rien et produit beaucoup. Il enrichit ceux qui le reçoivent sans appauvrir ceux qui le donnent.</p><p class="quote-author">Frank Irving Fletcher</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clef qui ouvre les portes des cœurs.</p><p class="quote-author">Proverbe indien</p></div>
+        <div class="quote-card"><p class="quote-text">La joie qui éclate dans les sourires, dans les yeux, dans les traits, est un don précieux.</p><p class="quote-author">Charles Dickens</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, et le monde sourira avec vous.</p><p class="quote-author">Ella Wheeler Wilcox</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la beauté de l'âme.</p><p class="quote-author">Proverbe juif</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est souvent essentiel. Il est employé pour demander une faveur, s'excuser d'un dérangement, cacher un embarras.</p><p class="quote-author">Jules Renard</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est un antidote contre les tragédies de la vie.</p><p class="quote-author">Rod Steiger</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, car vous êtes unique. Souriez, car vous avez beaucoup de chance.</p><p class="quote-author">Mickey Mouse (Walt Disney)</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la musique de l'âme.</p><p class="quote-author">Proverbe grec</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est la bienvenue de tous les héros.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la langue universelle de l'intelligence.</p><p class="quote-author">Aldous Huxley</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le début de l'amour.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la forme la plus pure de la générosité.</p><p class="quote-author">Proverbe arabe</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire chaleureux est un signe d'hospitalité et de respect.</p><p class="quote-author">Proverbe russe</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la meilleure arme pour désarmer la colère.</p><p class="quote-author">Proverbe japonais</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez à la vie et la vie vous sourira.</p><p class="quote-author">Mahatma Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la lumière de ton visage.</p><p class="quote-author">Proverbe hébreu</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un passeport pour le cœur.</p><p class="quote-author">Proverbe français</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé qui ouvre toutes les portes.</p><p class="quote-author">Proverbe espagnol</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est bon pour la santé.</p><p class="quote-author">Proverbe suédois</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle parure.</p><p class="quote-author">Proverbe italien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire sincère est le plus beau joyau.</p><p class="quote-author">Proverbe indien</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est un baume pour l'âme.</p><p class="quote-author">Proverbe persan</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, et vous serez beau.</p><p class="quote-author">Proverbe thaïlandais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la musique du silence.</p><p class="quote-author">Proverbe tibétain</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un arc-en-ciel dans le cœur.</p><p class="quote-author">Proverbe irlandais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le soleil qui chasse l'hiver du visage.</p><p class="quote-author">Proverbe allemand</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est la plus belle des révolutions.</p><p class="quote-author">Coluche</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est une fenêtre ouverte sur le cœur.</p><p class="quote-author">Henri-Frédéric Amiel</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une étoile dans le ciel de la nuit.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le langage de l'amour.</p><p class="quote-author">Proverbe portugais</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le début de la paix.</p><p class="quote-author">Proverbe africain</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la fleur de la charité.</p><p class="quote-author">Saint Vincent de Paul</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un rayon de soleil dans une maison.</p><p class="quote-author">Proverbe écossais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus douce des victoires.</p><p class="quote-author">Proverbe turc</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des messages.</p><p class="quote-author">Martin Luther King</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la sagesse.</p><p class="quote-author">Proverbe égyptien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un cadeau que l'on peut donner à tout le monde.</p><p class="quote-author">Audrey Hepburn</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la santé de l'âme.</p><p class="quote-author">Proverbe roumain</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est la plus belle des prières.</p><p class="quote-author">Proverbe bouddhiste</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la lumière de la compassion.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une étreinte sans les bras.</p><p class="quote-author">Proverbe américain</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la porte de l'amitié.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le langage des anges.</p><p class="quote-author">Proverbe celte</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est le miroir de l'âme.</p><p class="quote-author">Proverbe latin</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une mélodie silencieuse.</p><p class="quote-author">Proverbe hongrois</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des armes.</p><p class="quote-author">Proverbe mexicain</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le début du bonheur.</p><p class="quote-author">Dalai Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la réussite.</p><p class="quote-author">Proverbe canadien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un bridge entre deux cœurs.</p><p class="quote-author">Proverbe norvégien</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des récompenses.</p><p class="quote-author">Proverbe australien</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des compliments.</p><p class="quote-author">Coco Chanel</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la musique de la vie.</p><p class="quote-author">Proverbe brésilien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un rayon de lune dans l'obscurité.</p><p class="quote-author">Proverbe danois</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la confiance.</p><p class="quote-author">Proverbe néerlandais</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des voyages.</p><p class="quote-author">Jules Verne</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la fleur de l'amour.</p><p class="quote-author">Proverbe vietnamien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une étoile dans le ciel de l'âme.</p><p class="quote-author">Proverbe polonais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des protections.</p><p class="quote-author">Proverbe finlandais</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le début de l'aventure.</p><p class="quote-author">Jacques-Yves Cousteau</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la sérénité.</p><p class="quote-author">Proverbe suisse</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un cadeau du ciel.</p><p class="quote-author">Proverbe belge</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des thérapies.</p><p class="quote-author">Proverbe autrichien</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des secrets.</p><p class="quote-author">Agatha Christie</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'harmonie.</p><p class="quote-author">Proverbe indonésien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un jardin dans le cœur.</p><p class="quote-author">Proverbe marocain</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des rencontres.</p><p class="quote-author">Proverbe tunisien</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des projets.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la gratitude.</p><p class="quote-author">Proverbe libanais</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une perle rare.</p><p class="quote-author">Proverbe algérien</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des énergies.</p><p class="quote-author">Proverbe québécois</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des défis.</p><p class="quote-author">Nelson Mandela</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la générosité.</p><p class="quote-author">Proverbe malgache</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est une source de joie.</p><p class="quote-author">Proverbe sénégalais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des richesses.</p><p class="quote-author">Proverbe ivoirien</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des partages.</p><p class="quote-author">Albert Schweitzer</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la tolérance.</p><p class="quote-author">Proverbe camerounais</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de courage.</p><p class="quote-author">Proverbe congolais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des libertés.</p><p class="quote-author">Proverbe haïtien</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des espoirs.</p><p class="quote-author">Martin Luther King</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la fraternité.</p><p class="quote-author">Proverbe mauricien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de résistance.</p><p class="quote-author">Proverbe français</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des révolutions.</p><p class="quote-author">Che Guevara</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des combats.</p><p class="quote-author">Malcolm X</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la dignité.</p><p class="quote-author">Proverbe sud-africain</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de foi.</p><p class="quote-author">Mère Teresa</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des victoires.</p><p class="quote-author">Winston Churchill</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des héritages.</p><p class="quote-author">Aristote</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la patience.</p><p class="quote-author">Proverbe indien</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte d'amour.</p><p class="quote-author">Jean-Paul II</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des philosophies.</p><p class="quote-author">Socrate</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des enseignements.</p><p class="quote-author">Bouddha</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la compassion.</p><p class="quote-author">Dalaï Lama</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de paix.</p><p class="quote-author">Mahatma Gandhi</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des méditations.</p><p class="quote-author">Thich Nhat Hanh</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des yoga.</p><p class="quote-author">Proverbe indien</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'équilibre.</p><p class="quote-author">Proverbe chinois</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de gratitude.</p><p class="quote-author">Proverbe japonais</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des disciplines.</p><p class="quote-author">Proverbe coréen</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des arts.</p><p class="quote-author">Léonard de Vinci</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la créativité.</p><p class="quote-author">Pablo Picasso</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte d'inspiration.</p><p class="quote-author">Victor Hugo</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des muses.</p><p class="quote-author">William Shakespeare</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des poèmes.</p><p class="quote-author">Charles Baudelaire</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'imagination.</p><p class="quote-author">Jules Verne</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de génie.</p><p class="quote-author">Albert Einstein</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des découvertes.</p><p class="quote-author">Marie Curie</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des inventions.</p><p class="quote-author">Thomas Edison</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'innovation.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de progrès.</p><p class="quote-author">Louis Pasteur</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des technologies.</p><p class="quote-author">Bill Gates</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des réseaux.</p><p class="quote-author">Mark Zuckerberg</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la communication.</p><p class="quote-author">Marshall McLuhan</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de connexion.</p><p class="quote-author">Proverbe moderne</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des interfaces.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des algorithmes.</p><p class="quote-author">Alan Turing</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé du code.</p><p class="quote-author">Ada Lovelace</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de programmation.</p><p class="quote-author">Grace Hopper</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des données.</p><p class="quote-author">Tim Berners-Lee</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des cloud.</p><p class="quote-author">Proverbe digital</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé du wifi.</p><p class="quote-author">Proverbe 2.0</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de téléchargement.</p><p class="quote-author">Proverbe geek</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des applications.</p><p class="quote-author">Proverbe smartphone</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des filtres.</p><p class="quote-author">Proverbe Instagram</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé du like.</p><p class="quote-author">Proverbe Facebook</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de partage.</p><p class="quote-author">Proverbe social media</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des stories.</p><p class="quote-author">Proverbe Snapchat</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des tweets.</p><p class="quote-author">Proverbe Twitter</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé du follow.</p><p class="quote-author">Proverbe influenceur</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de viralité.</p><p class="quote-author">Proverbe viral</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des tendances.</p><p class="quote-author">Proverbe mode</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des hashtags.</p><p class="quote-author">Proverbe #</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'engagement.</p><p class="quote-author">Proverbe community manager</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de branding.</p><p class="quote-author">Proverbe marketing</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des stratégies.</p><p class="quote-author">Proverbe business</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des investissements.</p><p class="quote-author">Warren Buffett</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la négociation.</p><p class="quote-author">Proverbe commercial</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de leadership.</p><p class="quote-author">John C. Maxwell</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des motivations.</p><p class="quote-author">Tony Robbins</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des management.</p><p class="quote-author">Peter Drucker</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la productivité.</p><p class="quote-author">Proverbe entreprise</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de team building.</p><p class="quote-author">Proverbe RH</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des cultures d'entreprise.</p><p class="quote-author">Proverbe startup</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des services clients.</p><p class="quote-author">Proverbe support</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la satisfaction.</p><p class="quote-author">Proverbe qualité</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de fidélisation.</p><p class="quote-author">Proverbe CRM</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des expériences.</p><p class="quote-author">Proverbe UX</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des designs.</p><p class="quote-author">Steve Jobs</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'ergonomie.</p><p class="quote-author">Proverbe interface</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte d'accessibilité.</p><p class="quote-author">Proverbe inclusif</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des simplifications.</p><p class="quote-author">Proverbe minimaliste</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des prototypages.</p><p class="quote-author">Proverbe designer</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'itération.</p><p class="quote-author">Proverbe agile</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de test.</p><p class="quote-author">Proverbe beta</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des versions.</p><p class="quote-author">Proverbe release</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des bug fixes.</p><p class="quote-author">Proverbe développeur</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la mise à jour.</p><p class="quote-author">Proverbe software</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de patch.</p><p class="quote-author">Proverbe correctif</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des fonctionnalités.</p><p class="quote-author">Proverbe feature</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des roadmaps.</p><p class="quote-author">Proverbe produit</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la vision.</p><p class="quote-author">Proverbe CEO</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de mission.</p><p class="quote-author">Proverbe corporate</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des valeurs.</p><p class="quote-author">Proverbe éthique</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des RSE.</p><p class="quote-author">Proverbe responsable</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé du développement durable.</p><p class="quote-author">Proverbe écologique</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de green IT.</p><p class="quote-author">Proverbe vert</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des énergies renouvelables.</p><p class="quote-author">Proverbe solaire</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des recyclages.</p><p class="quote-author">Proverbe durable</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'économie circulaire.</p><p class="quote-author">Proverbe circulaire</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de consommation responsable.</p><p class="quote-author">Proverbe conscient</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des slow life.</p><p class="quote-author">Proverbe slow</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des mindfulness.</p><p class="quote-author">Proverbe présent</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la méditation.</p><p class="quote-author">Proverbe zen</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de pleine conscience.</p><p class="quote-author">Jon Kabat-Zinn</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des thérapies.</p><p class="quote-author">Proverbe bien-être</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des soins.</p><p class="quote-author">Proverbe santé</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de la guérison.</p><p class="quote-author">Patch Adams</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de médecine.</p><p class="quote-author">Hippocrate</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la plus belle des préventions.</p><p class="quote-author">Proverbe médical</p></div>
+        <div class="quote-card"><p class="quote-text">Souriez, c'est le plus beau des placebo.</p><p class="quote-author">Proverbe scientifique</p></div>
+        <div class="quote-card"><p class="quote-text">Le sourire est la clé de l'immunité.</p><p class="quote-author">Proverbe biologique</p></div>
+        <div class="quote-card"><p class="quote-text">Un sourire est un acte de fitness.</p><p class="quote-author">Proverbe sportif</p></div>
+    </div>
+</section>
+    
+</body>
+</html>

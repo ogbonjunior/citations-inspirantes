@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+        <section id="coeur-brisé" class="category-section active">
+            <h2 class="category-title">Coeur Brisé</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">L'amour est un poème que l'on écrit avec des larmes.</p><p class="quote-author">Pablo Neruda</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le fruit de l'amour.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Si tu es toujours en train de chercher l'amour, tu ne trouveras jamais la paix.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Ce qui ne me tue pas me rend plus fort.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">La blessure est l'endroit par où la lumière entre en nous.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît point.</p><p class="quote-author">Elizabeth Gilbert</p></div>
+                <div class="quote-card"><p class="quote-text">Tu ne peux pas réaliser pleinement la joie sans avoir connu la douleur.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">Le meilleur moyen de se débarrasser d'une tentation est d'y céder.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">J'ai perdu ma joie dans le bruit du monde.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices peuvent rester, mais elles ne doivent pas nous définir.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur vivant.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La plupart des hommes mènent une vie de désespoir silencieux.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">Le monde brisé est un monde beau.</p><p class="quote-author">Ernest Hemingway</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices sont des souvenirs que l'on porte avec nous.</p><p class="quote-author">John Green</p></div>
+                <div class="quote-card"><p class="quote-text">L'espoir est un excellent compagnon.</p><p class="quote-author">Anne Frank</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de remède à un cœur brisé, seulement le temps.</p><p class="quote-author">Charles Dickens</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est la preuve que tu as aimé.</p><p class="quote-author">Lang Leav</p></div>
+                <div class="quote-card"><p class="quote-text">L’amour est une décision, pas seulement un sentiment.</p><p class="quote-author">M. Scott Peck</p></div>
+                <div class="quote-card"><p class="quote-text">Personne ne peut te faire sentir inférieur sans ton consentement.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de la vie réside dans ses imperfections.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La tristesse est le prix que nous payons pour l'amour.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">Nous avons tous besoin d'un peu de temps pour guérir.</p><p class="quote-author">Joni Mitchell</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le chemin de l'amour.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">Si tu es triste, c'est que tu as aimé profondément.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour peut nous mener à la joie, mais aussi à la douleur.</p><p class="quote-author">Dante Alighieri</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est comme un arbre, il grandit souvent dans la douleur.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés sont les plus beaux.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est inévitable, mais la souffrance est optionnelle.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps n'efface pas les souvenirs, il les transforme.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une porte qui mène à l'amour.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">Chaque cœur brisé est une leçon.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">Je chante le corps électrique, même quand il est blessé.</p><p class="quote-author">Walt Whitman</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour peut être une maladie, mais c'est une maladie magnifique.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de plus grand malheur que de n'avoir jamais aimé.</p><p class="quote-author">Henry Miller</p></div>
+                <div class="quote-card"><p class="quote-text">La perte est une opportunité déguisée.</p><p class="quote-author">Marcus Aurelius</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un sentiment délicieux, même s'il cause de la douleur.</p><p class="quote-author">Jane Austen</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la vie, mais elle ne doit pas nous définir.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la croissance.</p><p class="quote-author">Nikki Giovanni</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, parfois plein d'obstacles.</p><p class="quote-author">Hermann Hesse</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de l'amour, mais il y a toujours de la beauté.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le catalyseur de la transformation.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît point.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">Il faut avoir du chaos en soi pour accoucher d'une étoile.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">L'absence est un poids que l'on porte en silence.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">Les larmes sont le sang de l'âme.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La mémoire est un remède pour les cœurs brisés.</p><p class="quote-author">Hannah Arendt</p></div>
+                <div class="quote-card"><p class="quote-text">Aimer, c'est accepter d'être vulnérable.</p><p class="quote-author">Leo Buscaglia</p></div>
+                <div class="quote-card"><p class="quote-text">Nous ne cessons jamais d'explorer et à la fin de toutes nos explorations, nous retournerons à l'endroit d'où nous avons commencé, et nous connaîtrons cet endroit pour la première fois.</p><p class="quote-author">T.S. Eliot</p></div>
+                <div class="quote-card"><p class="quote-text">La joie et la peine sont deux faces de la même pièce.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est l'inévitable conséquence de l'amour.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a rien de plus précieux que d'avoir aimé.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est la plus grande des maîtresses.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">Le meilleur moyen de se débarrasser d'un amour est d'y céder.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Je suis un cœur brisé, mais je continue à aimer.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut laisser des cicatrices.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">La perte nous enseigne la valeur de l'amour.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de la vie.</p><p class="quote-author">Mary Oliver</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est vérité, la vérité beauté.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a aimé.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour peut faire souffrir, mais il vaut la peine d'être vécu.</p><p class="quote-author">Emily Brontë</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une mer de douleur et de joie.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour et la douleur sont des jumeaux.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un puissant enseignant.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés sont des cœurs vivants.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un prix que nous payons pour l'amour.</p><p class="quote-author">Joni Mitchell</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de plus grande douleur que celle d'un cœur brisé.</p><p class="quote-author">William Faulkner</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est ce qui se passe pendant que tu es occupé à faire d'autres projets.</p><p class="quote-author">John Lennon</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est la seule chose qui ait de la valeur.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps guérit toutes les blessures, mais il laisse des cicatrices.</p><p class="quote-author">Marcel Proust</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a vécu.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est la grande maîtresse de la vie.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un acte de courage.</p><p class="quote-author">Pablo Neruda</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un voyage vers la compréhension.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un chemin vers la sagesse.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un choix, pas une émotion.</p><p class="quote-author">M. Scott Peck</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la vie, mais elle ne doit pas nous définir.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix de la liberté.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices racontent des histoires.</p><p class="quote-author">John Green</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a aimé.</p><p class="quote-author">Dante Alighieri</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de l'amour.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage tortueux.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de l'amour réside dans sa fragilité.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix que nous payons pour aimer.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une force qui peut guérir.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est l'ombre de l'amour.</p><p class="quote-author">Henry Miller</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a vécu.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut nous détruire.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la croissance.</p><p class="quote-author">Joni Mitchell</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est une histoire à raconter.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix de l'amour.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a aimé.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mélange de joie et de douleur.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une expérience partagée.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de la vie.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un puissant enseignant.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a vécu.</p><p class="quote-author">Dante Alighieri</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut nous détruire.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés sont les plus beaux.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un cadeau déguisé.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une mer de douleur et de joie.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices sont les souvenirs de l'amour.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">La souffrance est le chemin vers la sagesse.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est inévitable, mais la souffrance est optionnelle.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Nous apprenons à aimer à travers la douleur.</p><p class="quote-author">John Green</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de battre.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La perte est le prix à payer pour l'amour.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix que nous payons pour aimer.</p><p class="quote-author">Ernest Hemingway</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut laisser des cicatrices.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît point.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le reflet de l'amour.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la beauté de la vie.</p><p class="quote-author">Hermann Hesse</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés portent des histoires.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés sont des cœurs vivants.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur et la joie dansent ensemble.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une aventure risquée.</p><p class="quote-author">Henry Miller</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est une expérience humaine universelle.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de l'amour.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de l'amour.</p><p class="quote-author">Joni Mitchell</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un poème écrit par un cœur blessé.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de la vie réside dans ses imperfections.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour et la douleur sont des jumeaux.</p><p class="quote-author">Nikki Giovanni</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une opportunité de croissance.</p><p class="quote-author">Marcus Aurelius</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de rêver.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix que nous payons pour l'amour.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La souffrance nous rend plus forts.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une expérience transformatrice.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">Les larmes sont le langage de l'amour.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix de la passion.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la liberté.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a aimé profondément.</p><p class="quote-author">Ernest Hemingway</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une porte vers la lumière.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage plein d'obstacles.</p><p class="quote-author">Anaïs Nin</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices racontent des histoires d'amour.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une aventure qui peut nous blesser.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés sont des cœurs vivants.</p><p class="quote-author">Marilyn Monroe</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est l'ombre de l'amour.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La perte nous enseigne la valeur de l'amour.</p><p class="quote-author">J.K. Rowling</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix que nous payons pour aimer.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de rêver.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de l'amour.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un acte de courage.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la vie.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une aventure risquée.</p><p class="quote-author">Henri Miller</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est la preuve que nous avons aimé.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">Les cicatrices sont des souvenirs.</p><p class="quote-author">John Green</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut laisser des cicatrices</p><p class="quote-author">Oscar Wilde</p></div>
+                <section id="coeur-brise" class="category-section">
+                <div class="quote-card"><p class="quote-text">La douleur est le reflet de l'amour.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une part essentielle de la vie.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est un chemin vers la sagesse.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">Ce qui ne me tue pas me rend plus fort.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut nous détruire.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+                <div class="quote-card"><p class="quote-text">Les cœurs brisés portent des histoires.</p><p class="quote-author">Toni Morrison</p></div>
+                <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de battre.</p><p class="quote-author">Virginia Woolf</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix de l'amour.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie de la croissance.</p><p class="quote-author">Joni Mitchell</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de la vie.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">La douleur est le prix de la passion.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Anaïs Nin</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur et la joie dansent ensemble.</p><p class="quote-author">Khalil Gibran</p></div>
+        <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui a aimé profondément.</p><p class="quote-author">Ernest Hemingway</p></div>
+        <div class="quote-card"><p class="quote-text">Les cœurs brisés sont des cœurs vivants.</p><p class="quote-author">Marilyn Monroe</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est le prix que nous payons pour aimer.</p><p class="quote-author">F. Scott Fitzgerald</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de l'amour.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est une expérience transformatrice.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+        <div class="quote-card"><p class="quote-text">Les larmes sont le langage de l'amour.</p><p class="quote-author">Sylvia Plath</p></div>
+        <div class="quote-card"><p class="quote-text">La beauté de la vie réside dans ses imperfections.</p><p class="quote-author">Coco Chanel</p></div>
+        <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de rêver.</p><p class="quote-author">Virginia Woolf</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour et la douleur sont des jumeaux.</p><p class="quote-author">Nikki Giovanni</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est une opportunité de croissance.</p><p class="quote-author">Marcus Aurelius</p></div>
+        <div class="quote-card"><p class="quote-text">La perte nous enseigne la valeur de l'amour.</p><p class="quote-author">J.K. Rowling</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est une partie de la liberté.</p><p class="quote-author">Henry David Thoreau</p></div>
+        <div class="quote-card"><p class="quote-text">La souffrance nous rend plus forts.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est l'ombre de l'amour.</p><p class="quote-author">Khalil Gibran</p></div>
+        <div class="quote-card"><p class="quote-text">Le cœur brisé est une expérience humaine universelle.</p><p class="quote-author">Ernest Hemingway</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est une tempête qui peut nous détruire.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+        <div class="quote-card"><p class="quote-text">Les cicatrices racontent des histoires d'amour.</p><p class="quote-author">Toni Morrison</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est une aventure qui peut nous blesser.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Les cœurs brisés sont des cœurs vivants.</p><p class="quote-author">Marilyn Monroe</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est un cadeau déguisé.</p><p class="quote-author">Rumi</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est une partie de l'amour.</p><p class="quote-author">Joni Mitchell</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est le prix de l'amour.</p><p class="quote-author">C.S. Lewis</p></div>
+        <div class="quote-card"><p class="quote-text">Les cicatrices sont les souvenirs de l'amour.</p><p class="quote-author">Sylvia Plath</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est une aventure risquée.</p><p class="quote-author">Henry Miller</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur et la joie dansent ensemble.</p><p class="quote-author">Khalil Gibran</p></div>
+        <div class="quote-card"><p class="quote-text">Le cœur brisé est un cœur qui continue de battre.</p><p class="quote-author">Virginia Woolf</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est inévitable, mais la souffrance est optionnelle.</p><p class="quote-author">Maya Angelou</p></div>
+        <div class="quote-card"><p class="quote-text">La perte nous enseigne la valeur de l'amour.</p><p class="quote-author">J.K. Rowling</p></div>
+        <div class="quote-card"><p class="quote-text">Ce qui ne me tue pas me rend plus fort.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est un voyage, même s'il est semé d'embûches.</p><p class="quote-author">Anaïs Nin</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est une partie intégrante de l'amour.</p><p class="quote-author">Rainer Maria Rilke</p></div>
+        <div class="quote-card"><p class="quote-text">L'amour est une expérience transformatrice.</p><p class="quote-author">Gabriel Garcia Marquez</p></div>
+        <div class="quote-card"><p class="quote-text">Le cœur a ses raisons que la raison ne connaît point.</p><p class="quote-author">Oscar Wilde</p></div>
+        <div class="quote-card"><p class="quote-text">Les cicatrices sont des souvenirs.</p><p class="quote-author">John Green</p></div>
+        <div class="quote-card"><p class="quote-text">La douleur est la preuve que nous avons aimé.</p><p class="quote-author">Sylvia Plath</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de la vie réside dans ses imperfections.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">L'amour est une force qui peut guérir.</p><p class="quote-author">Maya Angelou</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>

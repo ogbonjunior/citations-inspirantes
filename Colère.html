@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="colere" class="category-section active">
+            <h2 class="category-title">Colère</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">Se mettre en colère, c'est se punir soi-même de la faute des autres.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un acide qui peut faire plus de mal au récipient qui le contient qu'à tout ce sur quoi il est versé.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Gardez-vous de la colère des patients.</p><p class="quote-author">Homère</p></div>
+                <div class="quote-card"><p class="quote-text">La colère et l'intolérance sont les ennemis de la bonne compréhension.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est souvent ce qui fait tourner la machine. C'est une énergie.</p><p class="quote-author">Marlon Brando</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui éteint la lampe de l'intelligence.</p><p class="quote-author">Robert Green Ingersoll</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui se met en colère pour rien possède quelque chose en lui qui ne va pas.</p><p class="quote-author">Eschyle</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un symptôme, une alerte qui nous signale que quelque chose ne va pas.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère n'est jamais sans raison, mais rarement une bonne raison.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text">Il n'y a pas de plus grande colère que celle d'un homme patient.</p><p class="quote-author">Proverbe anglais</p></div>
+                <div class="quote-card"><p class="quote-text">La colère, si elle n'est pas contenue, est souvent plus nuisible que la blessure qui l'a provoquée.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une folie passagère. Maîtrise ta passion ou elle te maîtrisera.</p><p class="quote-author">Horace</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une énergie qui, canalisée, peut devenir une force créatrice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Exprimer sa colère, si c'est fait de façon appropriée, peut être une chose positive.</p><p class="quote-author">Dalai Lama</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un outil puissant, mais un outil terrible.</p><p class="quote-author">Ursula K. Le Guin</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un état d'âme qui commence par de la folie et se termine par des regrets.</p><p class="quote-author">Pythagore</p></div>
+                <div class="quote-card"><p class="quote-text">Ne te laisse pas vaincre par le mal, mais surmonte le mal par le bien.</p><p class="quote-author">Saint Paul</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un signal, et on doit l'écouter.</p><p class="quote-author">Harriet Lerner</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui est lent à la colère a une grande intelligence, mais celui qui est prompt à s'emporter proclame sa folie.</p><p class="quote-author">Salomon</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison que nous buvons en espérant que les autres en mourront.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une onde qui monte, puis qui redescend. Il suffit d'attendre.</p><p class="quote-author">Jacques Salomé</p></div>
+                <div class="quote-card"><p class="quote-text">La colère n'a jamais dissipé aucun problème.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Méfiez-vous de la colère d'un homme patient.</p><p class="quote-author">John Dryden</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui fait saigner le cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une arme dangereuse, mais c'est aussi une arme faible.</p><p class="quote-author">Henry Wadsworth Longfellow</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un court instant de folie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une réaction naturelle, mais la violence est un choix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est comme une tempête qui surgit de l'indignation face à une injustice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est souvent une douleur qui s'exprime avec force.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère peut être une force qui donne le courage de changer les choses.</p><p class="quote-author">Gloria Steinem</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est le moteur du courage.</p><p class="quote-author">Yasmina Khadra</p></div>
+                <div class="quote-card"><p class="quote-text">Celui qui contient sa colère désarme son ennemi.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume tout sur son passage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une faiblesse ; on y cède.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une énergie qui, si elle est bien dirigée, peut tout transformer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui nous dit "non".</p><p class="quote-author">Isabelle Filliozat</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri contre une blessure.</p><p class="quote-author">John Steinbeck</p></div>
+                <div class="quote-card"><p class="quote-text">La colère n'est utile que si l'on en fait quelque chose.</p><p class="quote-author">Colleen McCullough</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cadeau.</p><p class="quote-author">Rage Against the Machine</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une flamme qui peut éclairer ou détruire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est l'ennemie de la paix intérieure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une réponse à l'impuissance.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une tempête qui empêche de voir le soleil.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids lourd à porter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un mur entre toi et le bonheur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une prison.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui brûle celui qui le porte.</p><p class="quote-author">Proverbe persan</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une vague ; il ne faut pas se laisser emporter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à être entendu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est le miroir de nos limites.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui demande à être reconnue, non exécutée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un outil de transformation sociale.</p><p class="quote-author">Martin Luther King Jr.</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est juste une colère. Elle n'est ni bonne ni mauvaise. Elle est. Ce que tu en fais devient bon ou mauvais.</p><p class="quote-author">Patrick Rothfuss</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un signe que quelque chose doit changer.</p><p class="quote-author">Mark Epstein</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une passion si puissante qu'elle étouffe la voix de la raison.</p><p class="quote-author">Madeleine de Scudéry</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un puits sans fond.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui nous appartient, c'est à nous d'en faire quelque chose.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri du cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une force qui peut briser les chaînes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui purifie ou qui ravage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une réponse, pas une solution.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cadeau empoisonné.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une tempête dans un verre d'eau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est l'ombre de la peur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une énergie brute.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un maître exigeant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont vers le passé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à l'action.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison pour l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume la sagesse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une prison dont toi seul as la clé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement, pas une destination.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri contre l'injustice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un outil, pas une arme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un langage que tout le monde comprend.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau que l'on pose sur ses propres épaules.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent mauvais.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une vague qui passe.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de caractère.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui ne connaît pas de demi-mesure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut réchauffer ou brûler.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir déformant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri d'alarme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une tempête qui finit par s'apaiser.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids qui alourdit le cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel au respect.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une énergie qui doit trouver sa voie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui demande à être maîtrisé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un signe de vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont brûlé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un combat intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri étouffé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume les liens.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement de l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison qui infecte celui qui le boit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un mur infranchissable.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un orage qui nettoie le ciel.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut forger ou détruire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un message à décoder.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un défi à relever.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui ne s'éteint pas de lui-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri de l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids qui empêche d'avancer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui réchauffe les solitaires.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à l'aide.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos propres blessures.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui souffle où il veut.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut illuminer les ténèbres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de patience.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri de révolte.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume l'énergie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont vers la compréhension de soi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement du cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison qui corrompt l'esprit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut révéler la vérité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri contre l'impuissance.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau volontaire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui disperse les pensées.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui ne laisse que des cendres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à la justice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos valeurs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids qui se partage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui demande du combustible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri de survie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de maîtrise de soi.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont vers le changement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement de l'esprit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison qui tue la joie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut unir ou diviser.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri d'existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau invisible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui ride l'eau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume le temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à l'écoute.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos attentes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids qui use.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut éclairer la voie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui brûle celui qui la porte.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une folie momentanée.</p><p class="quote-author">Horace</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un acide qui ronge le vase qui le contient.</p><p class="quote-author">Proverbe oriental</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui éteint la lumière de la raison.</p><p class="quote-author">Robert Ingersoll</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une faiblesse où l'orgueil domine.</p><p class="quote-author">Marquise de Lambert</p></div>
+                <div class="quote-card"><p class="quote-text">Rien ne consume plus un homme que la passion de la colère.</p><p class="quote-author">Grégoire le Grand</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un délire qui dure plus ou moins.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un court instant de folie.</p><p class="quote-author">Publilius Syrus</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est le tranchant de la tristesse.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une arme qui blesse son propriétaire.</p><p class="quote-author">Proverbe danois</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une émotion qui fait voir tout en noir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui dévore tout sur son passage.</p><p class="quote-author">Proverbe arabe</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une tempête dans un verre d'eau.</p><p class="quote-author">Proverbe français</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison que l'on avise en espérant que l'autre en meure.</p><p class="quote-author">Proverbe bouddhiste</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids lourd à porter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri du cœur face à l'injustice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume celui qui s'y adonne.</p><p class="quote-author">Proverbe latin</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un orage qui passe.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un signe que quelque chose doit changer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à être entendu et respecté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un outil, mais il faut savoir s'en servir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut forger le caractère.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos limites.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont vers le passé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de maturité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui disperse les bonnes résolutions.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui réchauffe les cœurs solitaires.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri contre l'impuissance.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau que l'on choisit de porter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison pour l'esprit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un mur entre les personnes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est une énergie qui peut tout transformer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un message de l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui demande à être maîtrisé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un combat contre soi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri étouffé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids sur le cœur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume l'énergie vitale.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel au changement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos blessures.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent mauvais.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui peut illuminer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de volonté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri de révolte.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui souffle en tempête.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui ne laisse que des cendres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à la justice.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un miroir de nos valeurs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poids partagé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui a besoin de combustible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri de survie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un test de maîtrise.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un pont vers le changement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un avertissement de l'esprit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un poison pour la joie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui unit ou divise.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un cri d'existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un fardeau invisible.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un vent qui ride la surface.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un feu qui consume le temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La colère est un appel à l'écoute.</p><p class="quote-author">Anonyme</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>

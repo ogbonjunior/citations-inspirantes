@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="beaute" class="category-section active">
+            <h2 class="category-title">Beauté</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">La beauté commence au moment où vous décidez d’être vous-même.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté plaît aux yeux, la douceur charme l’âme.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">Tout a sa beauté, mais tout le monde ne la voit pas.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est promesse de bonheur.</p><p class="quote-author">Stendhal</p></div>
+                <div class="quote-card"><p class="quote-text">Ce n’est pas la beauté qui séduit, c’est l’amour.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté sans la grâce attire, mais ne retient pas.</p><p class="quote-author">Ninon de Lenclos</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans l’œil de celui qui regarde.</p><p class="quote-author">Margaret Wolfe Hungerford</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de l’âme se répand comme une lumière mystérieuse sur la beauté du corps.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une source inépuisable de joie pour celui qui sait la découvrir.</p><p class="quote-author">Alexis Carrel</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une lettre de recommandation à vie.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Le futur appartient à ceux qui croient à la beauté de leurs rêves.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté de la femme n’est pas dans les vêtements qu’elle porte, mais dans la lumière de son âme.</p><p class="quote-author">Audrey Hepburn</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté sauvera le monde.</p><p class="quote-author">Fiodor Dostoïevski</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la fleur du bonheur.</p><p class="quote-author">André Maurois</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une énigme.</p><p class="quote-author">Fiodor Dostoïevski</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une forme de génie, plus élevée encore que le génie.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté n’a pas besoin d’explication.</p><p class="quote-author">Léon Tolstoï</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté intérieure illumine davantage que la beauté extérieure.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret de la beauté est d’être heureux.</p><p class="quote-author">Sophie Marceau</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est éternité qui se contemple dans un miroir.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté commence là où l’on cesse de se comparer aux autres.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté attire le regard, mais la bonté retient le cœur.</p><p class="quote-author">Louisa May Alcott</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un pouvoir qui ne faiblit jamais.</p><p class="quote-author">Ovid</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté ne se voit pas seulement avec les yeux, mais avec le cœur.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté n’est pas dans le visage ; elle est lumière dans le cœur.</p><p class="quote-author">Kahlil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un état d’esprit.</p><p class="quote-author">David LaChapelle</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté réside dans la simplicité.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la splendeur de la vérité.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est partout où l’on regarde avec amour.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le reflet de l’âme.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’extase de la vérité.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le commencement du sublime.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une lumière dans le cœur de celui qui la contemple.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’harmonie entre le corps, l’esprit et l’âme.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté se nourrit de la bonté.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le sourire de la nature.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un charme qui captive l’âme.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’expression de l’âme.</p><p class="quote-author">Plato</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté se découvre dans la simplicité des choses.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté commence avec la vérité.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un reflet du cœur.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la promesse de la bonheur.</p><p class="quote-author">Stendhal</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un art, un langage silencieux.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’éclat de la bonté.</p><p class="quote-author">Louisa May Alcott</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la lumière de l’âme.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est ce qui élève l’esprit.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est éternelle.</p><p class="quote-author">Léonard de Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’harmonie entre l’extérieur et l’intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un rayon de soleil dans l’âme.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’expression de l’amour.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un trésor que le temps ne peut effacer.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté se révèle dans l’authenticité.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un langage que tout le monde comprend.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le reflet du bien.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la poésie du monde.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans l’art de rendre les autres heureux.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un parfum qui enrichit l’âme.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’écho de l’amour dans le cœur.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une lumière qui éclaire même les cœurs sombres.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans le courage d’être soi-même.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la sagesse de l’âme.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un sourire qui ne s’efface jamais.</p><p class="quote-author">Audrey Hepburn</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un don qui se partage.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la musique silencieuse du cœur.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la tendresse de l’esprit.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans les petites choses.</p><p class="quote-author">Louisa May Alcott</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un feu qui réchauffe les cœurs.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un miroir de l’âme.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la pureté de l’âme exprimée par le corps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un rayon de soleil qui traverse les nuages.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans la sincérité.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est l’art de toucher les âmes.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la lumière qui guide le cœur.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans la bonté et la vérité.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un parfum que chaque âme peut sentir.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans le sourire partagé.</p><p class="quote-author">Audrey Hepburn</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un éclat de vérité.</p><p class="quote-author">Stendhal</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une poésie que le cœur comprend.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un don de l’âme.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la joie de l’âme.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la perfection de l’âme qui se reflète dans le corps.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans l’émerveillement.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un sourire qui illumine le monde.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans la lumière de l’âme.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la grandeur de l’esprit.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la splendeur des petites choses.</p><p class="quote-author">Louisa May Alcott</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans la pureté du cœur.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans l’authenticité.</p><p class="quote-author">Coco Chanel</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans l’harmonie.</p><p class="quote-author">Leonardo da Vinci</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un reflet de la bonté.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un art qui ne vieillit jamais.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la vérité exprimée par l’âme.</p><p class="quote-author">Khalil Gibran</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le charme qui transforme le monde.</p><p class="quote-author">John Keats</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans le regard attentif.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est la tendresse de l’âme.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est un sourire qui transforme le quotidien.</p><p class="quote-author">Audrey Hepburn</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une lumière qui ne s’éteint jamais.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est dans la bonté et l’amour.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est le reflet de la joie intérieure.</p><p class="quote-author">Stendhal</p></div>
+                <div class="quote-card"><p class="quote-text">La beauté est une harmonie entre l’âme et le corps.</p><p class="quote-author">Socrate</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>

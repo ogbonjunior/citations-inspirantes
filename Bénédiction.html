@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="bénédiction" class="category-section active">
+            <h2 class="category-title">Bénédiction</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">Soyez une bénédiction pour quelqu'un aujourd'hui.</p><p class="quote-author">Janet L. Weaver</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction de l'humanité est en nous-mêmes.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'est une bénédiction que si elle est partagée.</p><p class="quote-author">Proverbe hollandais</p></div>
+                <div class="quote-card"><p class="quote-text">Parfois, nous sommes bénis non pas en recevant ce que nous voulons, mais en recevant ce dont nous avons besoin.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand bonheur que vous puissiez donner à quelqu'un est de le bénir.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">La gratitude transforme ce que nous avons en assez, et plus. Elle transforme le déni en acceptation, le chaos en ordre, la confusion en clarté... Elle donne du sens à notre passé, apporte la paix pour aujourd'hui et crée une vision pour demain.</p><p class="quote-author">Melody Beattie</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre vie soit une bénédiction pour les autres.</p><p class="quote-author">Martin Buber</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction est un cercle de lumière qui nous entoure.</p><p class="quote-author">John O'Donohue</p></div>
+                <div class="quote-card"><p class="quote-text">Ne maudissez pas les ténèbres, allumez une bougie et bénissez la lumière.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">Le simple souvenir que je suis une bénédiction peut m'aider à réaliser que je suis béni.</p><p class="quote-author">Desmond Tutu</p></div>
+                <div class="quote-card"><p class="quote-text">La vie n'est pas un problème à résoudre, mais un mystère à vivre, une bénédiction à célébrer.</p><p class="quote-author">Frère Roger de Taizé</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de savoir que nous sommes aimés.</p><p class="quote-author">Victor Hugo</p></div>
+                <div class="quote-card"><p class="quote-text">Soyez une bénédiction, soyez un miracle pour quelqu'un aujourd'hui.</p><p class="quote-author">Joel Osteen</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du ciel est souvent cachée dans un défi.</p><p class="quote-author">Louisa May Alcott</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient ceux qui peuvent donner sans se souvenir et recevoir sans oublier.</p><p class="quote-author">Elizabeth Bibesco</p></div>
+                <div class="quote-card"><p class="quote-text">Le travail n'est pas une malédiction, c'est une bénédiction.</p><p class="quote-author">Luther Burbank</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la santé.</p><p class="quote-author">Virgile</p></div>
+                <div class="quote-card"><p class="quote-text">Une famille unie est une bénédiction éternelle.</p><p class="quote-author">Lailah Gifty Akita</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a des amis à qui confier ses secrets.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les cœurs simples, car ils verront Dieu.</p><p class="quote-author">La Bible (Matthieu 5:8)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de celui qui était prêt à périr est venue sur moi.</p><p class="quote-author">La Bible (Job 29:13)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'Éternel est celle qui enrichit, et il ne la fait suivre d'aucun chagrin.</p><p class="quote-author">La Bible (Proverbes 10:22)</p></div>
+                <div class="quote-card"><p class="quote-text">Soyez une bénédiction, surtout pour ceux qui ne peuvent vous le rendre.</p><p class="quote-author">Charles Spurgeon</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est la première des bénédictions, la source de toutes les autres.</p><p class="quote-author">Marquis de Vauvenargues</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de savoir que nous sommes une partie de l'univers.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la vieillesse est la sagesse.</p><p class="quote-author">Hippocrate</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction déguisée est une leçon qui nous apprend la gratitude.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction vient souvent à travers les mains des autres.</p><p class="quote-author">Saint François d'Assise</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand privilège de la vie est de devenir une bénédiction.</p><p class="quote-author">Israelmore Ayivor</p></div>
+                <div class="quote-card"><p class="quote-text">La paix intérieure est la plus grande des bénédictions.</p><p class="quote-author">Dalaï Lama</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les artisans de paix, car ils seront appelés fils de Dieu.</p><p class="quote-author">La Bible (Matthieu 5:9)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction est comme la pluie, elle rafraîchit celui qui la donne et celui qui la reçoit.</p><p class="quote-author">Proverbe arabe</p></div>
+                <div class="quote-card"><p class="quote-text">La gratitude est la prière la plus simple, une bénédiction silencieuse.</p><p class="quote-author">Anne Lamott</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de n'avoir besoin d'aucune bénédiction.</p><p class="quote-author">Épicure</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on apprend à danser sous la pluie.</p><p class="quote-author">Vivian Greene</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient ceux qui ont le don de faire rire les autres, car ils sont les bienfaiteurs de l'humanité.</p><p class="quote-author">James Matthew Barrie</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la liberté est la plus précieuse.</p><p class="quote-author">John F. Kennedy</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'attend pas le nombre des années.</p><p class="quote-author">Adaptation de Pierre Corneille</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction d'un problème est qu'il nous pousse à chercher une solution.</p><p class="quote-author">Norman Vincent Peale</p></div>
+                <div class="quote-card"><p class="quote-text">Le souvenir des bienfaits reçus est une bénédiction constante.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de savoir aimer.</p><p class="quote-author">Léon Tolstoï</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les fous, car ils nous ouvrent des portes que nous n'aurions jamais osé franchir.</p><p class="quote-author">Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'ignorance est parfois préférable au fardeau de la connaissance.</p><p class="quote-author">Euripide</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un but.</p><p class="quote-author">Zig Ziglar</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction suprême est de trouver le bonheur dans son foyer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction partagée est une bénédiction multipliée.</p><p class="quote-author">John C. Maxwell</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la terre est le travail de l'homme.</p><p class="quote-author">Virgile</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de vivre sans remords.</p><p class="quote-author">Confucius</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient ceux qui savent écouter, car ils apprendront beaucoup.</p><p class="quote-author">Stephen R. Covey</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la santé n'est appréciée que par les malades.</p><p class="quote-author">Thomas Fuller</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on cultive la gratitude.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction est dans la lutte, pas seulement dans la victoire.</p><p class="quote-author">Mahatma Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'est jamais perdue ; elle touche toujours quelqu'un, quelque part.</p><p class="quote-author">Pline l'Ancien</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est d'avoir foi en l'avenir.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les cœurs courageux, car ils connaîtront l'aventure.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'amitié est un trésor sans prix.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on sait pardonner.</p><p class="quote-author">Lewis B. Smedes</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de donner est plus grande que celle de recevoir.</p><p class="quote-author">La Bible (Actes 20:35)</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction inattendue est la plus douce.</p><p class="quote-author">Sophocle</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la paix de l'esprit.</p><p class="quote-author">Marc Aurèle</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les rêveurs, car ils sont les architectes de l'avenir.</p><p class="quote-author">Carl Sandburg</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la pluie est appréciée après la sécheresse.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on vit dans l'instant présent.</p><p class="quote-author">Eckhart Tolle</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la diversité est qu'elle nous enrichit tous.</p><p class="quote-author">Kofi Annan</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'a pas besoin de mots pour être comprise.</p><p class="quote-author">Rumi</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est d'être utile aux autres.</p><p class="quote-author">Alfred Nobel</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les enseignants, car ils allument des feux dans l'esprit des hommes.</p><p class="quote-author">Plutarque</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du travail est qu'il donne un sens à la vie.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a la foi.</p><p class="quote-author">Martin Luther King Jr.</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la lecture est un voyage sans fin.</p><p class="quote-author">Francis Bacon</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction méritée est une double bénédiction.</p><p class="quote-author">Baltasar Gracián</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la connaissance de soi.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les miséricordieux, car ils obtiendront miséricorde.</p><p class="quote-author">La Bible (Matthieu 5:7)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'adversité est qu'elle nous révèle à nous-mêmes.</p><p class="quote-author">Aeschyle</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on aime ce que l'on fait.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la nature est un remède pour l'âme.</p><p class="quote-author">John Muir</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction silencieuse est souvent la plus puissante.</p><p class="quote-author">Lao Tzu</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est d'avoir un cœur reconnaissant.</p><p class="quote-author">Meister Eckhart</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les persécutés pour la justice, car le royaume des cieux leur appartient.</p><p class="quote-author">La Bible (Matthieu 5:10)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'âge est la perspective.</p><p class="quote-author">Madeleine L'Engle</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on surmonte ses peurs.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'art est qu'il exprime l'inexprimable.</p><p class="quote-author">Marc Chagall</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction refusée à un autre finit par se retirer de soi.</p><p class="quote-author">Proverbe indien</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la liberté de pensée.</p><p class="quote-author">Voltaire</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient ceux qui pleurent, car ils seront consolés.</p><p class="quote-author">La Bible (Matthieu 5:4)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la musique est qu'elle adoucit les mœurs.</p><p class="quote-author">William Congreve</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on cultive l'espoir.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'éducation est qu'elle ne peut vous être enlevée.</p><p class="quote-author">Anna Julia Cooper</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'est complète que lorsqu'elle est reçue avec gratitude.</p><p class="quote-author">David Steindl-Rast</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de trouver la joie dans les petites choses.</p><p class="quote-author">Walt Whitman</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les doux de cœur, car ils hériteront la terre.</p><p class="quote-author">La Bible (Matthieu 5:5)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du voyage est la découverte de soi.</p><p class="quote-author">Saint Augustin</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a la force de caractère.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la vérité est qu'elle vous affranchira.</p><p class="quote-author">La Bible (Jean 8:32)</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un enfant est un investissement pour l'avenir.</p><p class="quote-author">Marian Wright Edelman</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la capacité d'aimer sans condition.</p><p class="quote-author">Leo Buscaglia</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les affamés et assoiffés de la justice, car ils seront rassasiés.</p><p class="quote-author">La Bible (Matthieu 5:6)</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la patience est qu'elle mène à la perfection.</p><p class="quote-author">Saint Jacques</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un foyer.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du silence est qu'il permet d'entendre.</p><p class="quote-author">Pythagore</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour la terre est un agriculteur qui en prend soin.</p><p class="quote-author">Wendell Berry</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de vivre en harmonie avec la nature.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les cœurs purs, car ils voient Dieu dans toute chose.</p><p class="quote-author">Pierre Teilhard de Chardin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'échec est qu'il enseigne la réussite.</p><p class="quote-author">Thomas Edison</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a la passion d'apprendre.</p><p class="quote-author">Benjamin Franklin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la mémoire est qu'elle préserve nos trésors.</p><p class="quote-author">Helen Keller</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'est pas un droit, c'est un don.</p><p class="quote-author">Pope Francis</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la simplicité volontaire.</p><p class="quote-author">Gandhi</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les médiateurs, car ils apaisent les conflits.</p><p class="quote-author">Jimmy Carter</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la nuit est qu'elle apporte le repos.</p><p class="quote-author">Virgile</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un ami fidèle.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la science est la quête de la vérité.</p><p class="quote-author">Albert Einstein</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour les autres est une prière pour soi.</p><p class="quote-author">Proverbe soufi</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la capacité de choisir.</p><p class="quote-author">Jean-Paul Sartre</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les innovateurs, car ils façonnent le monde de demain.</p><p class="quote-author">Steve Jobs</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la pluie est qu'elle lave le monde.</p><p class="quote-author">Henry Wadsworth Longfellow</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un cœur compatissant.</p><p class="quote-author">Dalai Lama</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la solitude est qu'elle permet la réflexion.</p><p class="quote-author">Blaise Pascal</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction partagée est une joie multipliée.</p><p class="quote-author">C.S. Lewis</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est de savoir que l'on est unique.</p><p class="quote-author">Oscar Wilde</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les protecteurs des animaux, car ils honorent la création.</p><p class="quote-author">Saint François d'Assise</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la neige est qu'elle purifie la terre.</p><p class="quote-author">Proverbe amérindien</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on rit souvent.</p><p class="quote-author">Charlie Chaplin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la technologie est qu'elle connecte les hommes.</p><p class="quote-author">Tim Berners-Lee</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'a de valeur que si elle est sincère.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la curiosité intellectuelle.</p><p class="quote-author">Marie Curie</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les guérisseurs, car ils apportent l'espoir.</p><p class="quote-author">Hippocrate</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du vent est qu'il apporte le changement.</p><p class="quote-author">John F. Kennedy</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a la force de persévérer.</p><p class="quote-author">Winston Churchill</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'eau est qu'elle est source de vie.</p><p class="quote-author">Antoine de Saint-Exupéry</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un ennemi est un acte de libération.</p><p class="quote-author">Nelson Mandela</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la tolérance.</p><p class="quote-author">John Locke</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les jardiniers, car ils coopèrent avec la nature.</p><p class="quote-author">Alfred Austin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la lune est qu'elle éclaire la nuit.</p><p class="quote-author">Vincent van Gogh</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on suit sa conscience.</p><p class="quote-author">Martin Luther</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la parole est qu'elle permet le dialogue.</p><p class="quote-author">Diogène</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction collective est plus forte qu'une bénédiction individuelle.</p><p class="quote-author">Proverbe africain</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est l'intégrité.</p><p class="quote-author">Stephen Covey</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les résilients, car ils surmontent l'adversité.</p><p class="quote-author">Boris Cyrulnik</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du soleil est qu'il donne énergie et vie.</p><p class="quote-author">Galilée</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un mentor.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'histoire est qu'elle nous enseigne.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour la communauté est un devoir pour chacun.</p><p class="quote-author">Jane Addams</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la créativité.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les volontaires, car ils donnent leur temps.</p><p class="quote-author">Rosalynn Carter</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction des étoiles est qu'elles nous guident.</p><p class="quote-author">Carl Sagan</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on vit avec passion.</p><p class="quote-author">Frida Kahlo</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du rire est qu'il est un médicament universel.</p><p class="quote-author">Norman Cousins</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction n'est jamais trop petite pour être appréciée.</p><p class="quote-author">Aesop</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la capacité d'adaptation.</p><p class="quote-author">Charles Darwin</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les audacieux, car ils progressent.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la rosée est qu'elle rafraîchit au petit matin.</p><p class="quote-author">William Shakespeare</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un but noble.</p><p class="quote-author">Viktor E. Frankl</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la diversité linguistique est qu'elle exprime la richesse humaine.</p><p class="quote-author">Noam Chomsky</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour les générations futures est un héritage durable.</p><p class="quote-author">Jacques-Yves Cousteau</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la maîtrise de soi.</p><p class="quote-author">Platon</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les conteurs, car ils préservent la tradition.</p><p class="quote-author">Homère</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la montagne est qu'elle élève notre regard.</p><p class="quote-author">John Muir</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on sait écouter.</p><p class="quote-author">Epictète</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'écriture est qu'elle immortalise la pensée.</p><p class="quote-author">Francis Bacon</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un étranger est un acte d'humanité.</p><p class="quote-author">Sophocle</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la confiance en soi.</p><p class="quote-author">Ralph Waldo Emerson</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les bibliothécaires, car ils gardent le savoir.</p><p class="quote-author">Jorge Luis Borges</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'océan est son immensité mystérieuse.</p><p class="quote-author">Rachel Carson</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on cultive la patience.</p><p class="quote-author">Saint Augustin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la photographie est qu'elle capture l'instant.</p><p class="quote-author">Ansel Adams</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour la planète est un acte de survie.</p><p class="quote-author">Al Gore</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la générosité du cœur.</p><p class="quote-author">Mère Teresa</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les infirmières, car elles sont l'ange gardien du malade.</p><p class="quote-author">Florence Nightingale</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la forêt est son silence vivant.</p><p class="quote-author">Henry David Thoreau</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a la foi en l'humanité.</p><p class="quote-author">Eleanor Roosevelt</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la danse est qu'elle exprime l'âme.</p><p class="quote-author">Martha Graham</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un enfant est de lui lire une histoire.</p><p class="quote-author">Emilie Buchwald</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la capacité de se remettre en question.</p><p class="quote-author">Socrate</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les pompiers, car ils affrontent le danger pour les autres.</p><p class="quote-author">Citation anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du désert est sa pureté austère.</p><p class="quote-author">T. E. Lawrence</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un toit sur la tête.</p><p class="quote-author">Proverbe universel</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la poésie est qu'elle dit l'indicible.</p><p class="quote-author">Friedrich Hölderlin</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour son pays est de le servir avec intégrité.</p><p class="quote-author">Cicéron</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est l'équilibre intérieur.</p><p class="quote-author">Bouddha</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les astronautes, car ils élargissent nos horizons.</p><p class="quote-author">John Glenn</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la rivière est qu'elle coule toujours vers l'avant.</p><p class="quote-author">Héraclite</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un animal de compagnie.</p><p class="quote-author">Roger Caras</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la sculpture est de donner vie à la pierre.</p><p class="quote-author">Michel-Ange</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un soldat est la paix.</p><p class="quote-author">Dwight D. Eisenhower</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la lucidité.</p><p class="quote-author">Friedrich Nietzsche</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les climatologues, car ils nous alertent.</p><p class="quote-author">James Hansen</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'aube est qu'elle offre un nouveau départ.</p><p class="quote-author">Emily Dickinson</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on a un sens de l'humour.</p><p class="quote-author">Charlie Chaplin</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la philosophie est qu'elle questionne tout.</p><p class="quote-author">Aristote</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un artiste est l'inspiration.</p><p class="quote-author">Pablo Picasso</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la franchise.</p><p class="quote-author">Baltasar Gracián</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les reporters, car ils informent le monde.</p><p class="quote-author">Edward R. Murrow</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de la vallée est sa fertilité et son abri.</p><p class="quote-author">Proverbe chinois</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une bénédiction quand on sait cuisiner et partager un repas.</p><p class="quote-author">Julia Child</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction de l'architecture est qu'elle façonne notre espace de vie.</p><p class="quote-author">Le Corbusier</p></div>
+                <div class="quote-card"><p class="quote-text">Une bénédiction pour un migrant est un accueil digne.</p><p class="quote-author">Kofi Annan</p></div>
+                <div class="quote-card"><p class="quote-text">La plus grande bénédiction est la constance dans l'amitié.</p><p class="quote-author">Sénèque</p></div>
+                <div class="quote-card"><p class="quote-text">Bénis soient les développeurs de logiciels libres, car ils partagent la connaissance.</p><p class="quote-author">Richard Stallman</p></div>
+                <div class="quote-card"><p class="quote-text">La bénédiction du crépuscule est sa beauté mélancolique.</p><p class="quote-author">Victor Hugo</p></div>
+            </div>
+        </section>
+    
+</body>
+</html>

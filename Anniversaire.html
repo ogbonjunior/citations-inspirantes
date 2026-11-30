@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Citations inspirantes </title>
+    <style> 
+        :root {
+            --primary: #8B5CF6; /* Purple */
+            --secondary: #F472B6; /* Pink */
+            --background: #F9FAFB; /* Light gray */
+            --text: #1F2937; /* Dark gray */
+            --card-bg: #FFFFFF;
+            --hover: #7C3AED;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .category-section {
+            display: none;
+        }
+        .category-section.active {
+            display: block;
+        }
+        .category-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .quote-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .quote-text {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2.2rem;
+            }
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            .category-nav {
+                gap: 10px;
+                padding: 0 15px;
+            }
+            .category-btn {
+                padding: 14px 20px;
+                font-size: 14px;
+            }
+            .quotes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .quote-card {
+                padding: 24px;
+            }
+            .quote-text {
+                font-size: 1rem;
+            }
+            .category-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 0 30px 0;
+            }
+            .header-content h1 {
+                font-size: 1.8rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .category-btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+            <section id="anniversaire" class="category-section active">
+            <h2 class="category-title">Anniversaire</h2>
+            <div class="quotes-grid">
+                <div class="quote-card"><p class="quote-text">Chaque année, vous vous rendez compte que le cadeau le plus précieux est le temps que vous passez avec les personnes que vous aimez.</p><p class="quote-author">Mitch Albom</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus grand cadeau que vous puissiez offrir à quelqu'un est votre temps. Parce que lorsque vous donnez votre temps, vous donnez une partie de votre vie que vous ne récupérerez jamais.</p><p class="quote-author">Rick Warren</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire n'est pas seulement le jour où vous êtes né. C'est aussi le jour où vous avez décidé de vivre.</p><p class="quote-author">Nishan Panwar</p></div>
+                <div class="quote-card"><p class="quote-text">Vieillir est obligatoire, mais grandir est optionnel.</p><p class="quote-author">Walt Disney</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont bon pour la santé. Les études ont montré que les personnes qui en ont le plus vivent le plus longtemps.</p><p class="quote-author">Jerome (Jerry) Seinfeld</p></div>
+                <div class="quote-card"><p class="quote-text">Vous ne vieillissez pas, vous devenez classique.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le but n'est pas de vivre éternellement, mais de créer quelque chose qui le fera.</p><p class="quote-author">Chuck Palahniuk</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge est une question d'esprit sur laquelle la matière. Si vous n'y pensez pas, ça n'a pas d'importance.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">Les bougies sur le gâteau ne comptent pas. C'est le feu qui brûle en vous qui importe.</p><p class="quote-author">Ellen Glasgow</p></div>
+                <div class="quote-card"><p class="quote-text">Jouez le rôle de votre vie à chaque âge.</p><p class="quote-author">Oprah Winfrey</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est juste le premier jour d'une autre révolution de 365 jours autour du soleil. Profitez du voyage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années nous rendent meilleurs, pas plus vieux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La jeunesse est un don de la nature, mais l'âge est une œuvre d'art.</p><p class="quote-author">Stanislaw Jerzy Lec</p></div>
+                <div class="quote-card"><p class="quote-text">N'oubliez pas de célébrer les petites choses, car un jour vous regarderez en arrière et vous rendrez compte que c'étaient de grandes choses.</p><p class="quote-author">Robert Brault</p></div>
+                <div class="quote-card"><p class="quote-text">La vie devrait être célébrée, pas seulement supportée.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Le secret de rester jeune est de vivre honnêtement, de manger lentement et de mentir sur son âge.</p><p class="quote-author">Lucille Ball</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont le point de départ d'une nouvelle aventure de 365 pages. Écrivez un bon chapitre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau cadeau que vous puissiez recevoir est la présence, pas les présents.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Vous êtes né(e) original(le), ne meurs pas comme une copie.</p><p class="quote-author">John Mason</p></div>
+                <div class="quote-card"><p class="quote-text">La vie commence à quarante ans.</p><p class="quote-author">Walter B. Pitkin</p></div>
+                <div class="quote-card"><p class="quote-text">Les rides devraient simplement indiquer où les sourires ont été.</p><p class="quote-author">Mark Twain</p></div>
+                <div class="quote-card"><p class="quote-text">Ne comptez pas les bougies, comptez plutôt les merveilleux souvenirs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Grandir, c'est choisir la façon dont on veut vivre sa vie.</p><p class="quote-author">Paulo Coelho</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge est un nombre et la maturité est un choix.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est un nouveau départ, une chance de recommencer avec la sagesse acquise au fil des ans.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie n'est pas mesurée par le nombre de respirations que nous prenons, mais par les moments qui nous coupent le souffle.</p><p class="quote-author">Maya Angelou</p></div>
+                <div class="quote-card"><p class="quote-text">Souriez, c'est votre anniversaire ! C'est le jour où vous êtes officiellement autorisé(e) à être le centre de l'attention.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le meilleur est encore à venir.</p><p class="quote-author">Frank Sinatra</p></div>
+                <div class="quote-card"><p class="quote-text">Les années nous apportent la sagesse, les anniversaires nous rappellent de l'utiliser.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Vous n'avez pas d'âge, vous avez un niveau d'énergie. Et aujourd'hui, il est au maximum !</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est comme un lever de soleil : le début de quelque chose de beau et de radieux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un livre. Assurez-vous d'en écrire un bon chaque année.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les bougies ne peuvent pas éclairer l'obscurité, mais elles peuvent illuminer un visage souriant.</p><p class="quote-author">Terri Guillemets</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez la vie à chaque instant, car chaque anniversaire est une victoire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge ne nous définit pas. Notre énergie, notre passion et nos rêves, si.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le gâteau est le symbole le plus délicieux de la célébration de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, soufflez vos bougies et faites un vœu pour l'aventure, l'amour et le bonheur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus, une histoire de plus à raconter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des rappels doux que la vie est un cadeau à chérir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Ne vieillissez pas, évoluez.</p><p class="quote-author">George Bernard Shaw</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps passe, mais les souvenirs restent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre anniversaire soit aussi lumineux que votre sourire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est belle, surtout le jour de votre anniversaire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies et embrassez les possibilités infinies de l'année à venir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire n'est pas une fin, c'est un nouveau chapitre qui commence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La jeunesse n'est qu'une question de temps ; la vitalité est une question d'état d'esprit.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les meilleurs souvenirs sont faits autour d'un gâteau d'anniversaire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Bon anniversaire ! Puissiez-vous vivre aussi longtemps que vous le souhaitez et souhaiter vivre aussi longtemps que vous le vivez.</p><p class="quote-author">Proverbe irlandais</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge est nécessaire pour comprendre les gens.</p><p class="quote-author">Marcel Proust</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez vous-même aujourd'hui. Vous l'avez mérité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une occasion de remercier Dieu pour la merveilleuse année qui s'est écoulée et de Lui demander de bénir l'année à venir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie devient plus belle avec l'âge, comme un bon vin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années nous gravent des rides, mais elles nous offrent aussi des perles de sagesse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, c'est votre jour. Profitez-en au maximum !</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on réalise à quel point on est aimé.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Ne vous souciez pas de l'âge, souciez-vous de l'aventure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le gâteau est la réponse, peu importe la question.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les bougies représentent la lumière que vous apportez au monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à aimer, à rire et à vivre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un festin, et votre anniversaire en est le plat principal.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Souriez, c'est le chapitre de votre vie où vous êtes le plus sage et le plus fort.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des jalons sur le chemin de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau cadeau est de se sentir entouré.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge n'est qu'un nombre, mais le bonheur est une attitude.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre journée soit remplie de joie, de rires et de beaucoup de gâteau !</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une renaissance. Un nouveau commencement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années passent, mais l'enthousiasme reste.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez chaque ride, elles sont le symbole d'une vie bien vécue.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on ne compte pas les années, on compte les bonheurs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une fête, et votre anniversaire en est le point d'orgue.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies et sentez la magie opérer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à collectionner les étoiles dans vos yeux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont faits pour se souvenir de la beauté de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps est le cadeau le plus précieux que vous puissiez recevoir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre cœur reste jeune, peu importe le nombre de bougies.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le premier jour d'une nouvelle aventure de 365 jours.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les souvenirs sont les cadeaux que l'on s'offre à soi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une célébration, et vous en êtes l'invité d'honneur aujourd'hui.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Ne vieillissez pas, rajeunissez dans l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les bougies sont là pour être soufflées, les souhaits pour être exaucés.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à écrire votre légende.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires nous rappellent que chaque jour est une bénédiction.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur n'a pas d'âge.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre journée soit aussi douce que le glaçage de votre gâteau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une pause pour savourer le voyage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années passent, mais l'émerveillement reste.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez la personne merveilleuse que vous êtes devenu(e).</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on oublie les chiffres, on célèbre l'essence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une mélodie, et votre anniversaire en est le refrain.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies avec espoir et détermination.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à briller de mille feux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des rappels de la beauté de l'existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau voyage est celui qui mène à soi-même.</p><p class="quote-author">André Gide</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre cœur danse de joie aujourd'hui.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on réalise la chance d'être en vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les rides sont les trophées d'une vie bien remplie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La jeunesse de l'âme est éternelle.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque bougie représente un rêve à réaliser.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à aimer, à grandir, à s'épanouir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des phares sur l'océan de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps est un maître qui sculpte notre être.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre sourire illumine cette journée spéciale.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une invitation au bonheur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années sont des pages tournées, mais l'histoire continue.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez votre unicité aujourd'hui.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on ne vieillit pas, on gagne en valeur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un cadeau, déballez-la avec joie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies et sentez l'amour qui vous entoure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à créer des souvenirs inoubliables.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des occasions de redécouvrir la magie de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur est la seule chose qui double si on le partage.</p><p class="quote-author">Albert Schweitzer</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre journée soit remplie de moments précieux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on se sent reconnaissant pour tout.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les souvenirs sont la tapisserie de notre existence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge apporte la clarté et la perspective.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque instant soit une célébration.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à inspirer ceux qui vous entourent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires nous connectent à notre propre histoire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est faite de moments, collectionnez-les.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Souriez, vous êtes le chef d'œuvre de votre vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une renaissance de l'espoir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années sont des cadeaux enveloppés d'expériences.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez le chemin parcouru et celui à venir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on honore la lumière que vous êtes.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure, et votre anniversaire en est une étape.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies avec gratitude.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à répandre de la joie autour de vous.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des rappels de résilience.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau visage est celui qui rit souvent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre cœur reste insouciant comme un enfant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on se sent aimé infiniment.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les rides sont les lignes d'une histoire bien écrite.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La sagesse est le compagnon de l'âge.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque bougie allumée chasse une ombre.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à découvrir le monde et soi-même.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des moments suspendus dans le temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le passé est derrière, l'avenir est devant, le présent est un cadeau.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre journée soit aussi radieuse que vous.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une promesse de lendemains meilleurs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années tissent la tapisserie de notre âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez chaque leçon apprise, chaque défi surmonté.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on ne compte pas, on savoure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une chanson, chantez-la fort.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies et faites un vœu pour l'éternité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à être simplement vous-même, et c'est parfait.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des graines de bonheur plantées dans le temps.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps est le fil qui relie nos souvenirs.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre sourire soit contagieux aujourd'hui.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on réalise sa propre valeur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les souvenirs doux sont le baume de l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge est le prix payé pour une vie bien vécue.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque cadeau soit un symbole d'affection.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à aimer sans compter.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des ponts entre les rêves et la réalité.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une fleur, et votre anniversaire en est le pétale le plus coloré.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Souriez, vous avez survécu à une autre année !</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une occasion de se renouveler.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années sont des étoiles dans le ciel de notre vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez la force qui est en vous.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on lève son verre à la vie et à vous.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un mystère à découvrir chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies avec l'énergie de la jeunesse.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à laisser votre empreinte dans le monde.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des haltes sur le chemin de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le bonheur réside dans l'instant présent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre journée soit douce et légère.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on se sent chanceux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les rides sont les marques de la sagesse acquise.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La jeunesse du cœur est la vraie fontaine de jouvence.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque bougie représente une bénédiction.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à cultiver votre jardin intérieur.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des rappels de notre propre lumière.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le temps file, mais les souvenirs restent gravés.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre rire résonne toute la journée.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une page blanche à écrire.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années sont des perles sur le collier de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez votre résilience et votre courage.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on honore votre essence unique.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une danse, dansez-la avec passion.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies et embrassez l'inconnu.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à être une source d'inspiration.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des moments de grâce.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Le plus beau cadeau est la présence des êtres chers.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que votre cœur déborde de joie pure.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire, c'est le jour où l'on se sent infiniment reconnaissant.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les souvenirs sont le trésor de l'âme.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">L'âge apporte la sérénité et l'acceptation.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Que chaque instant soit un souvenir en devenir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à répandre des ondes positives.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des étoiles qui guident notre chemin.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est un miracle à célébrer chaque jour.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Souriez, vous êtes une bénédiction pour ceux qui vous connaissent.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un anniversaire est une renaissance de la joie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les années sont des chapitres d'un livre merveilleux.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Célébrez chaque pas sur le chemin de la vie.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Aujourd'hui, on célèbre votre rayonnement.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">La vie est une aventure, osez-la.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Soufflez les bougies avec confiance en l'avenir.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Un an de plus à apprendre, à grandir, à aimer.</p><p class="quote-author">Anonyme</p></div>
+                <div class="quote-card"><p class="quote-text">Les anniversaires sont des cailloux blancs sur le sentier de la vie.</p><p class="quote-author">Anonyme</p></div>
+            </div>
+        </section>
+
+    
+</body>
+</html>
